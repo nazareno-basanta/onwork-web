@@ -26,10 +26,10 @@ export const HERO = {
     { codigo: "OW-MAR-13" }, // Catedral
     { codigo: "OW-CUA-01", foto: 11 }, // Borges abierto
     { codigo: "OW-OFI-01" }, // Barolo Black
-    { codigo: "OW-PAR-01" }, // Paraguas ejecutivo de madera
+    { codigo: "OW-PAR-01" }, // Hornero
     { codigo: "OW-ESC-35" }, // Set Piazzolla
-    { codigo: "OW-CUA-12" }, // Lugones
-    { codigo: "OW-PAR-10" }, // Paraguas golf automático
+    { codigo: "OW-CUA-13" }, // Lugones
+    { codigo: "OW-PAR-10" }, // Cóndor
     // Sin Trevelin ni Bolsa (Nachi, 6/11/2026): sus fotos no van con el resto.
   ] as { codigo: string; foto?: number }[],
 };

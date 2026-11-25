@@ -1209,6 +1209,13 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-32-almagro-1.webp",
         "chica": "/productos/drinkware/ow-drk-32-almagro-1-chica.webp",
+        "ancho": 900,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/drinkware/ow-drk-32-almagro-2.webp",
+        "chica": "/productos/drinkware/ow-drk-32-almagro-2-chica.webp",
         "ancho": 800,
         "alto": 1200
       }
@@ -3757,6 +3764,86 @@
     "orden": 35
   },
   {
+    "codigo": "OW-ESC-36",
+    "slug": "di-sarli",
+    "nombre": "Di Sarli",
+    "catalogo": "escritura",
+    "seccion": "Set ejecutivo",
+    "tipo": "Bolígrafo ejecutivo",
+    "descripcion": "Bolígrafo metálico retráctil de líneas rectas, clip y anillo en tono grafito. Viene en estuche negro con tapa.",
+    "colores": [
+      "Gris",
+      "Blanco"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-1.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-2.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-3.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-4.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-5.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 6,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-6.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-6-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 7,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-7.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-7-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 8,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-8.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-8-chica.webp",
+        "ancho": 789,
+        "alto": 475
+      },
+      {
+        "n": 9,
+        "src": "/productos/escritura/ow-esc-36-di-sarli-9.webp",
+        "chica": "/productos/escritura/ow-esc-36-di-sarli-9-chica.webp",
+        "ancho": 794,
+        "alto": 610
+      }
+    ],
+    "compartir": "/productos/escritura/ow-esc-36-di-sarli-compartir.jpg",
+    "orden": 36
+  },
+  {
     "codigo": "OW-CUA-01",
     "slug": "borges",
     "nombre": "Borges",
@@ -4108,7 +4195,7 @@
     "slug": "cortazar",
     "nombre": "Cortázar",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Tapas de diseño",
     "tipo": "Tapa dura · corcho y eco cuero",
     "descripcion": "Tapa dura mitad corcho, mitad eco cuero soft mate. Banda elástica al tono y señalador. Hojas lisas o rayadas.",
     "medidas": "21 x 14,5 cm",
@@ -4183,7 +4270,7 @@
     "slug": "marmol",
     "nombre": "Mármol",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Tapas de diseño",
     "tipo": "Tapa dura · marmolado",
     "descripcion": "Eco cuero soft mate con diseño marmolado, banda elástica negra y elástico portabolígrafo.",
     "medidas": "21 x 14,5 cm",
@@ -4208,7 +4295,7 @@
     "slug": "bioy",
     "nombre": "Bioy",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Tapas de diseño",
     "tipo": "Tapa dura · brillante",
     "descripcion": "Eco cuero brillante tornasolado con banda elástica blanca y señalador.",
     "medidas": "21 x 14,5 cm",
@@ -4251,10 +4338,78 @@
   },
   {
     "codigo": "OW-CUA-10",
+    "slug": "mujica",
+    "nombre": "Mujica",
+    "catalogo": "cuadernos",
+    "seccion": "Tapas de diseño",
+    "tipo": "Tapa soft · placa metálica",
+    "descripcion": "Tapa soft de PVC que combina terminación lisa y filigranas verticales, con placa de metal al frente. Señalador.",
+    "medidas": "21 x 14,6 cm",
+    "hojas": "96 rayadas",
+    "colores": [
+      "Gris",
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 6,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-6-chica.webp",
+        "ancho": 1200,
+        "alto": 1199
+      },
+      {
+        "n": 7,
+        "src": "/productos/cuadernos/ow-cua-10-mujica-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-10-mujica-7-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/cuadernos/ow-cua-10-mujica-compartir.jpg",
+    "orden": 10
+  },
+  {
+    "codigo": "OW-CUA-11",
     "slug": "arlt",
     "nombre": "Arlt",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Texturas y detalles",
     "tipo": "Tapa dura · denim",
     "descripcion": "Tapa dura que combina tela denim y eco cuero, con banda elástica y presilla portabolígrafo.",
     "medidas": "21 x 14,6 cm",
@@ -4265,35 +4420,35 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-10-arlt-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-10-arlt-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-11-arlt-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-11-arlt-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-10-arlt-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-10-arlt-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-11-arlt-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-11-arlt-3-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-10-arlt-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-10-arlt-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-11-arlt-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-11-arlt-4-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-10-arlt-compartir.jpg",
-    "orden": 10
+    "compartir": "/productos/cuadernos/ow-cua-11-arlt-compartir.jpg",
+    "orden": 11
   },
   {
-    "codigo": "OW-CUA-11",
+    "codigo": "OW-CUA-12",
     "slug": "sabato",
     "nombre": "Sábato",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Texturas y detalles",
     "tipo": "Tapa dura · bambú",
     "descripcion": "Símil cuero con franja de bambú, banda elástica al tono, cinta señaladora y portabolígrafo.",
     "medidas": "21 x 14 x 1,5 cm",
@@ -4307,49 +4462,49 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-11-sabato-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-11-sabato-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-12-sabato-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-12-sabato-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 10,
-        "src": "/productos/cuadernos/ow-cua-11-sabato-10.webp",
-        "chica": "/productos/cuadernos/ow-cua-11-sabato-10-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-12-sabato-10.webp",
+        "chica": "/productos/cuadernos/ow-cua-12-sabato-10-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-11-sabato-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-11-sabato-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-12-sabato-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-12-sabato-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-11-sabato-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-11-sabato-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-12-sabato-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-12-sabato-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-11-sabato-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-11-sabato-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-12-sabato-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-12-sabato-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-11-sabato-compartir.jpg",
-    "orden": 11
+    "compartir": "/productos/cuadernos/ow-cua-12-sabato-compartir.jpg",
+    "orden": 12
   },
   {
-    "codigo": "OW-CUA-12",
+    "codigo": "OW-CUA-13",
     "slug": "lugones",
     "nombre": "Lugones",
     "catalogo": "cuadernos",
-    "seccion": "Tapa dura de diseño",
+    "seccion": "Texturas y detalles",
     "tipo": "Tapa dura · cierre magnético",
     "descripcion": "Símil cuero con solapa de cierre magnético, detalle de color, portabolígrafo y cinta señaladora.",
     "medidas": "21 x 14,5 x 1,5 cm",
@@ -4362,80 +4517,112 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 9,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-9.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-9-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-9.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-9-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 10,
-        "src": "/productos/cuadernos/ow-cua-12-lugones-10.webp",
-        "chica": "/productos/cuadernos/ow-cua-12-lugones-10-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-13-lugones-10.webp",
+        "chica": "/productos/cuadernos/ow-cua-13-lugones-10-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-12-lugones-compartir.jpg",
-    "orden": 12
+    "compartir": "/productos/cuadernos/ow-cua-13-lugones-compartir.jpg",
+    "orden": 13
   },
   {
-    "codigo": "OW-CUA-13",
+    "codigo": "OW-CUA-14",
+    "slug": "girondo",
+    "nombre": "Girondo",
+    "catalogo": "cuadernos",
+    "seccion": "Texturas y detalles",
+    "tipo": "Tapa soft · filigrana",
+    "descripcion": "Tapa soft de PVC que combina terminación lisa y filigranas verticales. Señalador.",
+    "medidas": "21 x 14,6 cm",
+    "hojas": "96 rayadas",
+    "colores": [
+      "Gris"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/cuadernos/ow-cua-14-girondo-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-14-girondo-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/cuadernos/ow-cua-14-girondo-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-14-girondo-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/cuadernos/ow-cua-14-girondo-compartir.jpg",
+    "orden": 14
+  },
+  {
+    "codigo": "OW-CUA-15",
     "slug": "ocampo",
     "nombre": "Ocampo",
     "catalogo": "cuadernos",
@@ -4452,52 +4639,91 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-1-chica.webp",
         "ancho": 1050,
         "alto": 1050
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-2-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-3-chica.webp",
         "ancho": 1080,
         "alto": 1080
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-4-chica.webp",
         "ancho": 851,
         "alto": 851
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-5-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-13-ocampo-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-13-ocampo-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-15-ocampo-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-15-ocampo-6-chica.webp",
         "ancho": 800,
         "alto": 800
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-13-ocampo-compartir.jpg",
-    "orden": 13
+    "compartir": "/productos/cuadernos/ow-cua-15-ocampo-compartir.jpg",
+    "orden": 15
   },
   {
-    "codigo": "OW-CUA-14",
+    "codigo": "OW-CUA-16",
+    "slug": "pizarnik",
+    "nombre": "Pizarnik",
+    "catalogo": "cuadernos",
+    "seccion": "Multifunción",
+    "tipo": "Organizador · cierre magnético",
+    "descripcion": "Organizador forrado en cartón y eco cuero soft mate con cierre de presilla magnética. Incluye 70 hojas memo, 6 blocks de anotaciones diarias (lunes a sábado) y bolígrafo ecológico retráctil.",
+    "medidas": "20 x 14 cm",
+    "hojas": "70 rayadas + 6 blocks de 30",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/cuadernos/ow-cua-16-pizarnik-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-16-pizarnik-1-chica.webp",
+        "ancho": 925,
+        "alto": 925
+      },
+      {
+        "n": 3,
+        "src": "/productos/cuadernos/ow-cua-16-pizarnik-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-16-pizarnik-3-chica.webp",
+        "ancho": 800,
+        "alto": 800
+      },
+      {
+        "n": 4,
+        "src": "/productos/cuadernos/ow-cua-16-pizarnik-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-16-pizarnik-4-chica.webp",
+        "ancho": 1080,
+        "alto": 1080
+      }
+    ],
+    "compartir": "/productos/cuadernos/ow-cua-16-pizarnik-compartir.jpg",
+    "orden": 16
+  },
+  {
+    "codigo": "OW-CUA-17",
     "slug": "puig",
     "nombre": "Puig",
     "catalogo": "cuadernos",
@@ -4513,59 +4739,59 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-14-puig-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-1-chica.webp",
         "ancho": 950,
         "alto": 950
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-14-puig-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-2-chica.webp",
         "ancho": 700,
         "alto": 700
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-14-puig-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-14-puig-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-4-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-14-puig-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-14-puig-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-7-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-14-puig-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-14-puig-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-17-puig-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-17-puig-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-14-puig-compartir.jpg",
-    "orden": 14
+    "compartir": "/productos/cuadernos/ow-cua-17-puig-compartir.jpg",
+    "orden": 17
   },
   {
-    "codigo": "OW-CUA-15",
+    "codigo": "OW-CUA-18",
     "slug": "quino",
     "nombre": "Quino",
     "catalogo": "cuadernos",
@@ -4583,52 +4809,52 @@
     "fotos": [
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-15-quino-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 17,
-        "src": "/productos/cuadernos/ow-cua-15-quino-17.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-17-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-17.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-17-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 12,
-        "src": "/productos/cuadernos/ow-cua-15-quino-12.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-12-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-12.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-12-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-15-quino-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-15-quino-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 9,
-        "src": "/productos/cuadernos/ow-cua-15-quino-9.webp",
-        "chica": "/productos/cuadernos/ow-cua-15-quino-9-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-18-quino-9.webp",
+        "chica": "/productos/cuadernos/ow-cua-18-quino-9-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-15-quino-compartir.jpg",
-    "orden": 15
+    "compartir": "/productos/cuadernos/ow-cua-18-quino-compartir.jpg",
+    "orden": 18
   },
   {
-    "codigo": "OW-CUA-16",
+    "codigo": "OW-CUA-19",
     "slug": "sarmiento",
     "nombre": "Sarmiento",
     "catalogo": "cuadernos",
@@ -4643,38 +4869,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-16-sarmiento-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-16-sarmiento-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-19-sarmiento-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-19-sarmiento-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-16-sarmiento-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-16-sarmiento-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-19-sarmiento-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-19-sarmiento-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-16-sarmiento-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-16-sarmiento-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-19-sarmiento-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-19-sarmiento-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-16-sarmiento-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-16-sarmiento-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-19-sarmiento-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-19-sarmiento-4-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-16-sarmiento-compartir.jpg",
-    "orden": 16
+    "compartir": "/productos/cuadernos/ow-cua-19-sarmiento-compartir.jpg",
+    "orden": 19
   },
   {
-    "codigo": "OW-CUA-17",
+    "codigo": "OW-CUA-20",
     "slug": "walsh",
     "nombre": "Walsh",
     "catalogo": "cuadernos",
@@ -4692,52 +4918,52 @@
     "fotos": [
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-8-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 12,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-12.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-12-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-12.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-12-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 15,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-15.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-15-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-15.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-15-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-17-walsh-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-17-walsh-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-20-walsh-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-20-walsh-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-17-walsh-compartir.jpg",
-    "orden": 17
+    "compartir": "/productos/cuadernos/ow-cua-20-walsh-compartir.jpg",
+    "orden": 20
   },
   {
-    "codigo": "OW-CUA-18",
+    "codigo": "OW-CUA-21",
     "slug": "storni-flex",
     "nombre": "Storni Flex",
     "catalogo": "cuadernos",
@@ -4757,73 +4983,73 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-1-chica.webp",
         "ancho": 1130,
         "alto": 1130
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-4-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-5-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-6-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-7-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-8-chica.webp",
         "ancho": 800,
         "alto": 800
       },
       {
         "n": 9,
-        "src": "/productos/cuadernos/ow-cua-18-storni-flex-9.webp",
-        "chica": "/productos/cuadernos/ow-cua-18-storni-flex-9-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-21-storni-flex-9.webp",
+        "chica": "/productos/cuadernos/ow-cua-21-storni-flex-9-chica.webp",
         "ancho": 800,
         "alto": 800
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-18-storni-flex-compartir.jpg",
-    "orden": 18
+    "compartir": "/productos/cuadernos/ow-cua-21-storni-flex-compartir.jpg",
+    "orden": 21
   },
   {
-    "codigo": "OW-CUA-19",
+    "codigo": "OW-CUA-22",
     "slug": "fontanarrosa",
     "nombre": "Fontanarrosa",
     "catalogo": "cuadernos",
@@ -4843,59 +5069,59 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-4-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/cuadernos/ow-cua-19-fontanarrosa-7.webp",
-        "chica": "/productos/cuadernos/ow-cua-19-fontanarrosa-7-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-7.webp",
+        "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-7-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-19-fontanarrosa-compartir.jpg",
-    "orden": 19
+    "compartir": "/productos/cuadernos/ow-cua-22-fontanarrosa-compartir.jpg",
+    "orden": 22
   },
   {
-    "codigo": "OW-CUA-20",
+    "codigo": "OW-CUA-23",
     "slug": "hernandez",
     "nombre": "Hernández",
     "catalogo": "cuadernos",
@@ -4911,45 +5137,45 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-20-hernandez-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-20-hernandez-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-23-hernandez-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-23-hernandez-1-chica.webp",
         "ancho": 700,
         "alto": 700
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-20-hernandez-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-20-hernandez-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-23-hernandez-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-23-hernandez-2-chica.webp",
         "ancho": 700,
         "alto": 700
       },
       {
         "n": 11,
-        "src": "/productos/cuadernos/ow-cua-20-hernandez-11.webp",
-        "chica": "/productos/cuadernos/ow-cua-20-hernandez-11-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-23-hernandez-11.webp",
+        "chica": "/productos/cuadernos/ow-cua-23-hernandez-11-chica.webp",
         "ancho": 940,
         "alto": 940
       },
       {
         "n": 10,
-        "src": "/productos/cuadernos/ow-cua-20-hernandez-10.webp",
-        "chica": "/productos/cuadernos/ow-cua-20-hernandez-10-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-23-hernandez-10.webp",
+        "chica": "/productos/cuadernos/ow-cua-23-hernandez-10-chica.webp",
         "ancho": 850,
         "alto": 850
       },
       {
         "n": 8,
-        "src": "/productos/cuadernos/ow-cua-20-hernandez-8.webp",
-        "chica": "/productos/cuadernos/ow-cua-20-hernandez-8-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-23-hernandez-8.webp",
+        "chica": "/productos/cuadernos/ow-cua-23-hernandez-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-20-hernandez-compartir.jpg",
-    "orden": 20
+    "compartir": "/productos/cuadernos/ow-cua-23-hernandez-compartir.jpg",
+    "orden": 23
   },
   {
-    "codigo": "OW-CUA-21",
+    "codigo": "OW-CUA-24",
     "slug": "guiraldes",
     "nombre": "Güiraldes",
     "catalogo": "cuadernos",
@@ -4964,52 +5190,52 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-4-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-5-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-21-guiraldes-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-21-guiraldes-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-24-guiraldes-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-24-guiraldes-6-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-21-guiraldes-compartir.jpg",
-    "orden": 21
+    "compartir": "/productos/cuadernos/ow-cua-24-guiraldes-compartir.jpg",
+    "orden": 24
   },
   {
-    "codigo": "OW-CUA-22",
+    "codigo": "OW-CUA-25",
     "slug": "saer",
     "nombre": "Saer",
     "catalogo": "cuadernos",
@@ -5024,31 +5250,31 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-22-saer-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-22-saer-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-25-saer-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-25-saer-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-22-saer-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-22-saer-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-25-saer-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-25-saer-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-22-saer-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-22-saer-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-25-saer-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-25-saer-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-22-saer-compartir.jpg",
-    "orden": 22
+    "compartir": "/productos/cuadernos/ow-cua-25-saer-compartir.jpg",
+    "orden": 25
   },
   {
-    "codigo": "OW-CUA-23",
+    "codigo": "OW-CUA-26",
     "slug": "piglia",
     "nombre": "Piglia",
     "catalogo": "cuadernos",
@@ -5063,24 +5289,24 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-23-piglia-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-23-piglia-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-26-piglia-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-26-piglia-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-23-piglia-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-23-piglia-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-26-piglia-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-26-piglia-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-23-piglia-compartir.jpg",
-    "orden": 23
+    "compartir": "/productos/cuadernos/ow-cua-26-piglia-compartir.jpg",
+    "orden": 26
   },
   {
-    "codigo": "OW-CUA-24",
+    "codigo": "OW-CUA-27",
     "slug": "gelman",
     "nombre": "Gelman",
     "catalogo": "cuadernos",
@@ -5095,52 +5321,52 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-1-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-2-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-3-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 4,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-4.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-4-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-4-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 5,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-5.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-5-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-5-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 6,
-        "src": "/productos/cuadernos/ow-cua-24-gelman-6.webp",
-        "chica": "/productos/cuadernos/ow-cua-24-gelman-6-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-27-gelman-6.webp",
+        "chica": "/productos/cuadernos/ow-cua-27-gelman-6-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-24-gelman-compartir.jpg",
-    "orden": 24
+    "compartir": "/productos/cuadernos/ow-cua-27-gelman-compartir.jpg",
+    "orden": 27
   },
   {
-    "codigo": "OW-CUA-25",
+    "codigo": "OW-CUA-28",
     "slug": "soriano",
     "nombre": "Soriano",
     "catalogo": "cuadernos",
@@ -5155,28 +5381,129 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/cuadernos/ow-cua-25-soriano-1.webp",
-        "chica": "/productos/cuadernos/ow-cua-25-soriano-1-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-28-soriano-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-28-soriano-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/cuadernos/ow-cua-25-soriano-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-25-soriano-2-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-28-soriano-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-28-soriano-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/cuadernos/ow-cua-25-soriano-3.webp",
-        "chica": "/productos/cuadernos/ow-cua-25-soriano-3-chica.webp",
+        "src": "/productos/cuadernos/ow-cua-28-soriano-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-28-soriano-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/cuadernos/ow-cua-25-soriano-compartir.jpg",
-    "orden": 25
+    "compartir": "/productos/cuadernos/ow-cua-28-soriano-compartir.jpg",
+    "orden": 28
+  },
+  {
+    "codigo": "OW-CUA-29",
+    "slug": "denevi",
+    "nombre": "Denevi",
+    "catalogo": "cuadernos",
+    "seccion": "Anotadores",
+    "tipo": "Eco cuero · mini",
+    "descripcion": "Mini cuaderno forrado en eco cuero soft mate con banda elástica al tono, señalador y bolígrafo retráctil al tono. Presentado en estuche de cartulina kraft.",
+    "medidas": "10,3 x 7,4 cm",
+    "hojas": "76 rayadas",
+    "colores": [
+      "Blanco",
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/cuadernos/ow-cua-29-denevi-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-29-denevi-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/cuadernos/ow-cua-29-denevi-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-29-denevi-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/cuadernos/ow-cua-29-denevi-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-29-denevi-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/cuadernos/ow-cua-29-denevi-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-29-denevi-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/cuadernos/ow-cua-29-denevi-compartir.jpg",
+    "orden": 29
+  },
+  {
+    "codigo": "OW-CUA-30",
+    "slug": "bayer",
+    "nombre": "Bayer",
+    "catalogo": "cuadernos",
+    "seccion": "Anotadores",
+    "tipo": "Eco cuero · angosto",
+    "descripcion": "Libreta angosta forrada en eco cuero soft mate con banda elástica al tono, portabolígrafo y señalador. Incluye bolígrafo retráctil de fibra de trigo y ABS. Estuche de cartulina kraft.",
+    "medidas": "9 x 14,3 cm",
+    "hojas": "80 (de 14 x 7 cm)",
+    "colores": [
+      "Gris",
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/cuadernos/ow-cua-30-bayer-1.webp",
+        "chica": "/productos/cuadernos/ow-cua-30-bayer-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/cuadernos/ow-cua-30-bayer-2.webp",
+        "chica": "/productos/cuadernos/ow-cua-30-bayer-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/cuadernos/ow-cua-30-bayer-3.webp",
+        "chica": "/productos/cuadernos/ow-cua-30-bayer-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/cuadernos/ow-cua-30-bayer-4.webp",
+        "chica": "/productos/cuadernos/ow-cua-30-bayer-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/cuadernos/ow-cua-30-bayer-5.webp",
+        "chica": "/productos/cuadernos/ow-cua-30-bayer-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/cuadernos/ow-cua-30-bayer-compartir.jpg",
+    "orden": 30
   },
   {
     "codigo": "OW-OFI-01",
@@ -6020,6 +6347,113 @@
   },
   {
     "codigo": "OW-OFI-18",
+    "slug": "wulff",
+    "nombre": "Wulff",
+    "catalogo": "oficina",
+    "seccion": "Útiles y tecnología",
+    "tipo": "Soporte para celular",
+    "descripcion": "Soporte imantado para celular con tarjetero, fácil de llevar. Sostiene el teléfono en horizontal o vertical. En estuche de cartulina blanca.",
+    "medidas": "6,5 x 9,4 cm",
+    "colores": [
+      "Blanco",
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/oficina/ow-ofi-18-wulff-1.webp",
+        "chica": "/productos/oficina/ow-ofi-18-wulff-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/oficina/ow-ofi-18-wulff-2.webp",
+        "chica": "/productos/oficina/ow-ofi-18-wulff-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/oficina/ow-ofi-18-wulff-3.webp",
+        "chica": "/productos/oficina/ow-ofi-18-wulff-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/oficina/ow-ofi-18-wulff-4.webp",
+        "chica": "/productos/oficina/ow-ofi-18-wulff-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/oficina/ow-ofi-18-wulff-5.webp",
+        "chica": "/productos/oficina/ow-ofi-18-wulff-5-chica.webp",
+        "ancho": 641,
+        "alto": 465
+      }
+    ],
+    "compartir": "/productos/oficina/ow-ofi-18-wulff-compartir.jpg",
+    "orden": 18
+  },
+  {
+    "codigo": "OW-OFI-19",
+    "slug": "raggio",
+    "nombre": "Raggio",
+    "catalogo": "oficina",
+    "seccion": "Útiles y tecnología",
+    "tipo": "Soporte para celular",
+    "descripcion": "Soporte para celular liviano y fácil de llevar. Sostiene el teléfono en horizontal o vertical.",
+    "medidas": "5,3 x 8,5 cm",
+    "colores": [
+      "Blanco",
+      "Gris",
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/oficina/ow-ofi-19-raggio-1.webp",
+        "chica": "/productos/oficina/ow-ofi-19-raggio-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/oficina/ow-ofi-19-raggio-2.webp",
+        "chica": "/productos/oficina/ow-ofi-19-raggio-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/oficina/ow-ofi-19-raggio-3.webp",
+        "chica": "/productos/oficina/ow-ofi-19-raggio-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/oficina/ow-ofi-19-raggio-4.webp",
+        "chica": "/productos/oficina/ow-ofi-19-raggio-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/oficina/ow-ofi-19-raggio-5.webp",
+        "chica": "/productos/oficina/ow-ofi-19-raggio-5-chica.webp",
+        "ancho": 747,
+        "alto": 542
+      }
+    ],
+    "compartir": "/productos/oficina/ow-ofi-19-raggio-compartir.jpg",
+    "orden": 19
+  },
+  {
+    "codigo": "OW-OFI-20",
     "slug": "kavanagh-mini",
     "nombre": "Kavanagh Mini",
     "catalogo": "oficina",
@@ -6033,17 +6467,17 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-18-kavanagh-mini-2.webp",
-        "chica": "/productos/oficina/ow-ofi-18-kavanagh-mini-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-20-kavanagh-mini-2.webp",
+        "chica": "/productos/oficina/ow-ofi-20-kavanagh-mini-2-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-18-kavanagh-mini-compartir.jpg",
-    "orden": 18
+    "compartir": "/productos/oficina/ow-ofi-20-kavanagh-mini-compartir.jpg",
+    "orden": 20
   },
   {
-    "codigo": "OW-OFI-19",
+    "codigo": "OW-OFI-21",
     "slug": "kavanagh",
     "nombre": "Kavanagh",
     "catalogo": "oficina",
@@ -6059,24 +6493,24 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-19-kavanagh-2.webp",
-        "chica": "/productos/oficina/ow-ofi-19-kavanagh-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-kavanagh-2.webp",
+        "chica": "/productos/oficina/ow-ofi-21-kavanagh-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-19-kavanagh-3.webp",
-        "chica": "/productos/oficina/ow-ofi-19-kavanagh-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-kavanagh-3.webp",
+        "chica": "/productos/oficina/ow-ofi-21-kavanagh-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-19-kavanagh-compartir.jpg",
-    "orden": 19
+    "compartir": "/productos/oficina/ow-ofi-21-kavanagh-compartir.jpg",
+    "orden": 21
   },
   {
-    "codigo": "OW-OFI-20",
+    "codigo": "OW-OFI-22",
     "slug": "gran-kavanagh",
     "nombre": "Gran Kavanagh",
     "catalogo": "oficina",
@@ -6092,24 +6526,24 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-20-gran-kavanagh-2.webp",
-        "chica": "/productos/oficina/ow-ofi-20-gran-kavanagh-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-22-gran-kavanagh-2.webp",
+        "chica": "/productos/oficina/ow-ofi-22-gran-kavanagh-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-20-gran-kavanagh-3.webp",
-        "chica": "/productos/oficina/ow-ofi-20-gran-kavanagh-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-22-gran-kavanagh-3.webp",
+        "chica": "/productos/oficina/ow-ofi-22-gran-kavanagh-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-20-gran-kavanagh-compartir.jpg",
-    "orden": 20
+    "compartir": "/productos/oficina/ow-ofi-22-gran-kavanagh-compartir.jpg",
+    "orden": 22
   },
   {
-    "codigo": "OW-OFI-21",
+    "codigo": "OW-OFI-23",
     "slug": "kavanagh-portalapiz",
     "nombre": "Kavanagh Portalápiz",
     "catalogo": "oficina",
@@ -6125,24 +6559,24 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-21-kavanagh-portalapiz-2.webp",
-        "chica": "/productos/oficina/ow-ofi-21-kavanagh-portalapiz-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-2.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-21-kavanagh-portalapiz-3.webp",
-        "chica": "/productos/oficina/ow-ofi-21-kavanagh-portalapiz-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-3.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-21-kavanagh-portalapiz-compartir.jpg",
-    "orden": 21
+    "compartir": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-compartir.jpg",
+    "orden": 23
   },
   {
-    "codigo": "OW-OFI-22",
+    "codigo": "OW-OFI-24",
     "slug": "colon",
     "nombre": "Colón",
     "catalogo": "oficina",
@@ -6163,87 +6597,87 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-22-colon-2.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-2.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-22-colon-3.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-3.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-3-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-22-colon-4.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-4.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-4-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 5,
-        "src": "/productos/oficina/ow-ofi-22-colon-5.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-5-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-5.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-5-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 6,
-        "src": "/productos/oficina/ow-ofi-22-colon-6.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-6-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-6.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-6-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 7,
-        "src": "/productos/oficina/ow-ofi-22-colon-7.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-7-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-7.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-7-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 8,
-        "src": "/productos/oficina/ow-ofi-22-colon-8.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-8-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-8.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-8-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 9,
-        "src": "/productos/oficina/ow-ofi-22-colon-9.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-9-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-9.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-9-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 10,
-        "src": "/productos/oficina/ow-ofi-22-colon-10.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-10-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-10.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-10-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 11,
-        "src": "/productos/oficina/ow-ofi-22-colon-11.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-11-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-11.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-11-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 12,
-        "src": "/productos/oficina/ow-ofi-22-colon-12.webp",
-        "chica": "/productos/oficina/ow-ofi-22-colon-12-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-colon-12.webp",
+        "chica": "/productos/oficina/ow-ofi-24-colon-12-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-22-colon-compartir.jpg",
-    "orden": 22
+    "compartir": "/productos/oficina/ow-ofi-24-colon-compartir.jpg",
+    "orden": 24
   },
   {
-    "codigo": "OW-OFI-23",
+    "codigo": "OW-OFI-25",
     "slug": "cervantes",
     "nombre": "Cervantes",
     "catalogo": "oficina",
@@ -6262,24 +6696,24 @@
     "fotos": [
       {
         "n": 5,
-        "src": "/productos/oficina/ow-ofi-23-cervantes-5.webp",
-        "chica": "/productos/oficina/ow-ofi-23-cervantes-5-chica.webp",
+        "src": "/productos/oficina/ow-ofi-25-cervantes-5.webp",
+        "chica": "/productos/oficina/ow-ofi-25-cervantes-5-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 9,
-        "src": "/productos/oficina/ow-ofi-23-cervantes-9.webp",
-        "chica": "/productos/oficina/ow-ofi-23-cervantes-9-chica.webp",
+        "src": "/productos/oficina/ow-ofi-25-cervantes-9.webp",
+        "chica": "/productos/oficina/ow-ofi-25-cervantes-9-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-23-cervantes-compartir.jpg",
-    "orden": 23
+    "compartir": "/productos/oficina/ow-ofi-25-cervantes-compartir.jpg",
+    "orden": 25
   },
   {
-    "codigo": "OW-OFI-24",
+    "codigo": "OW-OFI-26",
     "slug": "colon-tarjetero",
     "nombre": "Colón Tarjetero",
     "catalogo": "oficina",
@@ -6294,21 +6728,21 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-24-colon-tarjetero-2.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-tarjetero-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-tarjetero-2.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-tarjetero-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-24-colon-tarjetero-4.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-tarjetero-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-tarjetero-4.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-tarjetero-4-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-24-colon-tarjetero-compartir.jpg",
-    "orden": 24
+    "compartir": "/productos/oficina/ow-ofi-26-colon-tarjetero-compartir.jpg",
+    "orden": 26
   },
   {
     "codigo": "OW-MAR-01",
@@ -7553,11 +7987,11 @@
   },
   {
     "codigo": "OW-PAR-01",
-    "slug": "paraguas-ejecutivo-de-madera",
-    "nombre": "Paraguas ejecutivo de madera",
+    "slug": "hornero",
+    "nombre": "Hornero",
     "catalogo": "paraguas",
     "seccion": "Ejecutivos",
-    "tipo": "Paraguas ejecutivo",
+    "tipo": "Paraguas ejecutivo de madera",
     "descripcion": "Paraguas ejecutivo con mango curvo de madera. Incluye funda.",
     "medidas": "Largo 89 a 90 cm · Ø 100 cm",
     "colores": [
@@ -7572,113 +8006,113 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-1.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-1.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-1-chica.webp",
         "ancho": 1129,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-2.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-2.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-2-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-3.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-3.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-3-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-4.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-4.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-4-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-5.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-5.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-5-chica.webp",
         "ancho": 600,
         "alto": 737
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-6.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-6.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-6-chica.webp",
         "ancho": 600,
         "alto": 737
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-7.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-7.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-7-chica.webp",
         "ancho": 600,
         "alto": 737
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-8.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-8.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-8-chica.webp",
         "ancho": 900,
         "alto": 900
       },
       {
         "n": 9,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-9.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-9-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-9.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-9-chica.webp",
         "ancho": 752,
         "alto": 710
       },
       {
         "n": 10,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-10.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-10-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-10.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-10-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 11,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-11.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-11-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-11.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-11-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 12,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-12.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-12-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-12.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-12-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 13,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-13.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-13-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-13.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-13-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
         "n": 14,
-        "src": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-14.webp",
-        "chica": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-14-chica.webp",
+        "src": "/productos/paraguas/ow-par-01-hornero-14.webp",
+        "chica": "/productos/paraguas/ow-par-01-hornero-14-chica.webp",
         "ancho": 1080,
         "alto": 1080
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-01-paraguas-ejecutivo-de-madera-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-01-hornero-compartir.jpg",
     "orden": 1
   },
   {
     "codigo": "OW-PAR-02",
-    "slug": "paraguas-ejecutivo-con-mango-de-goma",
-    "nombre": "Paraguas ejecutivo con mango de goma",
+    "slug": "cardenal",
+    "nombre": "Cardenal",
     "catalogo": "paraguas",
     "seccion": "Ejecutivos",
-    "tipo": "Paraguas ejecutivo",
+    "tipo": "Paraguas ejecutivo con mango de goma",
     "descripcion": "Paraguas ejecutivo de apertura automática con mango curvo de goma. Varillas de apertura metálicas dobles, puntera metálica y tela PG Fabric.",
     "medidas": "Largo 78 cm · Ø 104 cm",
     "colores": [
@@ -7690,71 +8124,71 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-1.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-1.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-1-chica.webp",
         "ancho": 1140,
         "alto": 1127
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-2.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-2.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-3.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-3.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-4.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-4.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-5.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-5.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-6.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-6.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-7.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-7.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-8.webp",
-        "chica": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-02-cardenal-8.webp",
+        "chica": "/productos/paraguas/ow-par-02-cardenal-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-02-paraguas-ejecutivo-con-mango-de-goma-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-02-cardenal-compartir.jpg",
     "orden": 2
   },
   {
     "codigo": "OW-PAR-03",
-    "slug": "paraguas-ejecutivo-con-mango-plastico",
-    "nombre": "Paraguas ejecutivo con mango plástico",
+    "slug": "calandria",
+    "nombre": "Calandria",
     "catalogo": "paraguas",
     "seccion": "Ejecutivos",
-    "tipo": "Paraguas ejecutivo",
+    "tipo": "Paraguas ejecutivo con mango plástico",
     "descripcion": "Paraguas automático con estructura metálica y empuñadura curva plástica. Tela de poliéster de 8 gajos con cierre de velcro.",
     "medidas": "Largo 85 cm · Ø 105 cm",
     "colores": [
@@ -7765,71 +8199,71 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-1.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-1.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-1-chica.webp",
         "ancho": 1200,
         "alto": 1063
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-2.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-2.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-2-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-3.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-3.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-3-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-4.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-4.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-4-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-5.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-5.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-5-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-6.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-6.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-6-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-7.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-7.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-7-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-8.webp",
-        "chica": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-03-calandria-8.webp",
+        "chica": "/productos/paraguas/ow-par-03-calandria-8-chica.webp",
         "ancho": 977,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-03-paraguas-ejecutivo-con-mango-plastico-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-03-calandria-compartir.jpg",
     "orden": 3
   },
   {
     "codigo": "OW-PAR-04",
-    "slug": "paraguas-plegable-con-mosqueton",
-    "nombre": "Paraguas plegable con mosquetón",
+    "slug": "benteveo",
+    "nombre": "Benteveo",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
-    "tipo": "Paraguas plegable",
+    "tipo": "Paraguas plegable con mosquetón",
     "descripcion": "Paraguas plegable de apertura y cierre automático, de 8 gajos. Eje y varillas metálicas, mango de plástico con mosquetón para colgar y cierre con correa de velcro. Incluye funda.",
     "medidas": "Ø 95 cm · Largo abierto 62 cm · Largo cerrado 33 cm",
     "colores": [
@@ -7840,71 +8274,71 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-1.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-1.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-1-chica.webp",
         "ancho": 1200,
         "alto": 1064
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-2.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-2.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-3.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-3.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-4.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-4.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-5.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-5.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-6.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-6.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-7.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-7.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-8.webp",
-        "chica": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-04-benteveo-8.webp",
+        "chica": "/productos/paraguas/ow-par-04-benteveo-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-04-paraguas-plegable-con-mosqueton-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-04-benteveo-compartir.jpg",
     "orden": 4
   },
   {
     "codigo": "OW-PAR-05",
-    "slug": "paraguas-compacto-automatico",
-    "nombre": "Paraguas compacto automático",
+    "slug": "zorzal",
+    "nombre": "Zorzal",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
-    "tipo": "Paraguas plegable",
+    "tipo": "Paraguas compacto automático",
     "descripcion": "Paraguas compacto de 22″ y 8 paneles, de nailon 190T. Estructura metálica negra de tres pliegues, varillas de fibra de vidrio, apertura automática, mango ergonómico y correa al tono. Incluye funda.",
     "medidas": "Largo 53,5 cm · Ø 94 cm abierto",
     "colores": [
@@ -7919,78 +8353,78 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-1.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-1.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-1-chica.webp",
         "ancho": 1004,
         "alto": 673
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-2.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-2.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-2-chica.webp",
         "ancho": 1004,
         "alto": 1004
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-3.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-3.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-3-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-4.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-4.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-4-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-5.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-5.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-5-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-6.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-6.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-6-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-7.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-7.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-7-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-8.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-8.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-8-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 9,
-        "src": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-9.webp",
-        "chica": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-9-chica.webp",
+        "src": "/productos/paraguas/ow-par-05-zorzal-9.webp",
+        "chica": "/productos/paraguas/ow-par-05-zorzal-9-chica.webp",
         "ancho": 1100,
         "alto": 1100
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-05-paraguas-compacto-automatico-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-05-zorzal-compartir.jpg",
     "orden": 5
   },
   {
     "codigo": "OW-PAR-06",
-    "slug": "paraguas-mini-manual",
-    "nombre": "Paraguas mini manual",
+    "slug": "chingolo",
+    "nombre": "Chingolo",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
-    "tipo": "Paraguas plegable",
+    "tipo": "Paraguas mini manual",
     "descripcion": "Paraguas mini plegable de apertura manual en 2 tramos, ideal para llevar en mochila o cartera. Estructura metálica reforzada, mango plástico con correa para colgar y funda de protección.",
     "medidas": "Cerrado 24 cm · Abierto 55 cm · Ø 96 cm · 230 g",
     "colores": [
@@ -8001,83 +8435,92 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-1.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-1.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-1-chica.webp",
         "ancho": 1200,
         "alto": 1147
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-2.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-2.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-2-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-3.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-3.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-3-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-4.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-4.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-4-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-5.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-5.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-5-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-6.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-6.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-6-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-7.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-7.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-7-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-06-paraguas-mini-manual-8.webp",
-        "chica": "/productos/paraguas/ow-par-06-paraguas-mini-manual-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-06-chingolo-8.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-8-chica.webp",
         "ancho": 977,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-06-paraguas-mini-manual-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-06-chingolo-compartir.jpg",
     "orden": 6
   },
   {
     "codigo": "OW-PAR-07",
-    "slug": "paraguas-plegable-con-estuche",
-    "nombre": "Paraguas plegable con estuche",
+    "slug": "colibri",
+    "nombre": "Colibrí",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
-    "tipo": "Paraguas plegable",
+    "tipo": "Paraguas plegable con estuche",
     "descripcion": "Paraguas plegable con protección UV 50+ y estuche incluido. Mango redondo para colgar.",
     "medidas": "Ø 90 cm",
     "colores": [
       "Ver fotos"
     ],
-    "fotos": [],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/paraguas/ow-par-07-colibri-1.webp",
+        "chica": "/productos/paraguas/ow-par-07-colibri-1-chica.webp",
+        "ancho": 1128,
+        "alto": 1153
+      }
+    ],
+    "compartir": "/productos/paraguas/ow-par-07-colibri-compartir.jpg",
     "orden": 7
   },
   {
     "codigo": "OW-PAR-08",
-    "slug": "paraguas-invertido",
-    "nombre": "Paraguas invertido",
+    "slug": "tero",
+    "nombre": "Tero",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
     "tipo": "Paraguas invertido",
@@ -8087,29 +8530,36 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-08-paraguas-invertido-1.webp",
-        "chica": "/productos/paraguas/ow-par-08-paraguas-invertido-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-08-tero-1.webp",
+        "chica": "/productos/paraguas/ow-par-08-tero-1-chica.webp",
         "ancho": 997,
         "alto": 991
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-08-paraguas-invertido-2.webp",
-        "chica": "/productos/paraguas/ow-par-08-paraguas-invertido-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-08-tero-2.webp",
+        "chica": "/productos/paraguas/ow-par-08-tero-2-chica.webp",
         "ancho": 1080,
         "alto": 1080
+      },
+      {
+        "n": 3,
+        "src": "/productos/paraguas/ow-par-08-tero-3.webp",
+        "chica": "/productos/paraguas/ow-par-08-tero-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-08-paraguas-invertido-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-08-tero-compartir.jpg",
     "orden": 8
   },
   {
     "codigo": "OW-PAR-09",
-    "slug": "paraguas-automatico-con-mango-soft",
-    "nombre": "Paraguas automático con mango soft",
+    "slug": "jilguero",
+    "nombre": "Jilguero",
     "catalogo": "paraguas",
     "seccion": "Plegables y otros formatos",
-    "tipo": "Paraguas automático",
+    "tipo": "Paraguas automático con mango soft",
     "descripcion": "Paraguas de apertura automática con varas metálicas y mango soft.",
     "medidas": "Largo cerrado 94 cm · Abierto 125 cm",
     "colores": [
@@ -8122,57 +8572,57 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-1.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-09-jilguero-1.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-1-chica.webp",
         "ancho": 1200,
         "alto": 1145
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-2.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-09-jilguero-2.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-3.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-09-jilguero-3.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-4.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-09-jilguero-4.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/paraguas/ow-par-09-jilguero-5.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-6.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-6-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 7,
-        "src": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-7.webp",
-        "chica": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-09-jilguero-6.webp",
+        "chica": "/productos/paraguas/ow-par-09-jilguero-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-09-paraguas-automatico-con-mango-soft-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-09-jilguero-compartir.jpg",
     "orden": 9
   },
   {
     "codigo": "OW-PAR-10",
-    "slug": "paraguas-golf-automatico",
-    "nombre": "Paraguas golf automático",
+    "slug": "condor",
+    "nombre": "Cóndor",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
+    "tipo": "Paraguas golf automático",
     "descripcion": "Paraguas golf de apertura automática con estructura de fibra y mango recto antideslizante de goma EVA.",
     "medidas": "Largo 100 cm · Ø 130 cm",
     "colores": [
@@ -8189,71 +8639,71 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-1.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-1.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-1-chica.webp",
         "ancho": 777,
         "alto": 658
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-2.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-2.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-2-chica.webp",
         "ancho": 1100,
         "alto": 1100
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-3.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-3.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-3-chica.webp",
         "ancho": 600,
         "alto": 390
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-4.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-4.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-4-chica.webp",
         "ancho": 600,
         "alto": 478
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-5.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-5.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-5-chica.webp",
         "ancho": 600,
         "alto": 478
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-6.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-6.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-6-chica.webp",
         "ancho": 600,
         "alto": 478
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-7.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-7.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-7-chica.webp",
         "ancho": 802,
         "alto": 686
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-8.webp",
-        "chica": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-10-condor-8.webp",
+        "chica": "/productos/paraguas/ow-par-10-condor-8-chica.webp",
         "ancho": 802,
         "alto": 686
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-10-paraguas-golf-automatico-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-10-condor-compartir.jpg",
     "orden": 10
   },
   {
     "codigo": "OW-PAR-11",
-    "slug": "paraguas-golf-automatico-metalico",
-    "nombre": "Paraguas golf automático metálico",
+    "slug": "halcon",
+    "nombre": "Halcón",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
+    "tipo": "Paraguas golf automático metálico",
     "descripcion": "Paraguas golf de apertura automática con vara principal y varillas metálicas, puntera metálica y mango de goma con detalle en PVC del color de la tela. Tela de poliéster 190T.",
     "medidas": "Largo 89 cm · Ø 112 cm",
     "colores": [
@@ -8263,271 +8713,266 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-1.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-1.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-1-chica.webp",
         "ancho": 1200,
         "alto": 980
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-2.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-2.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-3.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-3.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-4.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-4.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-5.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-5.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-6.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-6.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-7.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-7.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-8.webp",
-        "chica": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-11-halcon-8.webp",
+        "chica": "/productos/paraguas/ow-par-11-halcon-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-11-paraguas-golf-automatico-metalico-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-11-halcon-compartir.jpg",
     "orden": 11
   },
   {
     "codigo": "OW-PAR-12",
-    "slug": "paraguas-golf-antiviento",
-    "nombre": "Paraguas golf antiviento",
+    "slug": "albatros",
+    "nombre": "Albatros",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
-    "descripcion": "Paraguas golf con sistema antiviento y estructura de fibra, con mango ergonómico. Tela de poliéster con cierre de velcro.",
-    "medidas": "Largo 97 a 104 cm · Ø 140 cm",
-    "colores": [
-      "Azul",
-      "Azul francia",
-      "Blanco y azul",
-      "Blanco y azul francia",
-      "Blanco y rojo",
-      "Celeste y blanco",
-      "Negro",
-      "Verde inglés y blanco"
-    ],
+    "tipo": "Paraguas golf antiviento",
+    "descripcion": "Paraguas golf antiviento de doble capa, con apertura automática y ocho varillas dobles de fibra. Mango ergonómico de foam y doble tira de cierre. Incluye funda.",
+    "medidas": "Largo 104 cm · Ø 140 cm",
+    "colores": [],
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-1.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-12-albatros-1.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-1-chica.webp",
         "ancho": 1059,
         "alto": 978
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-2.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-2-chica.webp",
-        "ancho": 977,
+        "src": "/productos/paraguas/ow-par-12-albatros-2.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-2-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-3.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-3-chica.webp",
-        "ancho": 977,
+        "src": "/productos/paraguas/ow-par-12-albatros-3.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-3-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-4.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-4-chica.webp",
-        "ancho": 977,
+        "src": "/productos/paraguas/ow-par-12-albatros-4.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-4-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-5.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-5-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 6,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-6.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-6-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 7,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-7.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-7-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 8,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-8.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-8-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 9,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-9.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-9-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 10,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-10.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-10-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 11,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-11.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-11-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 12,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-12.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-12-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 13,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-13.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-13-chica.webp",
+        "src": "/productos/paraguas/ow-par-12-albatros-5.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-5-chica.webp",
         "ancho": 1135,
         "alto": 1200
       },
       {
-        "n": 14,
-        "src": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-14.webp",
-        "chica": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-14-chica.webp",
+        "n": 6,
+        "src": "/productos/paraguas/ow-par-12-albatros-6.webp",
+        "chica": "/productos/paraguas/ow-par-12-albatros-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-12-paraguas-golf-antiviento-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-12-albatros-compartir.jpg",
     "orden": 12
   },
   {
     "codigo": "OW-PAR-13",
-    "slug": "paraguas-golf-manual",
-    "nombre": "Paraguas golf manual",
+    "slug": "petrel",
+    "nombre": "Petrel",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
-    "descripcion": "Paraguas golf de 8 paneles con apertura manual. Eje central de acero de 14 mm, tela de poliéster y mango recto antideslizante de goma EVA.",
-    "medidas": "Ø 130 cm",
+    "tipo": "Paraguas golf manual",
+    "descripcion": "Paraguas golf de 8 gajos con apertura manual y mango recto antideslizante. Tela de poliéster.",
+    "medidas": "Ø 130 a 140 cm",
     "colores": [
       "Azul",
+      "Azul francia",
       "Blanco",
-      "Celeste y blanco",
       "Negro",
+      "Blanco y azul",
+      "Blanco y azul francia",
+      "Celeste y blanco",
       "Rojo y blanco",
-      "Verde y blanco"
+      "Verde y blanco",
+      "Verde inglés y blanco"
     ],
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-1.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-13-petrel-1.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-1-chica.webp",
         "ancho": 1198,
         "alto": 995
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-2.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-13-petrel-2.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-2-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/paraguas/ow-par-13-petrel-3.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-3-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/paraguas/ow-par-13-petrel-4.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-4-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/paraguas/ow-par-13-petrel-5.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-5-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 6,
+        "src": "/productos/paraguas/ow-par-13-petrel-6.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-6-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 7,
+        "src": "/productos/paraguas/ow-par-13-petrel-7.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-7-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 8,
+        "src": "/productos/paraguas/ow-par-13-petrel-8.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-8-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 9,
+        "src": "/productos/paraguas/ow-par-13-petrel-9.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-9-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
+        "n": 10,
+        "src": "/productos/paraguas/ow-par-13-petrel-10.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-10-chica.webp",
         "ancho": 1200,
         "alto": 1002
       },
       {
-        "n": 3,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-3.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-3-chica.webp",
+        "n": 11,
+        "src": "/productos/paraguas/ow-par-13-petrel-11.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-11-chica.webp",
         "ancho": 1200,
         "alto": 1026
       },
       {
-        "n": 4,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-4.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-4-chica.webp",
+        "n": 12,
+        "src": "/productos/paraguas/ow-par-13-petrel-12.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-12-chica.webp",
         "ancho": 900,
         "alto": 900
       },
       {
-        "n": 5,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-5.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-5-chica.webp",
+        "n": 13,
+        "src": "/productos/paraguas/ow-par-13-petrel-13.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-13-chica.webp",
         "ancho": 1000,
         "alto": 1000
       },
       {
-        "n": 6,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-6.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-6-chica.webp",
+        "n": 14,
+        "src": "/productos/paraguas/ow-par-13-petrel-14.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-14-chica.webp",
         "ancho": 1200,
         "alto": 1093
       },
       {
-        "n": 7,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-7.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-7-chica.webp",
+        "n": 15,
+        "src": "/productos/paraguas/ow-par-13-petrel-15.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-15-chica.webp",
         "ancho": 1200,
         "alto": 1002
       },
       {
-        "n": 8,
-        "src": "/productos/paraguas/ow-par-13-paraguas-golf-manual-8.webp",
-        "chica": "/productos/paraguas/ow-par-13-paraguas-golf-manual-8-chica.webp",
+        "n": 16,
+        "src": "/productos/paraguas/ow-par-13-petrel-16.webp",
+        "chica": "/productos/paraguas/ow-par-13-petrel-16-chica.webp",
         "ancho": 1000,
         "alto": 1000
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-13-paraguas-golf-manual-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-13-petrel-compartir.jpg",
     "orden": 13
   },
   {
     "codigo": "OW-PAR-14",
-    "slug": "paraguas-golf-manual-con-mango-soft",
-    "nombre": "Paraguas golf manual con mango soft",
+    "slug": "gaviota",
+    "nombre": "Gaviota",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
+    "tipo": "Paraguas golf manual con mango soft",
     "descripcion": "Paraguas golf de apertura manual con mango soft anatómico y franja del color de la tela. Vara principal y varillas metálicas dobles, puntera metálica. Tela de poliéster 190T.",
     "medidas": "Largo 93 cm · Ø 120 cm",
     "colores": [
@@ -8538,71 +8983,78 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-1.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-1.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-1-chica.webp",
         "ancho": 1200,
         "alto": 1193
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-2.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-2.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-3.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-3.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-4.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-4.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-5.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-5.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-6.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-6.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-7.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-7.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-8.webp",
-        "chica": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-14-gaviota-8.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-8-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 9,
+        "src": "/productos/paraguas/ow-par-14-gaviota-9.webp",
+        "chica": "/productos/paraguas/ow-par-14-gaviota-9-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-14-paraguas-golf-manual-con-mango-soft-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-14-gaviota-compartir.jpg",
     "orden": 14
   },
   {
     "codigo": "OW-PAR-15",
-    "slug": "paraguas-golf-con-mango-de-foam",
-    "nombre": "Paraguas golf con mango de foam",
+    "slug": "chaja",
+    "nombre": "Chajá",
     "catalogo": "paraguas",
     "seccion": "Golf",
-    "tipo": "Paraguas golf",
+    "tipo": "Paraguas golf con mango de foam",
     "descripcion": "Paraguas golf con vara y sistema de metal recubierto en PVC, y mango de foam.",
     "medidas": "Largo cerrado 100 cm · Ø 130 cm abierto",
     "colores": [
@@ -8616,62 +9068,62 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-1.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-1-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-1.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-1-chica.webp",
         "ancho": 1177,
         "alto": 1050
       },
       {
         "n": 2,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-2.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-2-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-2.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-3.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-3-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-3.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-4.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-4-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-4.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-5.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-5-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-5.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-5-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-6.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-6-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-6.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-6-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-7.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-7-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-7.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-7-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
-        "src": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-8.webp",
-        "chica": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-8-chica.webp",
+        "src": "/productos/paraguas/ow-par-15-chaja-8.webp",
+        "chica": "/productos/paraguas/ow-par-15-chaja-8-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/paraguas/ow-par-15-paraguas-golf-con-mango-de-foam-compartir.jpg",
+    "compartir": "/productos/paraguas/ow-par-15-chaja-compartir.jpg",
     "orden": 15
   }
 ]

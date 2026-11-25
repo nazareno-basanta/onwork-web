@@ -42,7 +42,9 @@ function personalizado(texto: string) {
 export function tituloProducto({ nombre, tipo, catalogo }: DatosSeo) {
   if (!tipo) return `${nombre} · ${catalogo}`;
   const t = sinParentesis(tipo);
-  // Paraguas y algunos más ya dicen el tipo en el nombre ("Paraguas golf manual").
+  // Si el nombre ya dice el tipo, no se repite. Desde el 25/11/2026 ningún
+  // producto lo hace (Paraguas pasó a nombres de aves: "Petrel · Paraguas golf
+  // manual personalizado"), pero queda por si vuelve a pasar.
   if (normalizar(nombre).startsWith(normalizar(t))) {
     const p = personalizado(nombre);
     return p ? `${nombre} ${p}` : `${nombre} · ${catalogo}`;

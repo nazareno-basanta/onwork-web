@@ -19,6 +19,10 @@ test("título: sin paréntesis, y sin repetir el tipo que ya está en el nombre"
     tituloProducto({ ...base, catalogo: "Paraguas", nombre: "Paraguas golf manual", tipo: "Paraguas golf" }),
     "Paraguas golf manual personalizado",
   );
+  assert.equal(
+    tituloProducto({ ...base, catalogo: "Paraguas", nombre: "Petrel", tipo: "Paraguas golf manual" }),
+    "Petrel · Paraguas golf manual personalizado",
+  );
 });
 
 test("título: si el tipo es un material, no se inventa el producto", () => {

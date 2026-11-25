@@ -68,6 +68,31 @@ const nextConfig: NextConfig = {
       { source: "/pedidos", destination: "/ideas?ver=pedidos", permanent: true },
       // /ideas/autores no tiene página propia (cada autor sí): lleva a las notas.
       { source: "/ideas/autores", destination: "/ideas", permanent: true },
+      // Paraguas pasó a nombres de aves (catálogo del 24/11/2026): cada página
+      // de producto cambió de dirección. La vieja lleva a la nueva.
+      ...(
+        [
+          ["paraguas-ejecutivo-de-madera", "hornero"],
+          ["paraguas-ejecutivo-con-mango-de-goma", "cardenal"],
+          ["paraguas-ejecutivo-con-mango-plastico", "calandria"],
+          ["paraguas-plegable-con-mosqueton", "benteveo"],
+          ["paraguas-compacto-automatico", "zorzal"],
+          ["paraguas-mini-manual", "chingolo"],
+          ["paraguas-plegable-con-estuche", "colibri"],
+          ["paraguas-invertido", "tero"],
+          ["paraguas-automatico-con-mango-soft", "jilguero"],
+          ["paraguas-golf-automatico", "condor"],
+          ["paraguas-golf-automatico-metalico", "halcon"],
+          ["paraguas-golf-antiviento", "albatros"],
+          ["paraguas-golf-manual", "petrel"],
+          ["paraguas-golf-manual-con-mango-soft", "gaviota"],
+          ["paraguas-golf-con-mango-de-foam", "chaja"],
+        ] as const
+      ).map(([viejo, nuevo]) => ({
+        source: `/catalogos/paraguas/${viejo}`,
+        destination: `/catalogos/paraguas/${nuevo}`,
+        permanent: true,
+      })),
       ...a("/", "/merchandising", "/banners-vinilos", "/folletos-imanes"),
       ...a(
         "/catalogos/oficina",

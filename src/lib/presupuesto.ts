@@ -98,19 +98,60 @@ export function depurar(lineas: LineaPresupuesto[], validos: ReadonlySet<string>
   return lineas.filter((l) => validos.has(l.codigo));
 }
 
+/** Versión de lo que se guarda (el "v" del JSON; la clave sigue siendo la misma). */
+export const VERSION = 2;
+
+/**
+ * Con los catálogos del 24/11/2026 se sumaron productos en el medio de
+ * Cuadernos y Oficina, y los que venían después cambiaron de código. Un
+ * presupuesto guardado antes (versión 1) se lee con los códigos nuevos, así
+ * cada línea sigue siendo el mismo producto (Nachi, 25/11/2026).
+ */
+const CODIGOS_NUEVOS_V2: Record<string, string> = {
+  "OW-CUA-10": "OW-CUA-11", // Arlt
+  "OW-CUA-11": "OW-CUA-12", // Sábato
+  "OW-CUA-12": "OW-CUA-13", // Lugones
+  "OW-CUA-13": "OW-CUA-15", // Ocampo
+  "OW-CUA-14": "OW-CUA-17", // Puig
+  "OW-CUA-15": "OW-CUA-18", // Quino
+  "OW-CUA-16": "OW-CUA-19", // Sarmiento
+  "OW-CUA-17": "OW-CUA-20", // Walsh
+  "OW-CUA-18": "OW-CUA-21", // Storni Flex
+  "OW-CUA-19": "OW-CUA-22", // Fontanarrosa
+  "OW-CUA-20": "OW-CUA-23", // Hernández
+  "OW-CUA-21": "OW-CUA-24", // Güiraldes
+  "OW-CUA-22": "OW-CUA-25", // Saer
+  "OW-CUA-23": "OW-CUA-26", // Piglia
+  "OW-CUA-24": "OW-CUA-27", // Gelman
+  "OW-CUA-25": "OW-CUA-28", // Soriano
+  "OW-OFI-18": "OW-OFI-20", // Kavanagh Mini
+  "OW-OFI-19": "OW-OFI-21", // Kavanagh
+  "OW-OFI-20": "OW-OFI-22", // Gran Kavanagh
+  "OW-OFI-21": "OW-OFI-23", // Kavanagh Portalápiz
+  "OW-OFI-22": "OW-OFI-24", // Colón
+  "OW-OFI-23": "OW-OFI-25", // Cervantes
+  "OW-OFI-24": "OW-OFI-26", // Colón Tarjetero
+};
+
 /** Lee lo guardado sin confiar en el formato: si algo no cierra, se descarta. */
 type Guardado = Pick<EstadoPresupuesto, "lineas" | "otro" | "enviado">;
 
 export function leerGuardado(texto: string | null): Guardado {
   try {
     const datos = JSON.parse(texto ?? "null");
+    // Lo guardado antes de que existiera el "v" también es de la versión 1.
+    const deAntes = !(typeof datos?.v === "number" && datos.v >= 2);
     const lineas = Array.isArray(datos?.lineas)
       ? datos.lineas
           .filter((l: unknown): l is LineaPresupuesto => {
             const x = l as LineaPresupuesto;
             return typeof x?.codigo === "string" && typeof x.color === "string" && typeof x.cantidad === "number";
           })
-          .map((l: LineaPresupuesto) => ({ codigo: l.codigo, color: l.color, cantidad: normalizarCantidad(l.cantidad) }))
+          .map((l: LineaPresupuesto) => ({
+            codigo: (deAntes && CODIGOS_NUEVOS_V2[l.codigo]) || l.codigo,
+            color: l.color,
+            cantidad: normalizarCantidad(l.cantidad),
+          }))
       : [];
     return { lineas, otro: typeof datos?.otro === "string" ? datos.otro : "", enviado: datos?.enviado === true };
   } catch {
@@ -154,7 +195,7 @@ function actualizar(cambio: Partial<EstadoPresupuesto>) {
   try {
     window.localStorage.setItem(
       CLAVE,
-      JSON.stringify({ v: 1, lineas: estado.lineas, otro: estado.otro, enviado: estado.enviado }),
+      JSON.stringify({ v: VERSION, lineas: estado.lineas, otro: estado.otro, enviado: estado.enviado }),
     );
   } catch {
     // Sin localStorage (navegación privada, bloqueado): sigue en memoria.

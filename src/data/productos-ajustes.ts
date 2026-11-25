@@ -53,7 +53,9 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-DRK-29": { fotos: [], nota: MARCA_DE_AGUA }, // Madryn
   "OW-DRK-37": { fotos: [], nota: MARCA_DE_AGUA }, // Callao Glitter
   "OW-DRK-39": { fotos: [], nota: MARCA_DE_AGUA }, // Defensa
-  "OW-PAR-07": { fotos: [], nota: MARCA_DE_AGUA },
+  // Colibrí: solo la foto de "Fotos catálogo", que está limpia. La del proveedor
+  // tiene fondo gris y la de WhatsApp es la misma toma (Nachi, 25/11/2026).
+  "OW-PAR-07": { fotos: [1] },
 
   // Borges: la pila de colores de principal, una foto de frente por color
   // (la misma toma) y un abierto; sin una toma distinta por cada color
@@ -116,22 +118,22 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-DRK-27": { fotos: [3] },
   "OW-OFI-12": { descartar: [3], fotoDeColor: { Blanco: 1, Azul: 4 } }, // Minetti: "China" (Rojo: sin foto)
   "OW-OFI-17": { descartar: [1, 3] }, // Planetario: código de modelo y "Hecho en China"
-  "OW-OFI-18": { descartar: [1, 3, 4, 5] }, // Kavanagh Mini: "Impresión full color" y "LOGO / TU CALENDARIO aquí"
+  "OW-OFI-20": { descartar: [1, 3, 4, 5] }, // Kavanagh Mini: "Impresión full color" y "LOGO / TU CALENDARIO aquí"
   // Kavanagh: aviso del proveedor, "Impresión full color" y "LOGO AQUÍ" (Cristal: sin foto).
-  "OW-OFI-19": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } },
-  "OW-OFI-20": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } }, // Gran Kavanagh: ídem
+  "OW-OFI-21": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } },
+  "OW-OFI-22": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } }, // Gran Kavanagh: ídem
   // Kavanagh Portalápiz: "Impresión full color" y "LOGO AQUÍ" (Cristal: sin foto).
-  "OW-OFI-21": { descartar: [1, 4, 5], fotoDeColor: { Blanco: 2, Negro: 3 } },
+  "OW-OFI-23": { descartar: [1, 4, 5], fotoDeColor: { Blanco: 2, Negro: 3 } },
   // Colón: dirección web, "Impresión full color" y "AQUÍ". Translúcidos va al rojo
   // translúcido (6). Celeste: sin foto (la 4 es un azul opaco más fuerte; Nachi, 18/11).
-  "OW-OFI-22": {
+  "OW-OFI-24": {
     descartar: [1, 13, 14, 15],
     fotoDeColor: { Blanco: 2, Amarillo: 3, Negro: 5, Translúcidos: 6, Rojo: 10, Cristal: 11, "Eco beige": 12 },
   },
   // Cervantes: aviso del proveedor y "TU LOGO aquí". Translúcidos va al azul translúcido (5).
-  "OW-OFI-23": { descartar: [1, 2, 3, 4, 6, 7, 8, 10], fotoDeColor: { Translúcidos: 5, Cristal: 9 } },
+  "OW-OFI-25": { descartar: [1, 2, 3, 4, 6, 7, 8, 10], fotoDeColor: { Translúcidos: 5, Cristal: 9 } },
   // Colón Tarjetero: "Colores especiales", "Impresión full color" y "AQUÍ".
-  "OW-OFI-24": { descartar: [1, 3, 5, 6], fotoDeColor: { Blanco: 2, Negro: 4 } },
+  "OW-OFI-26": { descartar: [1, 3, 5, 6], fotoDeColor: { Blanco: 2, Negro: 4 } },
 
   // Máximo 20 fotos por producto y una por color y por toma, como en Borges
   // (Nachi, 5/11/2026): la foto de todos los colores, una serie con un color
@@ -192,10 +194,10 @@ export const AJUSTES: Record<string, AjusteProducto> = {
     fotoDeColor: { Azul: 2, Celeste: 9, Naranja: 17, Rojo: 8, Verde: 14, Violeta: 5 },
   },
   "OW-CUA-02": { fotos: [11, 5, 1, 8, 10], fotoDeColor: { Azul: 11, Blanco: 5, Negro: 1, Rojo: 8 } }, // Borges Pocket
-  "OW-CUA-11": { fotos: [1, 10, 4, 7, 3], fotoDeColor: { Azul: 1, Negro: 10, Rojo: 4, Verde: 7 } }, // Sábato
-  "OW-CUA-15": { fotos: [7, 17, 12, 2, 8, 9], fotoDeColor: { Azul: 7, Negro: 17, Rojo: 12, Verde: 2 } }, // Quino
-  "OW-CUA-17": { fotos: [4, 3, 8, 12, 15, 2], fotoDeColor: { Azul: 3, Negro: 8, Rojo: 12, Verde: 15 } }, // Walsh
-  "OW-CUA-20": { fotos: [1, 2, 11, 10, 8], fotoDeColor: { Natural: 1, Negro: 2 } }, // Hernández
+  "OW-CUA-12": { fotos: [1, 10, 4, 7, 3], fotoDeColor: { Azul: 1, Negro: 10, Rojo: 4, Verde: 7 } }, // Sábato
+  "OW-CUA-18": { fotos: [7, 17, 12, 2, 8, 9], fotoDeColor: { Azul: 7, Negro: 17, Rojo: 12, Verde: 2 } }, // Quino
+  "OW-CUA-20": { fotos: [4, 3, 8, 12, 15, 2], fotoDeColor: { Azul: 3, Negro: 8, Rojo: 12, Verde: 15 } }, // Walsh
+  "OW-CUA-23": { fotos: [1, 2, 11, 10, 8], fotoDeColor: { Natural: 1, Negro: 2 } }, // Hernández
   "OW-OFI-16": { fotos: [1, 2, 10, 9, 3], fotoDeColor: { Negro: 10, Azul: 2, Rojo: 9 } }, // Bolsa (sin la caja)
   "OW-MAR-26": { fotos: [11, 2, 7, 4, 10], fotoDeColor: { Crema: 2, Negro: 7 } }, // Olivia
 
@@ -267,12 +269,12 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // 18/11/2026, para revisar). Lanín, Torre, Chapelco, Perito y el paraguas
   // automático con mango soft tienen fotos de un solo color: no se asignan.
   "OW-CUA-07": { fotoDeColor: { Blanco: 1, Negro: 2 } }, // Cortázar
-  "OW-CUA-12": { fotoDeColor: { Azul: 1, Rojo: 4, "Verde (detalle)": 7 } }, // Lugones
-  "OW-CUA-13": { fotoDeColor: { Negro: 2, Gris: 5, Azul: 6 } }, // Ocampo
-  "OW-CUA-14": { fotoDeColor: { Negro: 4, Natural: 7 } }, // Puig
-  "OW-CUA-18": { fotoDeColor: { Natural: 4, Azul: 5, Blanco: 6, Negro: 7, Rojo: 8, Verde: 9 } }, // Storni Flex
+  "OW-CUA-13": { fotoDeColor: { Azul: 1, Rojo: 4, "Verde (detalle)": 7 } }, // Lugones
+  "OW-CUA-15": { fotoDeColor: { Negro: 2, Gris: 5, Azul: 6 } }, // Ocampo
+  "OW-CUA-17": { fotoDeColor: { Negro: 4, Natural: 7 } }, // Puig
+  "OW-CUA-21": { fotoDeColor: { Natural: 4, Azul: 5, Blanco: 6, Negro: 7, Rojo: 8, Verde: 9 } }, // Storni Flex
   // Fontanarrosa: el color es el del elástico y el bolígrafo.
-  "OW-CUA-19": { fotoDeColor: { Violeta: 2, Verde: 3, Negro: 4, Rojo: 5, Azul: 6, Naranja: 7 } },
+  "OW-CUA-22": { fotoDeColor: { Violeta: 2, Verde: 3, Negro: 4, Rojo: 5, Azul: 6, Naranja: 7 } },
   "OW-OFI-08": { fotoDeColor: { Negro: 2, Natural: 3, Blanco: 4 } }, // Bencich
   "OW-OFI-09": { fotoDeColor: { Natural: 3, Negro: 7 } }, // Alas
   "OW-OFI-10": { fotoDeColor: { Azul: 1, Gris: 5 } }, // Roverano
@@ -282,13 +284,13 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-MAR-06": { fotoDeColor: { Azul: 1, "Gris oscuro": 2, Gris: 3 } }, // Chaltén (Celeste, Rosa, Rojo, Verde: sin foto)
   "OW-MAR-11": { fotoDeColor: { Gris: 1, Negro: 2 } }, // Mirador (Azul: sin foto)
   "OW-MAR-31": { fotoDeColor: { Negro: 2, "Azul marino": 3 } }, // Otto
-  // Paraguas ejecutivo de madera (Azul y Bordó: sin foto).
+  // Hornero, ejecutivo de madera (Azul y Bordó: sin foto).
   "OW-PAR-01": { fotoDeColor: { "Azul marino": 1, Verde: 2, Negro: 4, Gris: 8, "Azul francia": 9 } },
-  "OW-PAR-02": { fotoDeColor: { "Azul marino": 1, Blanco: 2, Negro: 7 } }, // Ejecutivo con mango de goma (Rojo: sin foto)
-  "OW-PAR-03": { fotoDeColor: { Azul: 1, "Gris claro": 2, Negro: 7 } }, // Ejecutivo con mango plástico
-  "OW-PAR-04": { fotoDeColor: { Gris: 1, "Azul marino": 2, Negro: 7 } }, // Plegable con mosquetón (la 1 es gris oscuro)
-  // Compacto automático: el Excel dice "Violeta (colores pastel)", y lo pastel vale para
-  // todos los de color (Nachi, 18/11).
+  "OW-PAR-02": { fotoDeColor: { "Azul marino": 1, Blanco: 2, Negro: 7 } }, // Cardenal (Rojo: sin foto)
+  "OW-PAR-03": { fotoDeColor: { Azul: 1, "Gris claro": 2, Negro: 7 } }, // Calandria
+  "OW-PAR-04": { fotoDeColor: { Gris: 1, "Azul marino": 2, Negro: 7 } }, // Benteveo (la 1 es gris oscuro)
+  // Zorzal, compacto automático: el Excel dice "Violeta (colores pastel)", y lo pastel vale
+  // para todos los de color (Nachi, 18/11).
   "OW-PAR-05": {
     textos: {
       colores: ["Negro", "Blanco", "Rosa pastel", "Verde pastel", "Amarillo pastel", "Celeste pastel", "Violeta pastel"],
@@ -303,8 +305,8 @@ export const AJUSTES: Record<string, AjusteProducto> = {
       Negro: 9,
     },
   },
-  "OW-PAR-06": { fotoDeColor: { Gris: 1, Negro: 6, Azul: 7 } }, // Mini manual
-  // Golf automático: Blanco, Negro, Rojo y blanco y Verde y blanco van a la foto de todos (3).
+  "OW-PAR-06": { fotoDeColor: { Gris: 1, Negro: 6, Azul: 7 } }, // Chingolo
+  // Cóndor: Blanco, Negro, Rojo y blanco y Verde y blanco van a la foto de todos (3).
   "OW-PAR-10": {
     fotoDeColor: {
       Azul: 1,
@@ -318,21 +320,24 @@ export const AJUSTES: Record<string, AjusteProducto> = {
       Verde: 6,
     },
   },
-  "OW-PAR-11": { fotoDeColor: { "Verde claro": 1, Naranja: 5 } }, // Golf automático metálico
-  // Golf antiviento (Azul francia: sin foto propia).
-  "OW-PAR-12": {
+  "OW-PAR-11": { fotoDeColor: { "Verde claro": 1, Naranja: 5 } }, // Halcón
+  // Albatros (OW-PAR-12) no lleva fotos por color: el Excel no informa sus colores.
+  // Petrel: el 20/11 se le sumó el M402, que antes estaba con Albatros, y con él
+  // sus fotos por color (2 a 9; las 10 a 16 son las de antes). Azul francia y
+  // Verde y blanco: sin foto.
+  "OW-PAR-13": {
     fotoDeColor: {
-      Azul: 1,
+      "Rojo y blanco": 1,
       Negro: 4,
       "Blanco y azul": 5,
       "Celeste y blanco": 6,
       "Blanco y azul francia": 7,
-      "Blanco y rojo": 8,
       "Verde inglés y blanco": 9,
+      Blanco: 10,
+      Azul: 11,
     },
   },
-  "OW-PAR-13": { fotoDeColor: { "Rojo y blanco": 1, Blanco: 2, Azul: 3 } }, // Golf manual (Celeste y blanco, Negro, Verde y blanco: sin foto)
-  "OW-PAR-14": { fotoDeColor: { Azul: 1, Plateado: 8 } }, // Golf manual con mango soft (Negro: sin foto)
-  // Golf con mango de foam (Blanco: sin foto).
+  "OW-PAR-14": { fotoDeColor: { Azul: 1, Plateado: 8 } }, // Gaviota (Negro: sin foto)
+  // Chajá (Blanco: sin foto).
   "OW-PAR-15": { fotoDeColor: { "Blanco y negro": 1, "Rojo y blanco": 3, "Verde y blanco": 4, "Azul y blanco": 5, Negro: 6 } },
 };

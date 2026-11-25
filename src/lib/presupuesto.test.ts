@@ -12,6 +12,7 @@ import {
   quitar,
   sumar,
   sumarTextoAOtro,
+  VERSION,
 } from "./presupuesto.ts";
 
 test("sumar a Otro: separa con coma, no repite y nunca corta a mitad de palabra", () => {
@@ -77,4 +78,25 @@ test("lo guardado roto o de otro formato no rompe nada", () => {
     otro: "",
     enviado: true,
   });
+});
+
+test("un presupuesto guardado antes del 25/11 se lee con los códigos nuevos, una sola vez", () => {
+  const deAntes = JSON.stringify({
+    v: 1,
+    lineas: [
+      { codigo: "OW-CUA-11", color: "Negro", cantidad: 50 }, // Sábato
+      { codigo: "OW-OFI-18", color: "", cantidad: 100 }, // Kavanagh Mini
+      { codigo: "OW-CUA-01", color: "", cantidad: 20 }, // Borges: no cambió
+    ],
+    otro: "",
+    enviado: false,
+  });
+  assert.deepEqual(leerGuardado(deAntes).lineas, [
+    { codigo: "OW-CUA-12", color: "Negro", cantidad: 50 },
+    { codigo: "OW-OFI-20", color: "", cantidad: 100 },
+    { codigo: "OW-CUA-01", color: "", cantidad: 20 },
+  ]);
+  // Ya guardado con la versión 2, OW-CUA-11 es Arlt y no se toca.
+  const nuevo = JSON.stringify({ v: VERSION, lineas: [{ codigo: "OW-CUA-11", color: "", cantidad: 1 }] });
+  assert.equal(leerGuardado(nuevo).lineas[0].codigo, "OW-CUA-11");
 });

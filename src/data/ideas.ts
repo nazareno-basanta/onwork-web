@@ -90,7 +90,7 @@ export const IDEAS: Idea[] = [
         "Qué poner en un kit de bienvenida para tu equipo: algo para el escritorio, algo para tomar y algo para llevar, con tu marca en cada producto.",
     },
     // Uno para el escritorio (anotador y lapicera), uno para tomar y uno para llevar: cambialos si querés.
-    productos: ["OW-CUA-22", "OW-ESC-01", "OW-DRK-23", "OW-MAR-01"],
+    productos: ["OW-CUA-25", "OW-ESC-01", "OW-DRK-23", "OW-MAR-01"],
     catalogos: ["cuadernos", "escritura", "drinkware", "marroquineria"],
     preguntas: [
       {

@@ -50,7 +50,9 @@ const CATALOGOS = [
       [26, "Con capuchón"],
       [30, "Lápices"],
       [34, "Metálicos y escritorio"],
-      [35, "Set ejecutivo"],
+      // Set Piazzolla (35) y Di Sarli (36). En el PDF del 24/11 la sección se llama
+      // "Ejecutivos en estuche"; en la web queda "Set ejecutivo" (Nachi, 25/11/2026).
+      [36, "Set ejecutivo"],
     ],
   },
   { slug: "cuadernos", titulo: "Cuadernos y anotadores", carpeta: "Catálogo Cuadernos", excel: "Catalogo_Cuadernos_OW.xlsx", imagenes: "Imágenes Cuadernos", conHojas: true },

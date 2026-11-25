@@ -120,16 +120,16 @@ const LISTA: Catalogo[] = [
     seo: {
       titulo: "Lapiceras y bolígrafos personalizados",
       descripcion:
-        "Catálogo Escritura 2026: bolígrafos, lápices y set ejecutivo con tu marca. 35 modelos. Cotizá por WhatsApp.",
+        "Catálogo Escritura 2026: bolígrafos, lápices y ejecutivos en estuche con tu marca. 36 modelos. Cotizá por WhatsApp.",
     },
     titulo: "Escritura",
-    tarjeta: "Bolígrafos, lápices y set ejecutivo.",
+    tarjeta: "Bolígrafos, lápices y ejecutivos en estuche.",
     h1: "Lapiceras y bolígrafos personalizados.",
     bajada:
-      "Bolígrafos plásticos, ecológicos, metálicos y multifunción, lápices y un set ejecutivo. 35 modelos en nueve líneas.",
+      "Bolígrafos plásticos, ecológicos, metálicos y multifunción, lápices y ejecutivos en estuche. 36 modelos en nueve líneas.",
     anio: 2026,
     paginas: 13,
-    modelos: 35,
+    modelos: 36,
     secciones: [
       {
         nombre: "Línea Gardel",
@@ -187,16 +187,16 @@ const LISTA: Catalogo[] = [
     seo: {
       titulo: "Cuadernos y anotadores personalizados",
       descripcion:
-        "Catálogo Cuadernos y anotadores 2026: tapa dura, flexible, multifunción y ecológicos con tu marca. 25 modelos.",
+        "Catálogo Cuadernos y anotadores 2026: tapa dura, flexible, multifunción y ecológicos con tu marca. 30 modelos.",
     },
     titulo: "Cuadernos y anotadores",
     tarjeta: "Cuadernos, libretas y anotadores.",
     h1: "Cuadernos y anotadores personalizados.",
     bajada:
-      "Cuadernos de tapa dura y flexible, con texturas, multifunción, ecológicos y anotadores. 25 modelos para que tu marca acompañe cada reunión.",
+      "Cuadernos de tapa dura y flexible, con texturas, multifunción, ecológicos y anotadores. 30 modelos para que tu marca acompañe cada reunión.",
     anio: 2026,
-    paginas: 11,
-    modelos: 25,
+    paginas: 12,
+    modelos: 30,
     secciones: [
       {
         nombre: "Línea Borges",
@@ -204,9 +204,14 @@ const LISTA: Catalogo[] = [
         texto: "Nuestro clásico: tapa dura de eco cuero, banda elástica y señalador, en tres tamaños.",
       },
       {
-        nombre: "Tapa dura de diseño",
-        paginas: "05–06",
-        texto: "Dos materiales, mármol y brillo: tapas que se destacan solas. Denim, bambú y cierre magnético para un cuaderno con carácter propio.",
+        nombre: "Tapas de diseño",
+        paginas: "05",
+        texto: "Dos materiales, mármol, brillo y metal: tapas que se destacan solas.",
+      },
+      {
+        nombre: "Texturas y detalles",
+        paginas: "06",
+        texto: "Denim, bambú, filigrana y cierre magnético para un cuaderno con carácter propio.",
       },
       {
         nombre: "Multifunción",
@@ -220,7 +225,7 @@ const LISTA: Catalogo[] = [
       },
       {
         nombre: "Anotadores",
-        paginas: "10",
+        paginas: "10–11",
         texto: "Formatos chicos para el bolsillo, el escritorio o el próximo evento.",
       },
     ],
@@ -228,12 +233,11 @@ const LISTA: Catalogo[] = [
     mensaje: mensaje("Cuadernos y anotadores"),
   },
   {
-    // [definir qué PDF se publica: el completo o el "-selection"]
     slug: "oficina",
     seo: {
       titulo: "Calendarios 2027 y artículos de escritorio",
       descripcion:
-        "Catálogo Oficina y escritorio 2026: sets, notas, útiles y calendarios 2027 con tu marca. 24 modelos.",
+        "Catálogo Oficina y escritorio 2026: sets, notas, útiles y calendarios 2027 con tu marca. 26 modelos.",
     },
     titulo: "Oficina y escritorio",
     tarjeta: "Sets de escritorio, notas, útiles y calendarios 2027.",
@@ -241,8 +245,8 @@ const LISTA: Catalogo[] = [
     bajada:
       "Sets de escritorio, notas y señaladores, útiles, tecnología y calendarios 2027 para que tu marca quede a la vista todos los días.",
     anio: 2026,
-    paginas: 10,
-    modelos: 24,
+    paginas: 11,
+    modelos: 26,
     secciones: [
       {
         nombre: "Sets de escritorio",
@@ -256,15 +260,15 @@ const LISTA: Catalogo[] = [
       },
       {
         nombre: "Útiles y tecnología",
-        paginas: "07",
-        texto: "Lápices, herramientas y tecnología para completar el escritorio.",
+        paginas: "07–08",
+        texto: "Calculadora, auriculares y soportes para el celular: tecnología para el día a día.",
       },
       {
         nombre: "Calendarios 2027",
-        paginas: "08",
+        paginas: "09",
         texto: "Línea Kavanagh en Mini, regular, Gran y con portalápiz.",
       },
-      { nombre: "Escritorio con tu marca", paginas: "09" },
+      { nombre: "Escritorio con tu marca", paginas: "10" },
     ],
     cierre: "Tu marca, en cada escritorio.",
     mensaje: mensaje("Oficina y escritorio"),
@@ -274,16 +278,16 @@ const LISTA: Catalogo[] = [
     seo: {
       titulo: "Mochilas, bolsos y neceseres personalizados",
       descripcion:
-        "Catálogo Marroquinería 2026: mochilas, bolsos, neceseres y artículos de viaje con tu marca. 27 modelos.",
+        "Catálogo Marroquinería 2026: mochilas, bolsos, neceseres y artículos de viaje con tu marca. 31 modelos.",
     },
     titulo: "Marroquinería",
     tarjeta: "Mochilas, bolsos, neceseres y artículos de viaje.",
     h1: "Mochilas, bolsos y neceseres personalizados.",
     bajada:
-      "Mochilas para notebook y livianas, bolsos y bandoleras, neceseres, organizadores y artículos de viaje y almuerzo. 27 modelos.",
+      "Mochilas para notebook y livianas, bolsos y bandoleras, neceseres, organizadores y artículos de viaje y almuerzo. 31 modelos.",
     anio: 2026,
     paginas: 13,
-    modelos: 27,
+    modelos: 31,
     secciones: [
       {
         nombre: "Mochilas notebook",
