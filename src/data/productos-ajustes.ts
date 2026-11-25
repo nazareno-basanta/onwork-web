@@ -116,10 +116,11 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-OFI-06": { descartar: [1, 2, 4, 5] }, // Fuentes: días de la semana impresos
   // Productos nuevos del 24/11 (Nachi, 25/11/2026): sin la caja del importador
   // ("Mini pen & notebook") y sin la foto del catálogo, que repite la 1 más chica.
-  "OW-CUA-29": { descartar: [2] }, // Denevi
-  "OW-CUA-30": { descartar: [2] }, // Bayer
-  "OW-OFI-18": { descartar: [5] }, // Wulff
-  "OW-OFI-19": { descartar: [5] }, // Raggio
+  // Fotos por color: propuesta de Claude, confirmada por Nachi el mismo día.
+  "OW-CUA-29": { descartar: [2], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Denevi
+  "OW-CUA-30": { descartar: [2], fotoDeColor: { Negro: 1, Gris: 4 } }, // Bayer
+  "OW-OFI-18": { descartar: [5], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Wulff
+  "OW-OFI-19": { descartar: [5], fotoDeColor: { Blanco: 2, Gris: 3, Negro: 4 } }, // Raggio
   // Trevelin: la versión editada por Nachi para el catálogo (sacada del PDF; la original tenía medidas).
   "OW-DRK-27": { fotos: [3] },
   "OW-OFI-12": { descartar: [3], fotoDeColor: { Blanco: 1, Azul: 4 } }, // Minetti: "China" (Rojo: sin foto)
@@ -270,11 +271,13 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-ESC-32": { fotoDeColor: { Negro: 1, Gris: 2 } }, // Barbieri
   "OW-ESC-33": { fotoDeColor: { Plateado: 1, Azul: 4 } }, // Mores
   "OW-ESC-35": { fotoDeColor: { Plata: 1, Negro: 2 } }, // Set Piazzolla
+  "OW-ESC-36": { fotoDeColor: { Gris: 1, Blanco: 4 } }, // Di Sarli (confirmado por Nachi, 25/11/2026)
 
   // Cuadernos, Oficina, Marroquinería y Paraguas: ídem (propuesta de Claude,
   // 18/11/2026, para revisar). Lanín, Torre, Chapelco, Perito y el paraguas
   // automático con mango soft tienen fotos de un solo color: no se asignan.
   "OW-CUA-07": { fotoDeColor: { Blanco: 1, Negro: 2 } }, // Cortázar
+  "OW-CUA-10": { fotoDeColor: { Negro: 2, Gris: 5 } }, // Mujica (confirmado por Nachi, 25/11/2026)
   "OW-CUA-13": { fotoDeColor: { Azul: 1, Rojo: 4, "Verde (detalle)": 7 } }, // Lugones
   "OW-CUA-15": { fotoDeColor: { Negro: 2, Gris: 5, Azul: 6 } }, // Ocampo
   "OW-CUA-17": { fotoDeColor: { Negro: 4, Natural: 7 } }, // Puig
