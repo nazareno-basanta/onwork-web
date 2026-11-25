@@ -114,6 +114,12 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // Fitz Roy: la 1 queda (el "PASSPORT" está grabado en el producto y es la foto del PDF).
   "OW-MAR-30": { descartar: [3] },
   "OW-OFI-06": { descartar: [1, 2, 4, 5] }, // Fuentes: días de la semana impresos
+  // Productos nuevos del 24/11 (Nachi, 25/11/2026): sin la caja del importador
+  // ("Mini pen & notebook") y sin la foto del catálogo, que repite la 1 más chica.
+  "OW-CUA-29": { descartar: [2] }, // Denevi
+  "OW-CUA-30": { descartar: [2] }, // Bayer
+  "OW-OFI-18": { descartar: [5] }, // Wulff
+  "OW-OFI-19": { descartar: [5] }, // Raggio
   // Trevelin: la versión editada por Nachi para el catálogo (sacada del PDF; la original tenía medidas).
   "OW-DRK-27": { fotos: [3] },
   "OW-OFI-12": { descartar: [3], fotoDeColor: { Blanco: 1, Azul: 4 } }, // Minetti: "China" (Rojo: sin foto)

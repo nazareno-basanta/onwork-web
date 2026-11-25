@@ -5427,13 +5427,6 @@
         "alto": 1200
       },
       {
-        "n": 2,
-        "src": "/productos/cuadernos/ow-cua-29-denevi-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-29-denevi-2-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-29-denevi-3.webp",
         "chica": "/productos/cuadernos/ow-cua-29-denevi-3-chica.webp",
@@ -5470,13 +5463,6 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-30-bayer-1.webp",
         "chica": "/productos/cuadernos/ow-cua-30-bayer-1-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 2,
-        "src": "/productos/cuadernos/ow-cua-30-bayer-2.webp",
-        "chica": "/productos/cuadernos/ow-cua-30-bayer-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
@@ -6386,13 +6372,6 @@
         "chica": "/productos/oficina/ow-ofi-18-wulff-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
-      },
-      {
-        "n": 5,
-        "src": "/productos/oficina/ow-ofi-18-wulff-5.webp",
-        "chica": "/productos/oficina/ow-ofi-18-wulff-5-chica.webp",
-        "ancho": 641,
-        "alto": 465
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-18-wulff-compartir.jpg",
@@ -6440,13 +6419,6 @@
         "chica": "/productos/oficina/ow-ofi-19-raggio-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
-      },
-      {
-        "n": 5,
-        "src": "/productos/oficina/ow-ofi-19-raggio-5.webp",
-        "chica": "/productos/oficina/ow-ofi-19-raggio-5-chica.webp",
-        "ancho": 747,
-        "alto": 542
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-19-raggio-compartir.jpg",
