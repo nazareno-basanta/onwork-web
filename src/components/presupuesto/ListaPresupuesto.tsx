@@ -394,6 +394,46 @@ function Enviar({ texto, filas }: { texto: string; filas: Fila[] }) {
 }
 
 /**
+ * Mientras se lee lo guardado. Casi siempre es un instante y no se ve nada;
+ * si tarda más de 0,3 s (un celular lento, la primera visita), aparece la
+ * forma de la lista en gris (la bajada, un catálogo con dos filas y el panel),
+ * así la página no queda solo con el titular y el número del header ya
+ * puesto. Con menos movimiento, la forma aparece quieta.
+ */
+function Cargando() {
+  const barra = "block rounded-full bg-ow-black/[0.07]";
+  const fila =
+    "grid grid-cols-[4.5rem_minmax(0,1fr)] items-center gap-x-4 border-b-2 border-ow-black/10 py-5 sm:grid-cols-[5.5rem_minmax(0,1fr)]";
+  return (
+    <div aria-busy="true" className="min-h-[24rem]">
+      <div aria-hidden className="esqueleto">
+        <div className="esqueleto-late">
+          <span className={`${barra} mt-9 h-5 w-full max-w-2xl`} />
+          <span className={`${barra} mt-3 h-5 w-2/3 max-w-md`} />
+          <div className="mt-14 grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:gap-16">
+            <div>
+              <span className={`${barra} h-8 w-48`} />
+              <div className="mt-5 border-t-2 border-ow-black/10">
+                {[0, 1].map((i) => (
+                  <div key={i} className={fila}>
+                    <span className="aspect-square rounded-2xl bg-ow-black/[0.07]" />
+                    <span>
+                      <span className={`${barra} h-5 w-3/5`} />
+                      <span className={`${barra} mt-3 h-4 w-2/5`} />
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="hidden h-72 rounded-3xl bg-ow-paper-soft sm:block" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/**
  * La lista de /presupuesto: agrupada por catálogo, con color, cantidad y
  * quitar en cada línea, y al costado (abajo en el celular) el campo "Otro" y
  * el botón para mandarlo por WhatsApp.
@@ -408,8 +448,8 @@ export default function ListaPresupuesto({ indice }: { indice: ProductoPresupues
     </p>
   );
 
-  // Hasta leer lo guardado no se muestra nada (así no aparece "vacío" un instante).
-  if (!listo) return <div aria-busy="true" className="min-h-[24rem]" />;
+  // Hasta leer lo guardado no se muestra la lista (así no aparece "vacío" un instante).
+  if (!listo) return <Cargando />;
 
   const grupos = agrupar(lineas, indice);
   const filas = grupos.flatMap((g) => g.filas);

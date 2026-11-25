@@ -181,9 +181,11 @@ html.lenis body {
   .tabla-nota td + td {
     margin-top: 0.75rem;
   }
+  /* 1,125 rem (body-lead de DESIGN.md) en Bold: un escalón arriba del texto
+     de las celdas (1 rem), como el nombre de producto en el presupuesto. */
   .tabla-nota td:first-child {
     font-family: var(--font-display);
-    font-size: 1.25rem;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 1.2;
     color: var(--ow-black);
@@ -250,6 +252,26 @@ html.lenis body {
   from {
     transform: translateY(12px);
     opacity: 0;
+  }
+}
+
+/* /presupuesto mientras lee lo guardado: la forma de la lista aparece solo si
+   tarda más de 0,3 s (si no, no se ve nada) y late despacio hasta que llega.
+   Con menos movimiento aparece igual, pero no late. */
+.esqueleto {
+  animation: aparece 0.3s 0.3s var(--ease-ow) both;
+}
+@keyframes aparece {
+  from {
+    opacity: 0;
+  }
+}
+.esqueleto-late {
+  animation: late 1.2s 0.6s ease-in-out infinite alternate;
+}
+@keyframes late {
+  to {
+    opacity: 0.5;
   }
 }
 

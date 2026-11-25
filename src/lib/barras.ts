@@ -6,7 +6,7 @@ import { useSyncExternalStore } from "react";
  * Las barras fijas de abajo en el celular no pueden verse dos a la vez. En la
  * página de un producto, cuando su botón "Sumar" queda fuera de la pantalla,
  * aparece la barra "Sumar al presupuesto" del producto y se esconden la del
- * presupuesto y el botón flotante de WhatsApp.
+ * presupuesto y el botón flotante de WhatsApp (la barra trae el suyo).
  */
 let barraProducto = false;
 const oyentes = new Set<() => void>();

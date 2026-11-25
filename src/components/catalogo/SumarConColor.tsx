@@ -9,7 +9,9 @@ import { PRODUCTO_PAGINA } from "@/data/catalogos";
 import { PRESUPUESTO } from "@/data/presupuesto";
 import { barras, useBarraProducto } from "@/lib/barras";
 import { medir } from "@/lib/medicion";
+import { useMensajePagina } from "@/lib/mensajePagina";
 import { presupuesto } from "@/lib/presupuesto";
+import { whatsappUrl } from "@/lib/site";
 import { usePresupuesto } from "@/lib/usePresupuesto";
 
 type Props = {
@@ -28,7 +30,8 @@ type Props = {
  *
  * En el celular, cuando este bloque queda fuera de la pantalla (la galería y
  * la descripción lo empujan hacia abajo), aparece una barra fija con
- * "Sumar" (con el color elegido) en lugar de la barra del presupuesto.
+ * "Sumar" (con el color elegido) en lugar de la barra del presupuesto, y con
+ * el botón de WhatsApp al lado (reemplaza al flotante).
  */
 export default function SumarConColor({ producto, colores, fotoDeColor }: Props) {
   const nombre = useId();
@@ -36,6 +39,7 @@ export default function SumarConColor({ producto, colores, fotoDeColor }: Props)
   const bloque = useRef<HTMLDivElement>(null);
   const barraVisible = useBarraProducto();
   const { lineas } = usePresupuesto();
+  const mensaje = useMensajePagina();
   const enElPresupuesto = lineas.some((l) => l.codigo === producto.codigo && l.color === color);
 
   useEffect(() => {
@@ -107,7 +111,8 @@ export default function SumarConColor({ producto, colores, fotoDeColor }: Props)
             {/* Lugar al final de la página para que la barra no tape el pie. */}
             <div aria-hidden className="h-16 lg:hidden" />
             <div className="entra fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-4 bg-ow-black px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] text-white lg:hidden">
-              <p className="min-w-0 font-display text-sm leading-tight font-bold">
+              {/* Con "Ver presupuesto" y WhatsApp, en un celular de menos de 360 px no queda lugar para el nombre: se esconde. */}
+              <p className={`min-w-0 font-display text-sm leading-tight font-bold${enElPresupuesto ? " max-[359px]:hidden" : ""}`}>
                 <span className="block truncate">{producto.nombre}</span>
                 {colores.length > 0 && (
                   <span className="block truncate text-xs font-semibold text-white/75">
@@ -115,25 +120,37 @@ export default function SumarConColor({ producto, colores, fotoDeColor }: Props)
                   </span>
                 )}
               </p>
-              {enElPresupuesto ? (
-                <Link
-                  href="/presupuesto"
-                  className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-ow-yellow px-5 font-display text-sm font-bold text-ow-black"
+              <div className="ml-auto flex shrink-0 items-center gap-2">
+                {/* La barra ocupa el lugar del botón flotante: WhatsApp queda a mano acá, con el mensaje del producto. */}
+                <a
+                  href={whatsappUrl(mensaje)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={PRODUCTO_PAGINA.dudasLink}
+                  className="grid size-11 place-items-center rounded-full border-2 border-white text-white transition-colors duration-300 ease-ow hover:bg-white hover:text-ow-black"
                 >
-                  {PRESUPUESTO.verPresupuesto}
-                  <Icon name="flecha-derecha" size={16} />
-                </Link>
-              ) : (
-                <button
-                  type="button"
-                  onClick={sumarDesdeLaBarra}
-                  aria-label={PRESUPUESTO.sumarEtiqueta(producto.nombre)}
-                  className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-ow-yellow px-5 font-display text-sm font-bold text-ow-black"
-                >
-                  <Icon name="mas" size={16} />
-                  {PRESUPUESTO.sumarCorto}
-                </button>
-              )}
+                  <Icon name="whatsapp" size={20} />
+                </a>
+                {enElPresupuesto ? (
+                  <Link
+                    href="/presupuesto"
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-ow-yellow px-5 font-display text-sm font-bold text-ow-black"
+                  >
+                    {PRESUPUESTO.verPresupuesto}
+                    <Icon name="flecha-derecha" size={16} />
+                  </Link>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={sumarDesdeLaBarra}
+                    aria-label={PRESUPUESTO.sumarEtiqueta(producto.nombre)}
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-ow-yellow px-5 font-display text-sm font-bold text-ow-black"
+                  >
+                    <Icon name="mas" size={16} />
+                    {PRESUPUESTO.sumarCorto}
+                  </button>
+                )}
+              </div>
             </div>
           </>,
           document.body,
