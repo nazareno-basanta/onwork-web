@@ -142,7 +142,7 @@ const LISTA: Catalogo[] = [
         texto: "Livianos, coloridos y económicos: para eventos, ferias y entregas masivas.",
       },
       {
-        nombre: "Ecológicos",
+        nombre: "Ecológicos y reciclados",
         paginas: "06",
         texto: "Cartón reciclado, fibra de trigo y plástico reciclado.",
       },
@@ -172,9 +172,9 @@ const LISTA: Catalogo[] = [
         texto: "Terminaciones metálicas y sets de escritorio para regalos empresariales con presencia.",
       },
       {
-        nombre: "Set ejecutivo",
+        nombre: "Ejecutivos en estuche",
         paginas: "12",
-        texto: "Bolígrafo y roller metálicos en estuche: un regalo empresarial listo para entregar.",
+        texto: "Escritura metálica en estuche: regalos empresariales listos para entregar.",
       },
     ],
     cierre: "Tu marca, en cada trazo.",
@@ -216,7 +216,7 @@ const LISTA: Catalogo[] = [
       {
         nombre: "Multifunción",
         paginas: "07–08",
-        texto: "Cuadernos que organizan: notas adhesivas, banderitas y soporte para celular, todo a mano.",
+        texto: "Cuadernos que organizan: notas adhesivas, blocks diarios y soporte para celular, todo a mano.",
       },
       {
         nombre: "Ecológicos",
@@ -261,14 +261,21 @@ const LISTA: Catalogo[] = [
       {
         nombre: "Útiles y tecnología",
         paginas: "07–08",
-        texto: "Calculadora, auriculares y soportes para el celular: tecnología para el día a día.",
+        texto:
+          "Lápices de colores y herramientas para completar el escritorio. Calculadora, auriculares y soportes para el celular: tecnología para el día a día.",
       },
       {
         nombre: "Calendarios 2027",
         paginas: "09",
-        texto: "Línea Kavanagh en Mini, regular, Gran y con portalápiz.",
+        // En el PDF dice "desde 50 unidades": en la web va sin el mínimo (Nachi, 25/11/2026).
+        texto:
+          "Calendarios de escritorio impresos full color con tu logo. Los mostramos con diseño On Work: el calendario y los colores se adaptan a tu marca.",
       },
-      { nombre: "Escritorio con tu marca", paginas: "10" },
+      {
+        nombre: "Escritorio con tu marca",
+        paginas: "10",
+        texto: "Accesorios plásticos con impresión full color: tu logo y tu calendario siempre a la vista en el escritorio.",
+      },
     ],
     cierre: "Tu marca, en cada escritorio.",
     mensaje: mensaje("Oficina y escritorio"),
@@ -506,7 +513,7 @@ export const CATALOGO_PAGINA = {
   // ✏️ Borradores de Claude (4/11/2026), para revisar:
   /** Nombre de la barra de secciones para lectores de pantalla. */
   navSecciones: "Secciones del catálogo",
-  /** Debajo de una sección que no tiene productos en la web (Set ejecutivo, por ejemplo). */
+  /** Debajo de una sección que no tiene productos en la web (las de Cintas o Llaveros, por ejemplo). */
   lineaEnElPdf: "Los modelos de esta línea están en el catálogo PDF.",
   /** Lo mismo, si el PDF todavía no está subido. */
   lineaSinPdf: "Los modelos de esta línea no están en la web.",

@@ -44,15 +44,15 @@ const CATALOGOS = [
     seccionPorNumero: [
       [4, "Línea Gardel"],
       [10, "Plásticos"],
-      [14, "Ecológicos"],
+      [14, "Ecológicos y reciclados"],
       [18, "Bamboo y aluminio"],
       [22, "Multifunción"],
       [26, "Con capuchón"],
       [30, "Lápices"],
       [34, "Metálicos y escritorio"],
-      // Set Piazzolla (35) y Di Sarli (36). En el PDF del 24/11 la sección se llama
-      // "Ejecutivos en estuche"; en la web queda "Set ejecutivo" (Nachi, 25/11/2026).
-      [36, "Set ejecutivo"],
+      // Set Piazzolla (35) y Di Sarli (36). Los nombres de las secciones son los
+      // del PDF del 24/11 (Nachi, 25/11/2026).
+      [36, "Ejecutivos en estuche"],
     ],
   },
   { slug: "cuadernos", titulo: "Cuadernos y anotadores", carpeta: "Catálogo Cuadernos", excel: "Catalogo_Cuadernos_OW.xlsx", imagenes: "Imágenes Cuadernos", conHojas: true },
