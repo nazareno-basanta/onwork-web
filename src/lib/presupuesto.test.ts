@@ -80,23 +80,56 @@ test("lo guardado roto o de otro formato no rompe nada", () => {
   });
 });
 
-test("un presupuesto guardado antes del 25/11 se lee con los códigos nuevos, una sola vez", () => {
-  const deAntes = JSON.stringify({
-    v: 1,
-    lineas: [
-      { codigo: "OW-CUA-11", color: "Negro", cantidad: 50 }, // Sábato
-      { codigo: "OW-OFI-18", color: "", cantidad: 100 }, // Kavanagh Mini
-      { codigo: "OW-CUA-01", color: "", cantidad: 20 }, // Borges: no cambió
-    ],
-    otro: "",
-    enviado: false,
-  });
-  assert.deepEqual(leerGuardado(deAntes).lineas, [
+test("versión 1 (antes del 25/11): pasa por los cambios de códigos de la 2 y de la 3", () => {
+  const lineas = [
+    { codigo: "OW-CUA-11", color: "Negro", cantidad: 50 }, // Sábato: solo cambió en la 2
+    { codigo: "OW-OFI-18", color: "", cantidad: 100 }, // Kavanagh Mini: 18 → 20 → 22
+    { codigo: "OW-OFI-24", color: "Blanco", cantidad: 30 }, // Colón Tarjetero (San Miguel): 24 → 26 → 28
+    { codigo: "OW-OFI-17", color: "", cantidad: 10 }, // Planetario: solo cambió en la 3
+    { codigo: "OW-CUA-01", color: "", cantidad: 20 }, // Borges: no cambió
+  ];
+  const esperado = [
     { codigo: "OW-CUA-12", color: "Negro", cantidad: 50 },
-    { codigo: "OW-OFI-20", color: "", cantidad: 100 },
+    { codigo: "OW-OFI-22", color: "", cantidad: 100 },
+    { codigo: "OW-OFI-28", color: "Blanco", cantidad: 30 },
+    { codigo: "OW-OFI-19", color: "", cantidad: 10 },
     { codigo: "OW-CUA-01", color: "", cantidad: 20 },
+  ];
+  assert.deepEqual(leerGuardado(JSON.stringify({ v: 1, lineas, otro: "", enviado: false })).lineas, esperado);
+  // Lo guardado antes de que existiera el "v" también es de la versión 1.
+  assert.deepEqual(leerGuardado(JSON.stringify({ lineas })).lineas, esperado);
+});
+
+test("versión 2 (del 25/11 al 30/11): solo pasa por el cambio de Oficina", () => {
+  const guardado = JSON.stringify({
+    v: 2,
+    lineas: [
+      { codigo: "OW-OFI-18", color: "Negro", cantidad: 100 }, // Wulff: 18 → 20
+      { codigo: "OW-OFI-26", color: "", cantidad: 50 }, // Colón Tarjetero (San Miguel): 26 → 28
+      { codigo: "OW-CUA-11", color: "", cantidad: 1 }, // Arlt: no se toca
+      { codigo: "OW-OFI-16", color: "Azul", cantidad: 5 }, // Bolsa: no cambió
+    ],
+  });
+  assert.deepEqual(leerGuardado(guardado).lineas, [
+    { codigo: "OW-OFI-20", color: "Negro", cantidad: 100 },
+    { codigo: "OW-OFI-28", color: "", cantidad: 50 },
+    { codigo: "OW-CUA-11", color: "", cantidad: 1 },
+    { codigo: "OW-OFI-16", color: "Azul", cantidad: 5 },
   ]);
-  // Ya guardado con la versión 2, OW-CUA-11 es Arlt y no se toca.
-  const nuevo = JSON.stringify({ v: VERSION, lineas: [{ codigo: "OW-CUA-11", color: "", cantidad: 1 }] });
-  assert.equal(leerGuardado(nuevo).lineas[0].codigo, "OW-CUA-11");
+});
+
+test("versión 3 (desde el 30/11): no se toca", () => {
+  assert.equal(VERSION, 3);
+  const guardado = JSON.stringify({
+    v: VERSION,
+    lineas: [
+      { codigo: "OW-OFI-18", color: "Negro", cantidad: 10 }, // Pacífico Ergo
+      { codigo: "OW-OFI-28", color: "", cantidad: 10 }, // San Miguel
+      { codigo: "OW-CUA-11", color: "", cantidad: 1 }, // Arlt
+    ],
+  });
+  assert.deepEqual(
+    leerGuardado(guardado).lineas.map((l) => l.codigo),
+    ["OW-OFI-18", "OW-OFI-28", "OW-CUA-11"],
+  );
 });

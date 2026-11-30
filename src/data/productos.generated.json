@@ -6295,6 +6295,66 @@
   },
   {
     "codigo": "OW-OFI-17",
+    "slug": "pacifico",
+    "nombre": "Pacífico",
+    "catalogo": "oficina",
+    "seccion": "Útiles y tecnología",
+    "tipo": "Mouse pad",
+    "descripcion": "Mouse pad rectangular con superficie de poliéster microtexturado para un tracking preciso y bordes cosidos. Base de goma antideslizante.",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/oficina/ow-ofi-17-pacifico-1.webp",
+        "chica": "/productos/oficina/ow-ofi-17-pacifico-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/oficina/ow-ofi-17-pacifico-2.webp",
+        "chica": "/productos/oficina/ow-ofi-17-pacifico-2-chica.webp",
+        "ancho": 1024,
+        "alto": 1024
+      }
+    ],
+    "compartir": "/productos/oficina/ow-ofi-17-pacifico-compartir.jpg",
+    "orden": 17
+  },
+  {
+    "codigo": "OW-OFI-18",
+    "slug": "pacifico-ergo",
+    "nombre": "Pacífico Ergo",
+    "catalogo": "oficina",
+    "seccion": "Útiles y tecnología",
+    "tipo": "Mouse pad ergonómico",
+    "descripcion": "Mouse pad ergonómico con apoyamuñecas de gel y superficie de poliéster microtexturado para un tracking preciso. Base de poliuretano antideslizante.",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/oficina/ow-ofi-18-pacifico-ergo-1.webp",
+        "chica": "/productos/oficina/ow-ofi-18-pacifico-ergo-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/oficina/ow-ofi-18-pacifico-ergo-2.webp",
+        "chica": "/productos/oficina/ow-ofi-18-pacifico-ergo-2-chica.webp",
+        "ancho": 1024,
+        "alto": 1024
+      }
+    ],
+    "compartir": "/productos/oficina/ow-ofi-18-pacifico-ergo-compartir.jpg",
+    "orden": 18
+  },
+  {
+    "codigo": "OW-OFI-19",
     "slug": "planetario",
     "nombre": "Planetario",
     "catalogo": "oficina",
@@ -6308,31 +6368,31 @@
     "fotos": [
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-17-planetario-2.webp",
-        "chica": "/productos/oficina/ow-ofi-17-planetario-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-19-planetario-2.webp",
+        "chica": "/productos/oficina/ow-ofi-19-planetario-2-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-17-planetario-4.webp",
-        "chica": "/productos/oficina/ow-ofi-17-planetario-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-19-planetario-4.webp",
+        "chica": "/productos/oficina/ow-ofi-19-planetario-4-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/oficina/ow-ofi-17-planetario-5.webp",
-        "chica": "/productos/oficina/ow-ofi-17-planetario-5-chica.webp",
+        "src": "/productos/oficina/ow-ofi-19-planetario-5.webp",
+        "chica": "/productos/oficina/ow-ofi-19-planetario-5-chica.webp",
         "ancho": 977,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-17-planetario-compartir.jpg",
-    "orden": 17
+    "compartir": "/productos/oficina/ow-ofi-19-planetario-compartir.jpg",
+    "orden": 19
   },
   {
-    "codigo": "OW-OFI-18",
+    "codigo": "OW-OFI-20",
     "slug": "wulff",
     "nombre": "Wulff",
     "catalogo": "oficina",
@@ -6347,38 +6407,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/oficina/ow-ofi-18-wulff-1.webp",
-        "chica": "/productos/oficina/ow-ofi-18-wulff-1-chica.webp",
+        "src": "/productos/oficina/ow-ofi-20-wulff-1.webp",
+        "chica": "/productos/oficina/ow-ofi-20-wulff-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-18-wulff-2.webp",
-        "chica": "/productos/oficina/ow-ofi-18-wulff-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-20-wulff-2.webp",
+        "chica": "/productos/oficina/ow-ofi-20-wulff-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-18-wulff-3.webp",
-        "chica": "/productos/oficina/ow-ofi-18-wulff-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-20-wulff-3.webp",
+        "chica": "/productos/oficina/ow-ofi-20-wulff-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-18-wulff-4.webp",
-        "chica": "/productos/oficina/ow-ofi-18-wulff-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-20-wulff-4.webp",
+        "chica": "/productos/oficina/ow-ofi-20-wulff-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-18-wulff-compartir.jpg",
-    "orden": 18
+    "compartir": "/productos/oficina/ow-ofi-20-wulff-compartir.jpg",
+    "orden": 20
   },
   {
-    "codigo": "OW-OFI-19",
+    "codigo": "OW-OFI-21",
     "slug": "raggio",
     "nombre": "Raggio",
     "catalogo": "oficina",
@@ -6394,38 +6454,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/oficina/ow-ofi-19-raggio-1.webp",
-        "chica": "/productos/oficina/ow-ofi-19-raggio-1-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-raggio-1.webp",
+        "chica": "/productos/oficina/ow-ofi-21-raggio-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-19-raggio-2.webp",
-        "chica": "/productos/oficina/ow-ofi-19-raggio-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-raggio-2.webp",
+        "chica": "/productos/oficina/ow-ofi-21-raggio-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-19-raggio-3.webp",
-        "chica": "/productos/oficina/ow-ofi-19-raggio-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-raggio-3.webp",
+        "chica": "/productos/oficina/ow-ofi-21-raggio-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-19-raggio-4.webp",
-        "chica": "/productos/oficina/ow-ofi-19-raggio-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-21-raggio-4.webp",
+        "chica": "/productos/oficina/ow-ofi-21-raggio-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-19-raggio-compartir.jpg",
-    "orden": 19
+    "compartir": "/productos/oficina/ow-ofi-21-raggio-compartir.jpg",
+    "orden": 21
   },
   {
-    "codigo": "OW-OFI-20",
+    "codigo": "OW-OFI-22",
     "slug": "kavanagh-mini",
     "nombre": "Kavanagh Mini",
     "catalogo": "oficina",
@@ -6438,18 +6498,25 @@
     ],
     "fotos": [
       {
+        "n": 5,
+        "src": "/productos/oficina/ow-ofi-22-kavanagh-mini-5.webp",
+        "chica": "/productos/oficina/ow-ofi-22-kavanagh-mini-5-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-20-kavanagh-mini-2.webp",
-        "chica": "/productos/oficina/ow-ofi-20-kavanagh-mini-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-22-kavanagh-mini-2.webp",
+        "chica": "/productos/oficina/ow-ofi-22-kavanagh-mini-2-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-20-kavanagh-mini-compartir.jpg",
-    "orden": 20
+    "compartir": "/productos/oficina/ow-ofi-22-kavanagh-mini-compartir.jpg",
+    "orden": 22
   },
   {
-    "codigo": "OW-OFI-21",
+    "codigo": "OW-OFI-23",
     "slug": "kavanagh",
     "nombre": "Kavanagh",
     "catalogo": "oficina",
@@ -6464,25 +6531,46 @@
     ],
     "fotos": [
       {
+        "n": 8,
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-8.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-8-chica.webp",
+        "ancho": 1200,
+        "alto": 522
+      },
+      {
+        "n": 6,
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-6.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-6-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 7,
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-7.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-7-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-21-kavanagh-2.webp",
-        "chica": "/productos/oficina/ow-ofi-21-kavanagh-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-2.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-21-kavanagh-3.webp",
-        "chica": "/productos/oficina/ow-ofi-21-kavanagh-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-23-kavanagh-3.webp",
+        "chica": "/productos/oficina/ow-ofi-23-kavanagh-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-21-kavanagh-compartir.jpg",
-    "orden": 21
+    "compartir": "/productos/oficina/ow-ofi-23-kavanagh-compartir.jpg",
+    "orden": 23
   },
   {
-    "codigo": "OW-OFI-22",
+    "codigo": "OW-OFI-24",
     "slug": "gran-kavanagh",
     "nombre": "Gran Kavanagh",
     "catalogo": "oficina",
@@ -6497,25 +6585,46 @@
     ],
     "fotos": [
       {
+        "n": 8,
+        "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-8.webp",
+        "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-8-chica.webp",
+        "ancho": 1200,
+        "alto": 562
+      },
+      {
+        "n": 6,
+        "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-6.webp",
+        "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-6-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 7,
+        "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-7.webp",
+        "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-7-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-22-gran-kavanagh-2.webp",
-        "chica": "/productos/oficina/ow-ofi-22-gran-kavanagh-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-2.webp",
+        "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-22-gran-kavanagh-3.webp",
-        "chica": "/productos/oficina/ow-ofi-22-gran-kavanagh-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-3.webp",
+        "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-22-gran-kavanagh-compartir.jpg",
-    "orden": 22
+    "compartir": "/productos/oficina/ow-ofi-24-gran-kavanagh-compartir.jpg",
+    "orden": 24
   },
   {
-    "codigo": "OW-OFI-23",
+    "codigo": "OW-OFI-25",
     "slug": "kavanagh-portalapiz",
     "nombre": "Kavanagh Portalápiz",
     "catalogo": "oficina",
@@ -6530,25 +6639,46 @@
     ],
     "fotos": [
       {
+        "n": 7,
+        "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-7.webp",
+        "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-7-chica.webp",
+        "ancho": 1200,
+        "alto": 561
+      },
+      {
+        "n": 5,
+        "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-5.webp",
+        "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-5-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 6,
+        "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-6.webp",
+        "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-6-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-2.webp",
-        "chica": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-2.webp",
+        "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-3.webp",
-        "chica": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-3.webp",
+        "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-3-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-23-kavanagh-portalapiz-compartir.jpg",
-    "orden": 23
+    "compartir": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-compartir.jpg",
+    "orden": 25
   },
   {
-    "codigo": "OW-OFI-24",
+    "codigo": "OW-OFI-26",
     "slug": "colon",
     "nombre": "Colón",
     "catalogo": "oficina",
@@ -6568,88 +6698,109 @@
     ],
     "fotos": [
       {
+        "n": 17,
+        "src": "/productos/oficina/ow-ofi-26-colon-17.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-17-chica.webp",
+        "ancho": 877,
+        "alto": 675
+      },
+      {
+        "n": 15,
+        "src": "/productos/oficina/ow-ofi-26-colon-15.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-15-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 16,
+        "src": "/productos/oficina/ow-ofi-26-colon-16.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-16-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-24-colon-2.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-2.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 3,
-        "src": "/productos/oficina/ow-ofi-24-colon-3.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-3-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-3.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-3-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-24-colon-4.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-4.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-4-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 5,
-        "src": "/productos/oficina/ow-ofi-24-colon-5.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-5-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-5.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-5-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 6,
-        "src": "/productos/oficina/ow-ofi-24-colon-6.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-6-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-6.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-6-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 7,
-        "src": "/productos/oficina/ow-ofi-24-colon-7.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-7-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-7.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-7-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 8,
-        "src": "/productos/oficina/ow-ofi-24-colon-8.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-8-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-8.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-8-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 9,
-        "src": "/productos/oficina/ow-ofi-24-colon-9.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-9-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-9.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-9-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 10,
-        "src": "/productos/oficina/ow-ofi-24-colon-10.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-10-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-10.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-10-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 11,
-        "src": "/productos/oficina/ow-ofi-24-colon-11.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-11-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-11.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-11-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 12,
-        "src": "/productos/oficina/ow-ofi-24-colon-12.webp",
-        "chica": "/productos/oficina/ow-ofi-24-colon-12-chica.webp",
+        "src": "/productos/oficina/ow-ofi-26-colon-12.webp",
+        "chica": "/productos/oficina/ow-ofi-26-colon-12-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-24-colon-compartir.jpg",
-    "orden": 24
+    "compartir": "/productos/oficina/ow-ofi-26-colon-compartir.jpg",
+    "orden": 26
   },
   {
-    "codigo": "OW-OFI-25",
+    "codigo": "OW-OFI-27",
     "slug": "cervantes",
     "nombre": "Cervantes",
     "catalogo": "oficina",
@@ -6667,27 +6818,48 @@
     ],
     "fotos": [
       {
+        "n": 12,
+        "src": "/productos/oficina/ow-ofi-27-cervantes-12.webp",
+        "chica": "/productos/oficina/ow-ofi-27-cervantes-12-chica.webp",
+        "ancho": 1200,
+        "alto": 504
+      },
+      {
+        "n": 10,
+        "src": "/productos/oficina/ow-ofi-27-cervantes-10.webp",
+        "chica": "/productos/oficina/ow-ofi-27-cervantes-10-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 11,
+        "src": "/productos/oficina/ow-ofi-27-cervantes-11.webp",
+        "chica": "/productos/oficina/ow-ofi-27-cervantes-11-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 5,
-        "src": "/productos/oficina/ow-ofi-25-cervantes-5.webp",
-        "chica": "/productos/oficina/ow-ofi-25-cervantes-5-chica.webp",
+        "src": "/productos/oficina/ow-ofi-27-cervantes-5.webp",
+        "chica": "/productos/oficina/ow-ofi-27-cervantes-5-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 9,
-        "src": "/productos/oficina/ow-ofi-25-cervantes-9.webp",
-        "chica": "/productos/oficina/ow-ofi-25-cervantes-9-chica.webp",
+        "src": "/productos/oficina/ow-ofi-27-cervantes-9.webp",
+        "chica": "/productos/oficina/ow-ofi-27-cervantes-9-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-25-cervantes-compartir.jpg",
-    "orden": 25
+    "compartir": "/productos/oficina/ow-ofi-27-cervantes-compartir.jpg",
+    "orden": 27
   },
   {
-    "codigo": "OW-OFI-26",
-    "slug": "colon-tarjetero",
-    "nombre": "Colón Tarjetero",
+    "codigo": "OW-OFI-28",
+    "slug": "san-miguel",
+    "nombre": "San Miguel",
     "catalogo": "oficina",
     "seccion": "Escritorio con tu marca",
     "tipo": "Cubo portalápiz con tarjetero",
@@ -6699,22 +6871,43 @@
     ],
     "fotos": [
       {
+        "n": 8,
+        "src": "/productos/oficina/ow-ofi-28-san-miguel-8.webp",
+        "chica": "/productos/oficina/ow-ofi-28-san-miguel-8-chica.webp",
+        "ancho": 1200,
+        "alto": 667
+      },
+      {
+        "n": 6,
+        "src": "/productos/oficina/ow-ofi-28-san-miguel-6.webp",
+        "chica": "/productos/oficina/ow-ofi-28-san-miguel-6-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
+        "n": 7,
+        "src": "/productos/oficina/ow-ofi-28-san-miguel-7.webp",
+        "chica": "/productos/oficina/ow-ofi-28-san-miguel-7-chica.webp",
+        "ancho": 800,
+        "alto": 823
+      },
+      {
         "n": 2,
-        "src": "/productos/oficina/ow-ofi-26-colon-tarjetero-2.webp",
-        "chica": "/productos/oficina/ow-ofi-26-colon-tarjetero-2-chica.webp",
+        "src": "/productos/oficina/ow-ofi-28-san-miguel-2.webp",
+        "chica": "/productos/oficina/ow-ofi-28-san-miguel-2-chica.webp",
         "ancho": 800,
         "alto": 823
       },
       {
         "n": 4,
-        "src": "/productos/oficina/ow-ofi-26-colon-tarjetero-4.webp",
-        "chica": "/productos/oficina/ow-ofi-26-colon-tarjetero-4-chica.webp",
+        "src": "/productos/oficina/ow-ofi-28-san-miguel-4.webp",
+        "chica": "/productos/oficina/ow-ofi-28-san-miguel-4-chica.webp",
         "ancho": 800,
         "alto": 823
       }
     ],
-    "compartir": "/productos/oficina/ow-ofi-26-colon-tarjetero-compartir.jpg",
-    "orden": 26
+    "compartir": "/productos/oficina/ow-ofi-28-san-miguel-compartir.jpg",
+    "orden": 28
   },
   {
     "codigo": "OW-MAR-01",

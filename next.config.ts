@@ -93,6 +93,8 @@ const nextConfig: NextConfig = {
         destination: `/catalogos/paraguas/${nuevo}`,
         permanent: true,
       })),
+      // Colón Tarjetero pasó a llamarse San Miguel (catálogo de Oficina del 30/11/2026).
+      { source: "/catalogos/oficina/colon-tarjetero", destination: "/catalogos/oficina/san-miguel", permanent: true },
       ...a("/", "/merchandising", "/banners-vinilos", "/folletos-imanes"),
       ...a(
         "/catalogos/oficina",

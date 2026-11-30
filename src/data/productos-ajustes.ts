@@ -119,28 +119,35 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // Fotos por color: propuesta de Claude, confirmada por Nachi el mismo día.
   "OW-CUA-29": { descartar: [2], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Denevi
   "OW-CUA-30": { descartar: [2], fotoDeColor: { Negro: 1, Gris: 4 } }, // Bayer
-  "OW-OFI-18": { descartar: [5], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Wulff
-  "OW-OFI-19": { descartar: [5], fotoDeColor: { Blanco: 2, Gris: 3, Negro: 4 } }, // Raggio
+  "OW-OFI-20": { descartar: [5], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Wulff
+  "OW-OFI-21": { descartar: [5], fotoDeColor: { Blanco: 2, Gris: 3, Negro: 4 } }, // Raggio
   // Trevelin: la versión editada por Nachi para el catálogo (sacada del PDF; la original tenía medidas).
   "OW-DRK-27": { fotos: [3] },
   "OW-OFI-12": { descartar: [3], fotoDeColor: { Blanco: 1, Azul: 4 } }, // Minetti: "China" (Rojo: sin foto)
-  "OW-OFI-17": { descartar: [1, 3] }, // Planetario: código de modelo y "Hecho en China"
-  "OW-OFI-20": { descartar: [1, 3, 4, 5] }, // Kavanagh Mini: "Impresión full color" y "LOGO / TU CALENDARIO aquí"
-  // Kavanagh: aviso del proveedor, "Impresión full color" y "LOGO AQUÍ" (Cristal: sin foto).
-  "OW-OFI-21": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } },
-  "OW-OFI-22": { descartar: [1, 4, 5, 6], fotoDeColor: { Blanco: 2, Negro: 3 } }, // Gran Kavanagh: ídem
-  // Kavanagh Portalápiz: "Impresión full color" y "LOGO AQUÍ" (Cristal: sin foto).
-  "OW-OFI-23": { descartar: [1, 4, 5], fotoDeColor: { Blanco: 2, Negro: 3 } },
-  // Colón: dirección web, "Impresión full color" y "AQUÍ". Translúcidos va al rojo
-  // translúcido (6). Celeste: sin foto (la 4 es un azul opaco más fuerte; Nachi, 18/11).
-  "OW-OFI-24": {
-    descartar: [1, 13, 14, 15],
-    fotoDeColor: { Blanco: 2, Amarillo: 3, Negro: 5, Translúcidos: 6, Rojo: 10, Cristal: 11, "Eco beige": 12 },
+  "OW-OFI-19": { descartar: [1, 3] }, // Planetario: código de modelo y "Hecho en China"
+  // Mouse pads del 30/11: vista de arriba y perspectiva, sin la foto del catálogo
+  // (es un recorte de la 1). Propuesta de Claude, confirmada por Nachi el mismo día.
+  "OW-OFI-17": { descartar: [3] }, // Pacífico
+  "OW-OFI-18": { descartar: [3] }, // Pacífico Ergo
+
+  // Calendarios y Escritorio con tu marca: los mockups On Work del 26/11 van
+  // primero (el de los dos colores es la foto principal) y Blanco y Negro van a
+  // su mockup. Después, las fotos lisas del producto. Propuesta de Claude,
+  // confirmada por Nachi el 30/11/2026. Del proveedor quedan afuera las fotos
+  // con "Impresión full color", "LOGO AQUÍ" o su dirección web.
+  "OW-OFI-22": { fotos: [5, 2] }, // Kavanagh Mini
+  "OW-OFI-23": { fotos: [8, 6, 7, 2, 3], fotoDeColor: { Blanco: 6, Negro: 7 } }, // Kavanagh (Cristal: sin foto)
+  "OW-OFI-24": { fotos: [8, 6, 7, 2, 3], fotoDeColor: { Blanco: 6, Negro: 7 } }, // Gran Kavanagh (Cristal: sin foto)
+  "OW-OFI-25": { fotos: [7, 5, 6, 2, 3], fotoDeColor: { Blanco: 5, Negro: 6 } }, // Kavanagh Portalápiz (Cristal: sin foto)
+  // Colón: Translúcidos va al rojo translúcido (6). Celeste: sin foto (la 4 es un
+  // azul opaco más fuerte; Nachi, 18/11).
+  "OW-OFI-26": {
+    fotos: [17, 15, 16, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    fotoDeColor: { Blanco: 15, Amarillo: 3, Negro: 16, Translúcidos: 6, Rojo: 10, Cristal: 11, "Eco beige": 12 },
   },
-  // Cervantes: aviso del proveedor y "TU LOGO aquí". Translúcidos va al azul translúcido (5).
-  "OW-OFI-25": { descartar: [1, 2, 3, 4, 6, 7, 8, 10], fotoDeColor: { Translúcidos: 5, Cristal: 9 } },
-  // Colón Tarjetero: "Colores especiales", "Impresión full color" y "AQUÍ".
-  "OW-OFI-26": { descartar: [1, 3, 5, 6], fotoDeColor: { Blanco: 2, Negro: 4 } },
+  // Cervantes: Translúcidos va al azul translúcido (5).
+  "OW-OFI-27": { fotos: [12, 10, 11, 5, 9], fotoDeColor: { Blanco: 10, Negro: 11, Translúcidos: 5, Cristal: 9 } },
+  "OW-OFI-28": { fotos: [8, 6, 7, 2, 4], fotoDeColor: { Blanco: 6, Negro: 7 } }, // San Miguel (antes Colón Tarjetero)
 
   // Máximo 20 fotos por producto y una por color y por toma, como en Borges
   // (Nachi, 5/11/2026): la foto de todos los colores, una serie con un color

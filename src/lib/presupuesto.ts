@@ -99,7 +99,7 @@ export function depurar(lineas: LineaPresupuesto[], validos: ReadonlySet<string>
 }
 
 /** Versión de lo que se guarda (el "v" del JSON; la clave sigue siendo la misma). */
-export const VERSION = 2;
+export const VERSION = 3;
 
 /**
  * Con los catálogos del 24/11/2026 se sumaron productos en el medio de
@@ -133,6 +133,42 @@ const CODIGOS_NUEVOS_V2: Record<string, string> = {
   "OW-OFI-24": "OW-OFI-26", // Colón Tarjetero
 };
 
+/**
+ * Con el catálogo de Oficina del 30/11/2026 se sumaron dos mouse pads
+ * (Pacífico y Pacífico Ergo) y los productos que venían después se corrieron
+ * dos códigos. Colón Tarjetero pasó a llamarse San Miguel.
+ */
+const CODIGOS_NUEVOS_V3: Record<string, string> = {
+  "OW-OFI-17": "OW-OFI-19", // Planetario
+  "OW-OFI-18": "OW-OFI-20", // Wulff
+  "OW-OFI-19": "OW-OFI-21", // Raggio
+  "OW-OFI-20": "OW-OFI-22", // Kavanagh Mini
+  "OW-OFI-21": "OW-OFI-23", // Kavanagh
+  "OW-OFI-22": "OW-OFI-24", // Gran Kavanagh
+  "OW-OFI-23": "OW-OFI-25", // Kavanagh Portalápiz
+  "OW-OFI-24": "OW-OFI-26", // Colón
+  "OW-OFI-25": "OW-OFI-27", // Cervantes
+  "OW-OFI-26": "OW-OFI-28", // San Miguel (antes Colón Tarjetero)
+};
+
+/**
+ * Los cambios de código en orden, cada uno con la versión que ya lo tiene.
+ * Lo guardado con una versión anterior pasa por todos los que le faltan: una
+ * línea de la versión 1 pasa primero por el de la 2 y después por el de la 3.
+ */
+const CAMBIOS_DE_CODIGO: [version: number, codigos: Record<string, string>][] = [
+  [2, CODIGOS_NUEVOS_V2],
+  [3, CODIGOS_NUEVOS_V3],
+];
+
+/** El código de hoy de una línea guardada con la versión `v`. */
+function codigoActual(codigo: string, v: number) {
+  return CAMBIOS_DE_CODIGO.reduce(
+    (actual, [version, codigos]) => (v < version && Object.hasOwn(codigos, actual) ? codigos[actual] : actual),
+    codigo,
+  );
+}
+
 /** Lee lo guardado sin confiar en el formato: si algo no cierra, se descarta. */
 type Guardado = Pick<EstadoPresupuesto, "lineas" | "otro" | "enviado">;
 
@@ -140,7 +176,7 @@ export function leerGuardado(texto: string | null): Guardado {
   try {
     const datos = JSON.parse(texto ?? "null");
     // Lo guardado antes de que existiera el "v" también es de la versión 1.
-    const deAntes = !(typeof datos?.v === "number" && datos.v >= 2);
+    const v = typeof datos?.v === "number" ? datos.v : 1;
     const lineas = Array.isArray(datos?.lineas)
       ? datos.lineas
           .filter((l: unknown): l is LineaPresupuesto => {
@@ -148,7 +184,7 @@ export function leerGuardado(texto: string | null): Guardado {
             return typeof x?.codigo === "string" && typeof x.color === "string" && typeof x.cantidad === "number";
           })
           .map((l: LineaPresupuesto) => ({
-            codigo: (deAntes && CODIGOS_NUEVOS_V2[l.codigo]) || l.codigo,
+            codigo: codigoActual(l.codigo, v),
             color: l.color,
             cantidad: normalizarCantidad(l.cantidad),
           }))

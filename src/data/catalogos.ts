@@ -237,7 +237,7 @@ const LISTA: Catalogo[] = [
     seo: {
       titulo: "Calendarios 2027 y artículos de escritorio",
       descripcion:
-        "Catálogo Oficina y escritorio 2026: sets, notas, útiles y calendarios 2027 con tu marca. 26 modelos.",
+        "Catálogo Oficina y escritorio 2026: sets, notas, útiles y calendarios 2027 con tu marca. 28 modelos.",
     },
     titulo: "Oficina y escritorio",
     tarjeta: "Sets de escritorio, notas, útiles y calendarios 2027.",
@@ -245,8 +245,8 @@ const LISTA: Catalogo[] = [
     bajada:
       "Sets de escritorio, notas y señaladores, útiles, tecnología y calendarios 2027 para que tu marca quede a la vista todos los días.",
     anio: 2026,
-    paginas: 11,
-    modelos: 26,
+    paginas: 12,
+    modelos: 28,
     secciones: [
       {
         nombre: "Sets de escritorio",
@@ -260,20 +260,21 @@ const LISTA: Catalogo[] = [
       },
       {
         nombre: "Útiles y tecnología",
-        paginas: "07–08",
+        paginas: "07–09",
+        // Con los mouse pads del 30/11 (Nachi, 30/11/2026).
         texto:
-          "Lápices de colores y herramientas para completar el escritorio. Calculadora, auriculares y soportes para el celular: tecnología para el día a día.",
+          "Lápices, calculadora y mouse pads para el escritorio, y auriculares y soportes para el celular: tecnología para el día a día.",
       },
       {
         nombre: "Calendarios 2027",
-        paginas: "09",
+        paginas: "10",
         // En el PDF dice "desde 50 unidades": en la web va sin el mínimo (Nachi, 25/11/2026).
         texto:
           "Calendarios de escritorio impresos full color con tu logo. Los mostramos con diseño On Work: el calendario y los colores se adaptan a tu marca.",
       },
       {
         nombre: "Escritorio con tu marca",
-        paginas: "10",
+        paginas: "11",
         texto: "Accesorios plásticos con impresión full color: tu logo y tu calendario siempre a la vista en el escritorio.",
       },
     ],
