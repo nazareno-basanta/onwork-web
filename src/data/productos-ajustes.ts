@@ -218,21 +218,14 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // Gran Borges: la foto 1 tenía escritos los nombres del importador.
   "OW-CUA-03": { fotos: [3], nota: "La foto 1 tiene texto del importador y la 2, medidas: no van." },
 
-  // Textos del Excel que chocan con las reglas de marca (PRODUCT.md): sin
-  // "premium" (tono de proveedor) ni afirmaciones ambientales (Nachi, 18/11/2026).
-  "OW-DRK-01": {
-    textos: { descripcion: "Mate térmico importado, de acero con boca de acero inoxidable." },
-    fotoDeColor: { Negro: 1, Blanco: 2 },
-  }, // Apóstoles
-  // Cafrune (también "Clip: violeta, azul…" partido por las comas en el Excel: solo el color).
+  // Los textos sin "premium" ni afirmaciones ambientales de Apóstoles, Cafrune y
+  // Aconcagua ya vienen así de las planillas (01/12/2026): no hace falta pisarlos acá.
+  "OW-DRK-01": { fotoDeColor: { Negro: 1, Blanco: 2 } }, // Apóstoles
+  // Cafrune: "Clip: violeta, azul…" partido por las comas en el Excel: solo el color.
   "OW-ESC-15": {
-    textos: {
-      descripcion: "Cuerpo de bamboo con clip de fibra de trigo y ABS. Retráctil, tinta negra.",
-      colores: ["Violeta", "Azul", "Celeste", "Blanco", "Rosa", "Rojo", "Naranja", "Amarillo", "Verde"],
-    },
+    textos: { colores: ["Violeta", "Azul", "Celeste", "Blanco", "Rosa", "Rojo", "Naranja", "Amarillo", "Verde"] },
     fotoDeColor: { Violeta: 2, Verde: 3, Rosa: 4, Rojo: 5, Naranja: 6, Celeste: 7, Blanco: 8, Azul: 9, Amarillo: 10 },
   },
-  "OW-MAR-01": { textos: { tipo: "Mochila porta notebook" } }, // Aconcagua
 
   // Colores que el Excel partió por las comas ("Clip: amarillo, azul…"): solo el color (Nachi, 18/11/2026).
   "OW-ESC-07": {
