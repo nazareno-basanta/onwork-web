@@ -15,6 +15,15 @@
         "value": "montserrat",
         "createdAt": "2026-11-10T15:59:29.131Z",
         "reason": "Montserrat es la tipografía de marca de On Work según CLAUDE.md y DESIGN.md (Typography: Montserrat en todo)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "arial",
+        "files": [
+          "src/lib/contacto.ts"
+        ],
+        "createdAt": "2026-12-02T02:59:04.304Z",
+        "reason": "Claude: HTML de mails (Resend); los clientes de mail no cargan Montserrat, Arial es la fuente segura"
       }
     ]
   }

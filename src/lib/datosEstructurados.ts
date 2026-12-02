@@ -37,6 +37,15 @@ export const organizacion: WithContext<Organization> = {
     contactType: "sales",
     areaServed: "AR",
     availableLanguage: "es",
+    // Lunes a viernes, de 9 a 19 h (Nachi, 01/12/2026). Las formas de pago
+    // (paymentAccepted) no van: schema.org solo las acepta en LocalBusiness,
+    // y On Work va como Organization (ver arriba).
+    hoursAvailable: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "09:00",
+      closes: "19:00",
+    },
   },
 };
 

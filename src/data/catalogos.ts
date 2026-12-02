@@ -480,8 +480,10 @@ export const CATALOGOS_HUB = {
     etiqueta: "Buscá un producto en todos los catálogos",
     ejemplo: "Ej.: mate, mochila, paraguas, OW-DRK-01",
     resultados: (n: number, q: string) => (n === 1 ? `1 producto para «${q}»` : `${n} productos para «${q}»`),
-    sinResultados: (q: string) => `No encontramos «${q}» en los catálogos.`,
-    loBuscamos: "Lo buscamos para tu marca: sumalo a tu presupuesto o escribinos.",
+    /** Sin resultados (Nachi, 01/12/2026): va con el botón de WhatsApp, que lleva lo buscado en el mensaje. */
+    sinResultados: "No está en los catálogos, pero lo buscamos.",
+    /** Con una búsqueda escrita, separa los resultados de las tarjetas de los catálogos (Nachi, 01/12/2026). */
+    todosLosCatalogos: "Todos los catálogos.",
     /** Lo buscado está en un catálogo o una sección sin productos en la web (solo en el PDF). */
     enCatalogo: (donde: string) => `Está en ${donde}.`,
     enCatalogoTexto: "Sus modelos no están en la web: sumalo a tu presupuesto o escribinos y te pasamos las opciones.",

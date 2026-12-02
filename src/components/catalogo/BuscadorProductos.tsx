@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { ID_CAMPO_BUSCAR } from "@/components/BotonBuscar";
 import Icon from "@/components/Icon";
+import Titular from "@/components/Titular";
+import WhatsAppLink from "@/components/WhatsAppLink";
 import TarjetaProducto from "@/components/catalogo/TarjetaProducto";
 import { CATALOGOS_HUB, CATALOGO_PAGINA } from "@/data/catalogos";
 import { PRESUPUESTO } from "@/data/presupuesto";
@@ -12,8 +14,6 @@ import { normalizar, ordenar } from "@/lib/buscar";
 import { medir } from "@/lib/medicion";
 import { presupuesto } from "@/lib/presupuesto";
 import { urlCatalogo } from "@/lib/rutas";
-import { whatsappUrl } from "@/lib/site";
-import { btn } from "@/lib/ui";
 
 const TEXTOS = CATALOGOS_HUB.buscador;
 // Con menos letras traería medio catálogo.
@@ -38,7 +38,16 @@ const dondeEsta = (lugares: LugarBuscable[]) =>
  * presupuesto o escribir por WhatsApp: lo que no está, se consigue.
  * La búsqueda queda en la dirección (?q=…), así al volver de un producto sigue ahí.
  */
-export default function BuscadorProductos({ productos, lugares }: { productos: ProductoBuscable[]; lugares: LugarBuscable[] }) {
+export default function BuscadorProductos({
+  productos,
+  lugares,
+  children,
+}: {
+  productos: ProductoBuscable[];
+  lugares: LugarBuscable[];
+  /** Las tarjetas de los catálogos, que van debajo de los resultados. */
+  children?: ReactNode;
+}) {
   const idResultados = useId();
   const id = ID_CAMPO_BUSCAR;
   const campo = useRef<HTMLInputElement>(null);
@@ -83,7 +92,7 @@ export default function BuscadorProductos({ productos, lugares }: { productos: P
               ? TEXTOS.resultados(resultados.length, buscado)
               : enLugares.length > 0
                 ? TEXTOS.enCatalogo(dondeEsta(enLugares))
-                : TEXTOS.sinResultados(buscado),
+                : TEXTOS.sinResultados,
         ),
       700,
     );
@@ -109,15 +118,14 @@ export default function BuscadorProductos({ productos, lugares }: { productos: P
   // "Sumalo a tu presupuesto": lo buscado pasa al campo "Otro" (sin borrar lo que ya tenía ni repetirlo).
   const sumarAOtro = () => presupuesto.sumarAOtro(buscado);
 
+  // WhatsApp es la acción principal (con lo buscado ya escrito en el mensaje);
+  // sumarlo a "Otro" del presupuesto queda como segunda opción.
   const acciones = (
     <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-      <Link href="/presupuesto#presupuesto-otro" onClick={sumarAOtro} className={btn.black}>
+      <WhatsAppLink message={TEXTOS.mensaje(buscado)}>{CATALOGO_PAGINA.botonWhatsApp}</WhatsAppLink>
+      <Link href="/presupuesto#presupuesto-otro" onClick={sumarAOtro} className={link}>
         {PRESUPUESTO.sumarOtro}
       </Link>
-      <a href={whatsappUrl(TEXTOS.mensaje(buscado))} target="_blank" rel="noopener noreferrer" className={link}>
-        <Icon name="whatsapp" size={18} />
-        {CATALOGO_PAGINA.botonWhatsApp}
-      </a>
     </div>
   );
 
@@ -163,14 +171,17 @@ export default function BuscadorProductos({ productos, lugares }: { productos: P
       </p>
 
       {activo && (
-        <section aria-labelledby={`${idResultados}-resultados`} className="mt-6">
-          <h2 id={`${idResultados}-resultados`} className="sr-only">
-            {TEXTOS.resultadosTitulo}
+        <section aria-labelledby={`${idResultados}-resultados`} className="mt-8">
+          {/* Con productos, el encabezado del bloque es la cantidad ("12 productos para «termo»"). */}
+          <h2
+            id={`${idResultados}-resultados`}
+            className={resultados.length > 0 ? "font-display text-xl leading-tight font-extrabold md:text-2xl" : "sr-only"}
+          >
+            {resultados.length > 0 ? TEXTOS.resultados(resultados.length, buscado) : TEXTOS.resultadosTitulo}
           </h2>
 
           {resultados.length > 0 ? (
             <>
-              <p className="font-display font-bold">{TEXTOS.resultados(resultados.length, buscado)}</p>
               {enLugares.length > 0 && (
                 <p className="mt-1 flex flex-wrap items-center gap-x-4 text-sm text-ow-black/80">
                   {TEXTOS.tambienEn}
@@ -205,12 +216,23 @@ export default function BuscadorProductos({ productos, lugares }: { productos: P
             </div>
           ) : (
             <div className="max-w-2xl rounded-3xl bg-ow-paper-soft px-7 py-6 md:px-9">
-              <p className="font-display text-lg font-bold">{TEXTOS.sinResultados(buscado)}</p>
-              <p className="mt-1.5 text-ow-black/80">{TEXTOS.loBuscamos}</p>
+              <p className="font-display text-lg font-bold">{TEXTOS.sinResultados}</p>
               {acciones}
             </div>
           )}
         </section>
+      )}
+
+      {/* Las tarjetas de los catálogos (vienen de la página). Con una búsqueda
+          escrita van después de un filete y con su título, para que no se
+          mezclen con los resultados (Nachi, 01/12/2026). */}
+      {activo ? (
+        <div className="mt-16 border-t-2 border-ow-black pt-12 md:mt-20 md:pt-14">
+          <Titular className="text-[clamp(1.6rem,3vw,2.25rem)]">{TEXTOS.todosLosCatalogos}</Titular>
+          {children}
+        </div>
+      ) : (
+        children
       )}
     </div>
   );

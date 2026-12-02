@@ -33,15 +33,17 @@ export default function CatalogosPage() {
             {CATALOGOS_HUB.h1}
           </Titular>
 
-          <BuscadorProductos productos={indiceBusqueda()} lugares={indiceLugares()} />
-
-          <ul className="mt-12 grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-8 sm:gap-y-16 lg:grid-cols-4">
-            {CATALOGOS.map((c, i) => (
-              <li key={c.slug}>
-                <TarjetaCatalogo catalogo={c} foto={fotoDeCatalogo(c.slug)} prioridad={i < 4} nivel="h2" />
-              </li>
-            ))}
-          </ul>
+          {/* Las tarjetas van dentro del buscador: con una búsqueda escrita, quedan
+              debajo de los resultados, después de un filete y "Todos los catálogos." */}
+          <BuscadorProductos productos={indiceBusqueda()} lugares={indiceLugares()}>
+            <ul className="mt-12 grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-8 sm:gap-y-16 lg:grid-cols-4">
+              {CATALOGOS.map((c, i) => (
+                <li key={c.slug}>
+                  <TarjetaCatalogo catalogo={c} foto={fotoDeCatalogo(c.slug)} prioridad={i < 4} nivel="h2" />
+                </li>
+              ))}
+            </ul>
+          </BuscadorProductos>
         </div>
       </section>
 

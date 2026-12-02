@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/Breadcrumb";
 import { Diana } from "@/components/Formas";
-import Icon from "@/components/Icon";
+import Icon, { type IconName } from "@/components/Icon";
 import Titular from "@/components/Titular";
 import WhatsAppLink from "@/components/WhatsAppLink";
+import FormularioContacto from "@/components/contacto/FormularioContacto";
 import Preguntas from "@/components/sections/Preguntas";
 import { CONTACTO } from "@/data/contacto";
 import { MENSAJE_GENERAL, SITE } from "@/lib/site";
-import { cn, textoWeb } from "@/lib/utils";
+import { textoWeb } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: CONTACTO.seo.titulo,
@@ -16,14 +17,49 @@ export const metadata: Metadata = {
   openGraph: { url: "/contacto" },
 };
 
+const linkDato =
+  "inline-flex min-h-11 items-center rounded-sm font-bold break-all underline decoration-ow-yellow decoration-2 underline-offset-[6px] hover:decoration-ow-black";
+
+/**
+ * /contacto (rediseño del prompt 10 de Nachi, 01/12/2026): dos caminos lado a
+ * lado (WhatsApp, el principal, en amarillo; el formulario de mail, la
+ * alternativa, en crema suave) y abajo los datos en tarjetas: horario, formas
+ * de pago, Instagram y mail. En el celular: WhatsApp, el formulario y las
+ * tarjetas, uno abajo del otro.
+ */
 export default function ContactoPage() {
   // En la web publicada, solo si están confirmados (sin [marcador]).
   const horario = textoWeb(CONTACTO.horario);
   const pagos = textoWeb(CONTACTO.pagos);
 
+  const datos: { icono: IconName; titulo: string; contenido: React.ReactNode }[] = [
+    ...(horario ? [{ icono: "reloj" as const, titulo: CONTACTO.horarioTitulo, contenido: <p>{horario}</p> }] : []),
+    ...(pagos ? [{ icono: "billete" as const, titulo: CONTACTO.pagosTitulo, contenido: <p>{pagos}</p> }] : []),
+    {
+      icono: "instagram",
+      titulo: CONTACTO.instagramTitulo,
+      contenido: (
+        <a href={SITE.instagram} target="_blank" rel="noopener noreferrer" className={linkDato}>
+          {SITE.instagramUsuario}
+        </a>
+      ),
+    },
+    {
+      icono: "mail",
+      titulo: CONTACTO.mailTitulo,
+      contenido: (
+        <a href={`mailto:${SITE.mail}`} className={linkDato}>
+          {SITE.mail}
+        </a>
+      ),
+    },
+  ];
+
   return (
     <>
-      <section className="relative isolate overflow-hidden pt-10 pb-20 md:pt-14 md:pb-28">
+      {/* overflow-x-clip (no overflow-hidden): recorta la diana de costado sin
+          romper la tarjeta de WhatsApp fija (sticky) de la compu. */}
+      <section className="relative isolate overflow-x-clip pt-10 pb-20 md:pt-14 md:pb-28">
         <Diana className="absolute top-24 -right-40 -z-10 hidden w-[32rem] text-ow-paper-soft lg:block" />
         <div className="container-ow">
           <Breadcrumb items={[{ label: "Contacto", href: "/contacto" }]} />
@@ -32,71 +68,57 @@ export default function ContactoPage() {
               {CONTACTO.h1}
             </Titular>
             <p className="mt-7 text-lg leading-relaxed text-ow-black/80 md:text-xl">{textoWeb(CONTACTO.texto)}</p>
-            <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
-              <WhatsAppLink tone="yellow" message={MENSAJE_GENERAL} magnetic className="px-8 py-4 text-base">
-                {CONTACTO.boton}
-              </WhatsAppLink>
-              <p className="font-display text-lg font-bold">{SITE.whatsappVisible}</p>
-            </div>
           </div>
 
-          <div
-            className={cn(
-              "mt-20 grid gap-12 border-t-2 border-ow-black pt-12 md:grid-cols-2",
-              // Sin horario ni formas de pago confirmados, la columna del medio no va.
-              horario || pagos ? "lg:grid-cols-[1.3fr_1fr_1fr]" : "lg:grid-cols-[1.3fr_1fr]",
-            )}
-          >
-            <div>
-              <Titular className="text-2xl">{CONTACTO.datosTitulo}</Titular>
-              <ul className="mt-5 space-y-2.5">
-                {CONTACTO.datos.map((d) => (
-                  <li key={d} className="flex items-center gap-3">
-                    <span aria-hidden className="size-2 shrink-0 rounded-full bg-ow-yellow" />
-                    {d}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            {(horario || pagos) && (
-              <div className="space-y-8">
-                {horario && (
-                  <div>
-                    <h2 className="font-display text-lg font-bold">{CONTACTO.horarioTitulo}</h2>
-                    <p className="mt-2 text-ow-black/80">{horario}</p>
-                  </div>
-                )}
-                {pagos && (
-                  <div>
-                    <h2 className="font-display text-lg font-bold">{CONTACTO.pagosTitulo}</h2>
-                    <p className="mt-2 text-ow-black/80">{pagos}</p>
-                  </div>
-                )}
+          <div className="mt-12 grid gap-5 md:mt-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-6">
+            {/* El camino principal: WhatsApp. En la compu queda fijo mientras se completa el formulario. */}
+            <section aria-labelledby="contacto-whatsapp" className="rounded-3xl bg-ow-yellow p-7 md:p-10 lg:sticky lg:top-28">
+              <Titular id="contacto-whatsapp" claseSigno="text-ow-black" className="text-[clamp(1.75rem,3vw,2.5rem)]">
+                {CONTACTO.whatsappTitulo}
+              </Titular>
+              <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <WhatsAppLink tone="blackOnYellow" message={MENSAJE_GENERAL} magnetic className="px-7 py-4 text-base">
+                  {CONTACTO.boton}
+                </WhatsAppLink>
+                <p className="font-display text-lg font-bold tabular-nums">{SITE.whatsappVisible}</p>
               </div>
-            )}
-            <div className="space-y-8">
-              <div>
-                <h2 className="font-display text-lg font-bold">{CONTACTO.redesTitulo}</h2>
-                <a
-                  href={SITE.instagram}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-2 inline-flex min-h-11 items-center gap-2 rounded-sm font-bold underline decoration-ow-yellow decoration-2 underline-offset-[6px] hover:decoration-ow-black"
-                >
-                  <Icon name="instagram" size={18} />
-                  {SITE.instagramUsuario}
-                </a>
-                <a
-                  href={`mailto:${SITE.mail}`}
-                  className="mt-1 flex min-h-11 w-fit items-center gap-2 rounded-sm font-bold underline decoration-ow-yellow decoration-2 underline-offset-[6px] hover:decoration-ow-black"
-                >
-                  <Icon name="mail" size={18} />
-                  {SITE.mail}
-                </a>
+              <div className="mt-10 border-t-2 border-ow-black pt-8">
+                <Titular as="h3" claseSigno="text-ow-black" className="text-xl">
+                  {CONTACTO.datosTitulo}
+                </Titular>
+                <ul className="mt-4 space-y-2.5">
+                  {CONTACTO.datos.map((d) => (
+                    <li key={d} className="flex items-center gap-3">
+                      <span aria-hidden className="size-2 shrink-0 rounded-full bg-ow-black" />
+                      {d}
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <p className="font-semibold text-ow-gray">{SITE.ubicacion}</p>
-            </div>
+            </section>
+
+            {/* La alternativa: el formulario de mail. */}
+            <section aria-labelledby="contacto-mail" className="rounded-3xl bg-ow-paper-soft p-7 md:p-10">
+              <Titular id="contacto-mail" className="text-[clamp(1.75rem,3vw,2.5rem)]">
+                {CONTACTO.formulario.titulo}
+              </Titular>
+              <p className="mt-4 max-w-xl text-ow-black/80">{textoWeb(CONTACTO.formulario.texto)}</p>
+              <FormularioContacto />
+            </section>
           </div>
+
+          <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:mt-6 lg:grid-cols-4 lg:gap-6">
+            {datos.map((d) => (
+              <li key={d.titulo} className="rounded-3xl bg-ow-paper-soft p-7">
+                <span className="grid size-11 place-items-center rounded-full bg-ow-yellow">
+                  <Icon name={d.icono} size={20} />
+                </span>
+                <h2 className="mt-5 font-display text-lg font-bold">{d.titulo}</h2>
+                <div className="mt-1.5 text-ow-black/80">{d.contenido}</div>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 font-semibold text-ow-gray">{SITE.ubicacion}</p>
         </div>
       </section>
 

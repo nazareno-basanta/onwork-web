@@ -50,9 +50,9 @@ export const PREGUNTAS: Pregunta[] = [
     respuesta: "Sí, hacemos envíos a toda la Argentina.",
   },
   {
+    // Confirmado por Nachi el 01/12/2026: sin tarjetas.
     pregunta: "¿Cómo se paga?",
-    respuesta:
-      "Efectivo, tarjeta, transferencia o Mercado Pago. [confirmar]",
+    respuesta: "Transferencia, Mercado Pago, efectivo, moneda extranjera y criptomonedas.",
   },
   {
     // On Work adapta el logo si hace falta y muestra una prueba antes de

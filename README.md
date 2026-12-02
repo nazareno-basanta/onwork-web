@@ -60,14 +60,32 @@ Todos se leyeron antes de usarlos y se adaptaron a los colores, tipografías y r
 5. **Marcadores**: todo lo que está entre `[corchetes]` en `src/data/` es un dato a completar o confirmar. Se ve en `npm run dev` y **no** en la web publicada (si un párrafo es todo marcador, no se muestra). Para ver la lista con archivo y línea: `npm run marcadores`.
 6. **Notas de Ideas** (el blog; todavía sin página en la web): los datos de cada nota van en `src/data/ideas.ts`, su texto en `src/data/ideas/<slug>.mdx` y quién firma en `src/data/autores.ts`. Con `borrador: true` no se publica, y `npm test` avisa si a una nota publicada le falta algo.
 
+## Formulario de mail de Contacto
+
+El formulario de `/contacto` manda la consulta por mail con [Resend](https://resend.com) desde `src/app/api/contacto/route.ts`. Llega a `onworkadm@gmail.com` con el mail de la persona como "responder a" (así se le contesta directo), todos los datos y hasta 3 adjuntos (4 MB en total). No se guarda nada: ni datos ni archivos. Las reglas (campos obligatorios, tipos y peso de archivos) están en `src/lib/contacto.ts` y las prueba `npm test`; los textos, en `src/data/contacto.ts`.
+
+Pasos de Nachi (una sola vez):
+
+1. Crear la cuenta de Resend con `onworkadm@gmail.com` y generar una API key.
+2. En Vercel → proyecto → Settings → Environment Variables, cargar:
+   - `RESEND_API_KEY` = la clave de Resend
+   - `CONTACT_TO` = `onworkadm@gmail.com`
+   - `CONTACT_FROM` = `On Work <onboarding@resend.dev>` para probar ya: sin dominio verificado, Resend solo deja mandar al mail de la cuenta, que es justo `onworkadm@gmail.com`.
+
+   Después de cargarlas, volver a publicar (Deployments → Redeploy) para que las tome.
+3. Para que los mails salgan desde la web: en Resend → Domains, agregar `onwork.com.ar`, copiar los registros que pide (SPF y DKIM) en el DNS del dominio (Vercel → Domains → `onwork.com.ar` → DNS Records) y verificarlo. Después, en Vercel, cambiar `CONTACT_FROM` a `Web On Work <web@onwork.com.ar>` y sumar `CONTACT_CONFIRMACION` = `1`: a quien escribe le llega una confirmación.
+
+Para probarlo en la compu, copiar `.env.example` como `.env.local`, completar la clave y reiniciar `npm run dev`. Sin las variables, el formulario avisa que no se pudo enviar y ofrece WhatsApp.
+
 ## Pendientes antes de publicar
 
 1. Los PDF, los logos de clientes y al menos 3 pedidos reales (ver arriba).
-2. Completar los marcadores de `src/data/` (secciones de catálogos, horario, pagos, hitos, técnicas).
-3. **Dominio**: el principal es `onwork.com.ar` (`url` en `src/lib/site.ts` y `DOMINIO` en `next.config.ts`). En Vercel, sumar también `www.onwork.com.ar`, `onworkba.com.ar` y `onworkba.com` con y sin `www` (el del Wix: hay que mantenerlo para no perder lo que Google ya conoce), todos redirigiendo a `onwork.com.ar`. Después, en Search Console, verificar `onworkba.com` y `onwork.com.ar` y usar "Cambio de dirección".
-4. **GA4**: crear la propiedad y cargar el ID (`G-…`) como `NEXT_PUBLIC_GA_ID` en Vercel (ver `.env.example`). Sin ID no se carga Google Analytics. Con ID se mide cada clic a WhatsApp (`whatsapp_click`) y GA4 mide solo las descargas de PDF.
+2. Completar los marcadores de `src/data/` (`npm run marcadores` los lista). El horario y las formas de pago ya están confirmados (01/12/2026).
+3. **Formulario de mail**: crear la cuenta de Resend y cargar las variables (ver "Formulario de mail de Contacto").
+4. **Dominio**: el principal es `onwork.com.ar` (`url` en `src/lib/site.ts` y `DOMINIO` en `next.config.ts`). En Vercel, sumar también `www.onwork.com.ar`, `onworkba.com.ar` y `onworkba.com` con y sin `www` (el del Wix: hay que mantenerlo para no perder lo que Google ya conoce), todos redirigiendo a `onwork.com.ar`. Después, en Search Console, verificar `onworkba.com` y `onwork.com.ar` y usar "Cambio de dirección".
+5. **GA4**: crear la propiedad y cargar el ID (`G-…`) como `NEXT_PUBLIC_GA_ID` en Vercel (ver `.env.example`). Sin ID no se carga Google Analytics. Con ID se mide cada clic a WhatsApp (`whatsapp_click`) y GA4 mide solo las descargas de PDF.
    En Vercel, activar también **Analytics** y **Speed Insights** en el proyecto (visitas y Core Web Vitals reales, sin cookies).
-5. **Tipografía Dunbar Tall**: hoy se usan Montserrat y Nunito. Dunbar Tall es solo para merch propio.
+6. **Tipografía Dunbar Tall**: hoy se usan Montserrat y Nunito. Dunbar Tall es solo para merch propio.
 
 ## Publicar en Vercel
 
