@@ -42,11 +42,12 @@ export function sinViuda(texto: string) {
  */
 export const mostrarMarcadores = process.env.NODE_ENV !== "production";
 
-const MARCADOR = /\s*\[[^\]]*\]/g;
+// Un link de los textos marcados, [texto](#ancla), no es un marcador (ver lib/marcado.ts).
+const MARCADOR = /\s*\[[^\]]*\](?!\()/g;
 
 /** ¿Tiene algún marcador pendiente? */
 export function tieneMarcador(texto?: string) {
-  return !!texto && /\[[^\]]*\]/.test(texto);
+  return !!texto && /\[[^\]]*\](?!\()/.test(texto);
 }
 
 /**

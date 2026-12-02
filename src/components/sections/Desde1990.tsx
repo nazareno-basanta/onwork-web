@@ -6,7 +6,8 @@ import { DESDE_1990 } from "@/data/inicio";
 import { textoWeb } from "@/lib/utils";
 
 /**
- * "Una empresa familiar, desde 1990." con link a Nosotros.
+ * "Desde 1990, acompañando a cada marca." con link a Nosotros (título del
+ * 01/12/2026; antes, "Una empresa familiar, desde 1990.").
  * Desde el 12/11/2026 (Nachi) va sobre crema suave, para separarse de
  * "Pedidos reales", con el trío ■▲● arriba del titular. (Se probó un "1990"
  * enorme en contorno abajo de todo y Nachi lo sacó: no le cerró.)

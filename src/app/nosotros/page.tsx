@@ -5,7 +5,9 @@ import { Trio } from "@/components/Formas";
 import Titular from "@/components/Titular";
 import Cierre from "@/components/sections/Cierre";
 import Clientes from "@/components/sections/Clientes";
+import PedidosInicio from "@/components/sections/PedidosInicio";
 import Tecnicas from "@/components/sections/Tecnicas";
+import TextoMarcado from "@/components/TextoMarcado";
 import { NOSOTROS, QUE_HACEMOS_NOSOTROS, VALORES } from "@/data/nosotros";
 import { HAY_PEDIDOS } from "@/data/pedidos";
 import { SERVICIOS } from "@/data/servicios";
@@ -34,14 +36,27 @@ export default function NosotrosPage() {
             </Titular>
             <div>
               <Trio className="h-9 w-auto" />
-              <p className="mt-6 font-display text-xl leading-snug font-bold md:text-2xl">
-                {textoWeb(NOSOTROS.bajada)}
+              <p className="subrayado-grueso mt-6 font-display text-xl leading-snug font-bold md:text-2xl">
+                <TextoMarcado texto={NOSOTROS.bajada} />
               </p>
-              <p className="mt-5 text-lg leading-relaxed text-ow-black/80">{textoWeb(NOSOTROS.historia)}</p>
+              <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-ow-black/80">
+                <TextoMarcado texto={NOSOTROS.historia} />
+              </p>
+              {/* Una acción tranquila en la apertura (crítica del 01/12/2026): antes,
+                  el primer botón a los catálogos quedaba después de las técnicas. */}
+              <Link href="/catalogos" className={`${btn.line} mt-8`}>
+                {QUE_HACEMOS_NOSOTROS.botonCatalogos}
+              </Link>
             </div>
           </div>
         </div>
       </section>
+
+      {/* Fondos (Nachi, 01/12/2026): crema, pedidos en crema suave, crema,
+          Técnicas en tinta, crema y el cierre en tinta. Los pedidos reales van
+          apenas después de la apertura: es la prueba de lo que dice la página
+          (crítica del 01/12/2026). */}
+      <PedidosInicio className="bg-ow-paper-soft py-20 md:py-28" tituloClassName={tituloSeccion} />
 
       <Clientes />
 
@@ -55,14 +70,16 @@ export default function NosotrosPage() {
             {VALORES.items.filter((v) => textoWeb(v.texto)).map((v) => (
               <li key={v.titulo} className="border-b-2 border-ow-black py-7">
                 <h3 className="font-display text-xl font-bold md:text-2xl">{v.titulo}</h3>
-                <p className="mt-2 max-w-md text-ow-black/80">{textoWeb(v.texto)}</p>
+                <p className="mt-2 max-w-md text-ow-black/80">
+                  <TextoMarcado texto={v.texto} />
+                </p>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <Tecnicas tituloClassName={tituloSeccion} />
+      <Tecnicas tituloClassName={tituloSeccion} variante="tarjetas" />
 
       <section aria-labelledby="que-hacemos-nosotros" className="py-20 md:py-28">
         <div className="container-ow grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">

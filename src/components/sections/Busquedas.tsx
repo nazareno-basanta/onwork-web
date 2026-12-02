@@ -20,7 +20,8 @@ import { textoWeb } from "@/lib/utils";
  * de "Cómo pedir", pero de un solo intercambio): el mensaje real que manda
  * el botón y la respuesta de On Work (ver MaquetaBusqueda.tsx). El texto
  * aparece con <Reveal>. Sobre amarillo, el signo del titular va en tinta y
- * el botón pasa a blanco al pasar el mouse.
+ * el botón pasa a blanco al pasar el mouse. El titular y el texto usan la
+ * misma escala que los otros titulares de sección del Inicio.
  */
 export default function Busquedas({
   id = "busquedas",
@@ -36,7 +37,7 @@ export default function Busquedas({
 }) {
   return (
     <section aria-labelledby={id} className="relative overflow-hidden bg-ow-yellow py-24 md:py-32">
-      <div className="container-ow relative grid gap-12 md:grid-cols-[minmax(0,1fr)_minmax(0,19rem)] md:items-center md:gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)]">
+      <div className="container-ow relative grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:items-center lg:gap-16">
         <Reveal>
           <Titular id={id} claseSigno="text-ow-black" className="text-[clamp(2.1rem,4.8vw,4rem)]">
             {titulo}
@@ -58,7 +59,10 @@ export default function Busquedas({
           </div>
         </Reveal>
 
-        <MaquetaBusqueda className="flex justify-center md:justify-end" />
+        {/* La maqueta es la protagonista (Nachi, 01/12/2026): con zoom crece entera,
+            letras incluidas. En celular ya ocupa todo el ancho; en tablet va abajo
+            del texto un 20 % más grande y en escritorio, al costado, un 35 %. */}
+        <MaquetaBusqueda className="flex justify-center md:[zoom:1.2] lg:justify-end lg:[zoom:1.35]" />
       </div>
     </section>
   );

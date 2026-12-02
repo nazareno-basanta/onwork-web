@@ -147,9 +147,9 @@ export const COMO_PEDIR = {
 };
 
 export const DESDE_1990 = {
-  titulo: "Una empresa familiar, desde 1990.",
+  titulo: "Desde 1990, acompañando a cada marca.",
   texto:
-    "Empezamos con serigrafía y fuimos sumando técnicas, productos y servicios. Hoy acompañamos a cada marca de la consulta a la entrega.",
+    "Comenzamos con un taller de serigrafía y fuimos sumando técnicas, productos y servicios. Hoy resolvemos cada pedido desde la consulta hasta la entrega.",
   link: "Conocé On Work",
 };
 

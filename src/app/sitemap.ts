@@ -13,13 +13,14 @@ import { SITE } from "@/lib/site";
  */
 const EDICION = {
   // 10/11: el Inicio suma el carrusel de pedidos y cada catálogo, sus pedidos y sus notas de Ideas.
-  inicio: "2026-11-10",
+  // 01/12: Desde 1990 y Búsquedas con textos y maqueta nuevos (prompt 10).
+  inicio: "2026-12-01",
   catalogos: "2026-11-05",
   catalogo: "2026-11-10",
   producto: "2026-11-05",
   pdf: "2026-11-03",
   pedidos: "2026-11-10",
-  nosotros: "2026-11-05",
+  nosotros: "2026-12-01",
   contacto: "2026-11-05",
   comoPedir: "2026-11-05",
 };

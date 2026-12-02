@@ -7,7 +7,8 @@ import { join } from "node:path";
 const CARPETA = "src/data";
 // Textos entre comillas o backticks, y comentarios de línea (// [definir…]).
 const TEXTO = /"(?:[^"\\]|\\.)*"|`(?:[^`\\]|\\.)*`|\/\/.*$/g;
-const MARCADOR = /\[[^\]]+\]/g;
+// Un link de los textos marcados, [texto](#ancla), no es un pendiente (ver src/lib/marcado.ts).
+const MARCADOR = /\[[^\]]+\](?!\()/g;
 
 // Textos de las notas de Ideas (src/data/ideas/*.mdx): ahí todo es texto,
 // menos los comentarios {/* … */} y los links de Markdown [texto](dirección).

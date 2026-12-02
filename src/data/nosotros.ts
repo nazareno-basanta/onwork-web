@@ -1,16 +1,19 @@
 /**
- * Textos de /nosotros. Fuente: ../Web OW/03-CONTENIDO-PAGINAS.md.
- * Lo que está entre [corchetes] falta confirmar.
+ * Textos de /nosotros. Fuente: ../Web OW/03-CONTENIDO-PAGINAS.md y el prompt
+ * 10 de Nachi (01/12/2026). Lo que está entre [corchetes] falta confirmar.
+ *
+ * Resaltes (ver src/lib/marcado.ts): **así** va en ExtraBold, ==así== lleva el
+ * subrayado amarillo y [así](#ancla) es un link. Se pueden mover o sacar sin
+ * tocar la página; como máximo tres o cuatro por párrafo.
  */
 export const NOSOTROS = {
-  h1: "Una empresa familiar, desde 1990.",
-  // Antes era la bajada del hero del Inicio (movida acá por Nachi, 30/10/2026).
+  h1: "Desde 1990, acompañando a cada marca.",
   bajada:
-    "Desde 1990 hacemos que tu marca se vea, se use y se recuerde. Merchandising, indumentaria, cartelería y tarjetería para marcas de todos los tamaños.",
+    "Hacemos que tu marca ==se vea, se use y se recuerde==: merchandising, indumentaria, cartelería y tarjetería para marcas de todos los tamaños.",
   historia:
-    "On Work nació en 1990 de la mano de dos amigos recién egresados del colegio que eligieron las ventas. Empezaron con serigrafía y, con los años, sumaron técnicas, productos y servicios. Hoy es una empresa familiar que resuelve todo lo que gira en torno a la imagen de una marca.",
+    "On Work nació en **1990** de la mano de dos amigos que, al terminar el colegio secundario, ==eligieron emprender==. Comenzaron con un **taller de serigrafía** y fueron sumando técnicas, productos y servicios. Hoy es una empresa familiar que resuelve ==todo lo que gira en torno a la imagen de una marca==.",
   seo: {
-    titulo: "Empresa familiar de merchandising desde 1990",
+    titulo: "Merchandising para marcas desde 1990",
     descripcion:
       "Desde 1990 acompañamos a marcas de todos los tamaños con merchandising, indumentaria, cartelería y tarjetería.",
   },
@@ -28,39 +31,85 @@ export const HITOS = [
   { anio: "2026", texto: "Catálogos propios en ocho líneas." },
 ];
 
+/** Los cuatro de Nachi del 01/12/2026 ("Buen servicio" salió). */
 export const VALORES = {
   titulo: "Cómo trabajamos.",
   items: [
-    { titulo: "Buen servicio", texto: "Respondemos rápido y cumplimos lo que acordamos." },
     {
-      titulo: "Atención personalizada",
-      // Confirmado por Nachi el 18/11/2026.
-      texto: "Cada pedido lo sigue una persona, de la consulta a la entrega.",
+      titulo: "Servicio personalizado",
+      texto: "Escuchamos lo que necesita tu marca y te acompañamos **desde la consulta hasta la entrega**.",
     },
-    { titulo: "Resolver", texto: "Si el producto no está en el catálogo, lo buscamos." },
+    { titulo: "Resolvemos", texto: "Si el producto que necesitás no está en los catálogos, ==lo buscamos==." },
     {
-      titulo: "Acompañar con experiencia",
+      titulo: "Acompañamos con experiencia",
+      // El prompt decía "Más de tres décadas…": va "Desde 1990" por la regla de marca (Nachi, 01/12/2026).
       texto: "Desde 1990 asesorando a marcas de todos los tamaños.",
+    },
+    {
+      titulo: "Amplio repertorio de técnicas",
+      texto: "[Nueve técnicas](#tecnicas), de la serigrafía al grabado láser, para llevar tu marca a cualquier producto.",
     },
   ],
 };
 
 /**
- * Lista confirmada por Nachi el 5/11/2026. El 11/11/2026 salió "Pantografía":
- * era una confusión con la tampografía.
+ * Lista confirmada por Nachi el 5/11/2026 (el 11/11 salió "Pantografía": era
+ * una confusión con la tampografía). Título, bajada y textos del 01/12/2026;
+ * Nachi los corrige después si hace falta.
+ *
+ * En Nosotros cada técnica es una tarjeta con su pictograma propio (el id
+ * elige el dibujo en components/tecnicas/Pictogramas.tsx). Sin fotos de
+ * stock: Nachi eligió solo el pictograma (01/12/2026).
  */
-export const TECNICAS = {
-  titulo: "Técnicas con las que trabajamos.",
+export const TECNICAS: {
+  titulo: string;
+  bajada: string;
+  lista: { id: string; nombre: string; texto: string }[];
+} = {
+  titulo: "Técnicas de personalización.",
+  bajada: "Elegimos la técnica según el producto, el material y tu logo.",
   lista: [
-    "Serigrafía",
-    "Tampografía",
-    "Impresión digital de gran formato",
-    "Offset digital",
-    "Sublimación",
-    "Bordado",
-    "Grabado láser",
-    "Impresión UV",
-    "DTF UV",
+    {
+      id: "serigrafia",
+      nombre: "Serigrafía",
+      texto: "Tinta a través de una malla. Colores plenos para textiles, bolsas y grandes cantidades.",
+    },
+    {
+      id: "tampografia",
+      nombre: "Tampografía",
+      texto: "Un tampón de silicona traslada la tinta a superficies chicas o curvas, como lapiceras y llaveros.",
+    },
+    {
+      id: "gran-formato",
+      nombre: "Impresión digital de gran formato",
+      texto: "Banners, lonas, vinilos y cartelería a todo color.",
+    },
+    {
+      id: "offset-digital",
+      nombre: "Offset digital",
+      texto: "Tarjetas, folletos y papelería impresos a todo color.",
+    },
+    {
+      id: "sublimacion",
+      nombre: "Sublimación",
+      texto: "La tinta se integra al material con calor. A todo color en poliéster y tazas.",
+    },
+    { id: "bordado", nombre: "Bordado", texto: "Tu logo en hilo sobre gorras, chombas y uniformes." },
+    {
+      id: "grabado-laser",
+      nombre: "Grabado láser",
+      texto: "La marca queda grabada en metal, madera o cuero. No se borra.",
+    },
+    {
+      id: "impresion-uv",
+      nombre: "Impresión UV",
+      texto: "Tinta curada con luz UV, a todo color directo sobre superficies rígidas.",
+    },
+    {
+      id: "dtf-uv",
+      nombre: "DTF UV",
+      texto: "Un transfer impreso en UV que se adhiere a objetos curvos o irregulares, como botellas y termos.",
+    },
   ],
 };
 

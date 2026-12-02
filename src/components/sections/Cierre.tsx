@@ -29,7 +29,10 @@ export default function Cierre({ titulo = CIERRE.titulo, texto = CIERRE.texto, m
       className="relative isolate overflow-hidden bg-ow-black py-24 text-white md:py-32"
     >
       {mensaje && <MensajeDePagina mensaje={mensaje} />}
-      <Diana className="absolute top-1/2 -right-[18%] -z-10 w-[min(70vw,34rem)] -translate-y-1/2 text-ow-yellow md:-right-[8%]" />
+      {/* En el celular la diana pasaba por detrás del texto y del botón (crítica
+          del 01/12/2026): ahí va en la esquina de abajo, medio afuera, en el aire
+          que queda debajo del botón. Desde tablet, al costado como antes. */}
+      <Diana className="absolute top-1/2 -right-[18%] -z-10 w-[min(70vw,34rem)] -translate-y-1/2 text-ow-yellow max-md:top-auto max-md:-right-[38%] max-md:bottom-0 max-md:w-[64vw] max-md:translate-y-[62%] md:-right-[8%]" />
       <div className="container-ow">
         <Reveal>
           <Titular id={idTitulo} className="max-w-3xl text-[clamp(2.4rem,6.5vw,5.25rem)]">

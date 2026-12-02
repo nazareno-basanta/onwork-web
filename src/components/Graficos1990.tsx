@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Gráfico de "Una empresa familiar, desde 1990." (Nachi, 12/11/2026), para
+ * Gráfico de la sección Desde 1990 del Inicio (Nachi, 12/11/2026), para
  * que la sección no quede seca: el trío ■▲● de la marca, que aparece de a una
  * forma cuando entra en pantalla (ver .trio-aparece en globals.css).
  * Es decorativo (aria-hidden, como todas las formas). Con menos movimiento,

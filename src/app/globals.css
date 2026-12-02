@@ -148,6 +148,354 @@ html.lenis body {
   }
 }
 
+/* El mismo subrayado dentro de un texto (==así== en src/data/, ver
+   components/SubrayadoAlVer.tsx), 01/12/2026. A diferencia del hero, la frase
+   se puede partir en dos líneas: la barra recorre una línea y sigue en la
+   otra. Se dibuja al entrar en pantalla (data-visto); si hay varios en el
+   párrafo, uno después del otro. Sin JavaScript o con menos movimiento, ya
+   está dibujado. */
+/* El grosor acompaña el peso de la letra (Nachi, 01/12/2026): en un texto
+   de peso normal (500) la barra es fina; en uno en negrita, como la bajada de
+   Nosotros, se pone la clase .subrayado-grueso en el párrafo y queda como la
+   del hero. */
+.subrayado-al-ver {
+  --grosor: 0.15em;
+  --altura: 0.16em;
+  /* El texto queda del color del párrafo (crítica del 01/12/2026): si pasa a
+     tinta plena, con la barra fina parece un link. Los links de los textos
+     van en negrita y tinta, con el subrayado amarillo separado de la letra
+     (ver TextoMarcado.tsx). */
+  padding-inline: 0.04em;
+  margin-inline: -0.04em;
+  background-image: linear-gradient(var(--ow-yellow), var(--ow-yellow));
+  background-repeat: no-repeat;
+  background-position: left calc(100% - var(--altura));
+  background-size: 0% var(--grosor);
+  transition: background-size 0.9s var(--ease-ow) calc(0.15s + var(--i, 0) * 0.45s);
+}
+.subrayado-grueso .subrayado-al-ver {
+  --grosor: 0.34em;
+  --altura: 0.2em;
+}
+.subrayado-al-ver[data-visto] {
+  background-size: 100% var(--grosor);
+}
+@media (scripting: none) {
+  .subrayado-al-ver {
+    background-size: 100% var(--grosor);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .subrayado-al-ver {
+    transition: none;
+    background-size: 100% var(--grosor);
+  }
+}
+
+/* Técnicas en tarjetas (Nosotros, 01/12/2026; ver sections/Tecnicas.tsx).
+   Desde tablet, grilla de 3 x 3. En el celular, carrusel con snap que llega
+   hasta los bordes de la pantalla (como .carrusel-sangrado): la primera
+   tarjeta arranca alineada con el texto y asoma un 15 % de la siguiente. */
+.tecnicas-lista {
+  display: grid;
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .tecnicas-lista {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .tecnicas-lista {
+    --borde: 1.25rem;
+    --separacion: 1rem;
+    --k: 1;
+    display: flex;
+    gap: var(--separacion);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--borde));
+    padding-inline: var(--borde);
+    scroll-padding-inline: var(--borde);
+    scrollbar-width: none;
+  }
+  .tecnicas-lista::-webkit-scrollbar {
+    display: none;
+  }
+  .tecnicas-lista > * {
+    flex-shrink: 0;
+    width: calc((100% + var(--borde) - var(--k) * var(--separacion)) / (var(--k) + 0.15));
+    scroll-snap-align: start;
+  }
+}
+@media (min-width: 640px) and (max-width: 767px) {
+  .tecnicas-lista {
+    --k: 2;
+  }
+}
+
+/* Pictogramas de las técnicas (components/tecnicas/Pictogramas.tsx): cada
+   uno cuenta su proceso una vez, cuando su tarjeta entra en pantalla
+   (AnimarAlVer pone data-anim="espera" y, al verse, "corre"). En "espera"
+   la animación queda quieta en su primer cuadro. Sin data-anim (sin
+   JavaScript o con menos movimiento), los dibujos quedan en su estado final. */
+.tecnicas-lista > [data-anim] {
+  --retraso: calc(0.15s + var(--i, 0) * 0.18s);
+}
+.picto .t-tampon,
+.picto .b-centro,
+.picto .o-cilindro,
+.picto .d-pegado,
+.picto .d-film {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Serigrafía: el rasero cruza la malla y deja la tinta en el hueco. */
+[data-anim] .picto .s-rasero {
+  animation: s-rasero 1.6s linear;
+}
+[data-anim] .picto .s-tinta {
+  animation: s-tinta 1.6s linear;
+}
+@keyframes s-rasero {
+  from {
+    transform: translateX(-128px);
+  }
+}
+@keyframes s-tinta {
+  0%,
+  34% {
+    clip-path: inset(0 100% 0 0);
+  }
+  78%,
+  100% {
+    clip-path: inset(0);
+  }
+}
+
+/* Tampografía: el tampón baja, toca y sube; la marca queda al tocar. */
+[data-anim] .picto .t-tampon {
+  animation: t-tampon 1.6s var(--ease-ow);
+}
+[data-anim] .picto .t-marca {
+  animation: t-marca 1.6s linear;
+}
+@keyframes t-tampon {
+  0% {
+    transform: translateY(0);
+  }
+  40%,
+  55% {
+    transform: translateY(21px) scaleY(0.94);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes t-marca {
+  0%,
+  44% {
+    opacity: 0;
+  }
+  52%,
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Gran formato: tres pasadas del cabezal y la lona se imprime de arriba abajo. */
+[data-anim] .picto .g-cabezal {
+  animation: g-cabezal 1.8s ease-in-out;
+}
+[data-anim] .picto .g-impresion {
+  animation: g-impresion 1.8s linear;
+}
+@keyframes g-cabezal {
+  0%,
+  66% {
+    transform: translateX(-150px);
+  }
+  33%,
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes g-impresion {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+/* Offset digital: giran los cilindros y sale la hoja. */
+[data-anim] .picto .o-cilindro {
+  animation: o-gira 1.6s var(--ease-ow);
+}
+[data-anim] .picto .o-cilindro-abajo {
+  animation-name: o-gira-al-reves;
+}
+[data-anim] .picto .o-hoja {
+  animation: o-hoja 1.6s var(--ease-ow);
+}
+@keyframes o-gira {
+  from {
+    transform: rotate(-360deg);
+  }
+}
+@keyframes o-gira-al-reves {
+  from {
+    transform: rotate(360deg);
+  }
+}
+@keyframes o-hoja {
+  from {
+    transform: translateX(-124px);
+  }
+}
+
+/* Sublimación: sube el calor y el color llena la taza de abajo arriba. */
+[data-anim] .picto .u-calor {
+  animation: u-calor 1.8s var(--ease-ow);
+}
+[data-anim] .picto .u-color {
+  animation: u-color 1.8s var(--ease-ow);
+}
+@keyframes u-calor {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes u-color {
+  0%,
+  25% {
+    clip-path: inset(100% 0 0 0);
+  }
+  100% {
+    clip-path: inset(0);
+  }
+}
+
+/* Bordado: la puntada recorre la diana y al final aparece el centro. */
+[data-anim] .picto .b-trazo {
+  animation: b-trazo 1.8s cubic-bezier(0.45, 0, 0.25, 1);
+}
+[data-anim] .picto .b-centro {
+  animation: b-centro 1.8s var(--ease-ow);
+}
+@keyframes b-trazo {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes b-centro {
+  0%,
+  80% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Grabado láser: el cabezal recorre la placa y el haz va grabando. */
+[data-anim] .picto .l-cabezal {
+  animation: l-cabezal 1.6s linear;
+}
+[data-anim] .picto .l-grabado {
+  animation: l-grabado 1.6s linear;
+}
+@keyframes l-cabezal {
+  from {
+    transform: translateX(-128px);
+  }
+}
+@keyframes l-grabado {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+/* Impresión UV: la tinta queda pálida hasta que la lámpara la cura. */
+[data-anim] .picto .v-luz {
+  animation: v-luz 1.6s ease-out;
+}
+[data-anim] .picto .v-tinta {
+  animation: v-tinta 1.6s ease-out;
+}
+@keyframes v-luz {
+  0%,
+  35% {
+    opacity: 0;
+  }
+  55% {
+    opacity: 1;
+  }
+}
+@keyframes v-tinta {
+  0%,
+  45% {
+    opacity: 0.3;
+  }
+  70%,
+  100% {
+    opacity: 1;
+  }
+}
+
+/* DTF UV: el transfer llega, se pega a la botella y se va el film. */
+[data-anim] .picto .d-pegado {
+  animation: d-pegado 1.8s var(--ease-ow);
+}
+[data-anim] .picto .d-film {
+  animation: d-film 1.8s ease-in-out;
+}
+@keyframes d-pegado {
+  0% {
+    transform: translate(92px, -14px) rotate(10deg);
+  }
+  50%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes d-film {
+  0%,
+  55% {
+    opacity: 0.7;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(28px, -32px) rotate(14deg);
+  }
+}
+
+/* Van al final: el "animation" de cada dibujo reinicia el retraso y la
+   pausa, y estas reglas los vuelven a poner (misma especificidad, después). */
+.tecnicas-lista > [data-anim] .picto * {
+  animation-delay: var(--retraso);
+  animation-fill-mode: both;
+}
+.tecnicas-lista > [data-anim="espera"] .picto * {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tecnicas-lista .picto * {
+    animation: none !important;
+  }
+}
+
 /* Tablas de las notas de Ideas en el celular: cada fila es una ficha
    separada por un filete de 2 px en tinta; la primera celda es el título y
    cada una de las otras lleva arriba el nombre de su columna (data-columna).
