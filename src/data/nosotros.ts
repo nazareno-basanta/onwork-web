@@ -47,7 +47,8 @@ export const VALORES = {
     },
     {
       titulo: "Amplio repertorio de técnicas",
-      texto: "[Nueve técnicas](#tecnicas), de la serigrafía al grabado láser, para llevar tu marca a cualquier producto.",
+      // Sin "Nueve técnicas" (Nachi, 03/12/2026): son varias y se suman nuevas.
+      texto: "Contamos con [varias técnicas](#tecnicas) y buscamos constantemente nuevas maneras de llevar tu marca a cualquier producto.",
     },
   ],
 };
@@ -89,10 +90,14 @@ export const TECNICAS: {
       nombre: "Offset digital",
       texto: "Tarjetas, folletos y papelería impresos a todo color.",
     },
+    // Sublimación y DTF textil en una tarjeta (Nachi, 04/12/2026: "armá un texto
+    // teniendo ambas cosas"). Las dos son a todo color y con plancha; cambia
+    // dónde van: la sublimación, en poliéster y tazas; el DTF, en cualquier tela.
     {
       id: "sublimacion",
-      nombre: "Sublimación",
-      texto: "La tinta se integra al material con calor. A todo color en poliéster y tazas.",
+      nombre: "Sublimación y DTF",
+      texto:
+        "Las dos, a todo color y con calor. La sublimación se funde con el poliéster y las tazas; el DTF es un transfer que va sobre algodón, poliéster y telas varias.",
     },
     { id: "bordado", nombre: "Bordado", texto: "Tu logo en hilo sobre gorras, chombas y uniformes." },
     {

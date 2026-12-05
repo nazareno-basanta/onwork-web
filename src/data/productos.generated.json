@@ -17,22 +17,22 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-01-apostoles-1.webp",
         "chica": "/productos/drinkware/ow-drk-01-apostoles-1-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/drinkware/ow-drk-01-apostoles-2.webp",
         "chica": "/productos/drinkware/ow-drk-01-apostoles-2-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/drinkware/ow-drk-01-apostoles-4.webp",
         "chica": "/productos/drinkware/ow-drk-01-apostoles-4-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-01-apostoles-compartir.jpg",
@@ -55,8 +55,8 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-02-garupa-1.webp",
         "chica": "/productos/drinkware/ow-drk-02-garupa-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-02-garupa-compartir.jpg",
@@ -521,8 +521,8 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-15-atuel-1.webp",
         "chica": "/productos/drinkware/ow-drk-15-atuel-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-15-atuel-compartir.jpg",
@@ -545,7 +545,7 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-16-montecarlo-1.webp",
         "chica": "/productos/drinkware/ow-drk-16-montecarlo-1-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -553,7 +553,7 @@
         "src": "/productos/drinkware/ow-drk-16-montecarlo-3.webp",
         "chica": "/productos/drinkware/ow-drk-16-montecarlo-3-chica.webp",
         "ancho": 1200,
-        "alto": 687
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-16-montecarlo-compartir.jpg",
@@ -577,14 +577,14 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-17-obera-1.webp",
         "chica": "/productos/drinkware/ow-drk-17-obera-1-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/drinkware/ow-drk-17-obera-2.webp",
         "chica": "/productos/drinkware/ow-drk-17-obera-2-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -630,14 +630,14 @@
         "n": 2,
         "src": "/productos/drinkware/ow-drk-18-obera-con-manija-2.webp",
         "chica": "/productos/drinkware/ow-drk-18-obera-con-manija-2-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/drinkware/ow-drk-18-obera-con-manija-3.webp",
         "chica": "/productos/drinkware/ow-drk-18-obera-con-manija-3-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -669,7 +669,7 @@
         "n": 2,
         "src": "/productos/drinkware/ow-drk-19-virasoro-2.webp",
         "chica": "/productos/drinkware/ow-drk-19-virasoro-2-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -683,7 +683,7 @@
         "n": 4,
         "src": "/productos/drinkware/ow-drk-19-virasoro-4.webp",
         "chica": "/productos/drinkware/ow-drk-19-virasoro-4-chica.webp",
-        "ancho": 800,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -748,7 +748,16 @@
       "Crema",
       "Negro"
     ],
-    "fotos": [],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-21-calafate-1.webp",
+        "chica": "/productos/drinkware/ow-drk-21-calafate-1-chica.webp",
+        "ancho": 858,
+        "alto": 1199
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-21-calafate-compartir.jpg",
     "orden": 21
   },
   {
@@ -769,15 +778,15 @@
         "n": 1,
         "src": "/productos/drinkware/ow-drk-22-trelew-1.webp",
         "chica": "/productos/drinkware/ow-drk-22-trelew-1-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/drinkware/ow-drk-22-trelew-3.webp",
         "chica": "/productos/drinkware/ow-drk-22-trelew-3-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -790,8 +799,8 @@
         "n": 5,
         "src": "/productos/drinkware/ow-drk-22-trelew-5.webp",
         "chica": "/productos/drinkware/ow-drk-22-trelew-5-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-22-trelew-compartir.jpg",
@@ -804,7 +813,7 @@
     "catalogo": "drinkware",
     "seccion": "Botellas y vasos térmicos",
     "tipo": "Botella térmica 500–525 ml",
-    "descripcion": "Botella térmica de acero inoxidable de doble pared, con tapa de acero a rosca.",
+    "descripcion": "Botella térmica de acero inoxidable de doble pared con tapa de acero a rosca, en terminación brillante o mate.",
     "medidas": "500 a 525 ml · 26 x Ø 6,5 cm",
     "colores": [
       "Azul",
@@ -820,14 +829,14 @@
         "n": 2,
         "src": "/productos/drinkware/ow-drk-23-ushuaia-2.webp",
         "chica": "/productos/drinkware/ow-drk-23-ushuaia-2-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/drinkware/ow-drk-23-ushuaia-3.webp",
         "chica": "/productos/drinkware/ow-drk-23-ushuaia-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -838,25 +847,53 @@
         "alto": 1200
       },
       {
+        "n": 10,
+        "src": "/productos/drinkware/ow-drk-23-ushuaia-10.webp",
+        "chica": "/productos/drinkware/ow-drk-23-ushuaia-10-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 11,
+        "src": "/productos/drinkware/ow-drk-23-ushuaia-11.webp",
+        "chica": "/productos/drinkware/ow-drk-23-ushuaia-11-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
         "n": 12,
         "src": "/productos/drinkware/ow-drk-23-ushuaia-12.webp",
         "chica": "/productos/drinkware/ow-drk-23-ushuaia-12-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 13,
         "src": "/productos/drinkware/ow-drk-23-ushuaia-13.webp",
         "chica": "/productos/drinkware/ow-drk-23-ushuaia-13-chica.webp",
         "ancho": 1200,
-        "alto": 1192
+        "alto": 1200
       },
       {
-        "n": 14,
-        "src": "/productos/drinkware/ow-drk-23-ushuaia-14.webp",
-        "chica": "/productos/drinkware/ow-drk-23-ushuaia-14-chica.webp",
+        "n": 16,
+        "src": "/productos/drinkware/ow-drk-23-ushuaia-16.webp",
+        "chica": "/productos/drinkware/ow-drk-23-ushuaia-16-chica.webp",
         "ancho": 1200,
-        "alto": 1192
+        "alto": 1200
+      },
+      {
+        "n": 17,
+        "src": "/productos/drinkware/ow-drk-23-ushuaia-17.webp",
+        "chica": "/productos/drinkware/ow-drk-23-ushuaia-17-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 18,
+        "src": "/productos/drinkware/ow-drk-23-ushuaia-18.webp",
+        "chica": "/productos/drinkware/ow-drk-23-ushuaia-18-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/drinkware/ow-drk-23-ushuaia-compartir.jpg",
@@ -864,99 +901,30 @@
   },
   {
     "codigo": "OW-DRK-24",
-    "slug": "ushuaia-matte",
-    "nombre": "Ushuaia Matte",
+    "slug": "ushuaia-xl",
+    "nombre": "Ushuaia XL",
     "catalogo": "drinkware",
     "seccion": "Botellas y vasos térmicos",
-    "tipo": "Botella térmica 525 cc mate",
-    "descripcion": "La botella Ushuaia con terminación mate.",
-    "medidas": "525 cc · 26 x Ø 6,5 cm",
-    "colores": [
-      "Azul",
-      "Blanco",
-      "Negro",
-      "Rojo"
-    ],
-    "fotos": [
-      {
-        "n": 1,
-        "src": "/productos/drinkware/ow-drk-24-ushuaia-matte-1.webp",
-        "chica": "/productos/drinkware/ow-drk-24-ushuaia-matte-1-chica.webp",
-        "ancho": 1200,
-        "alto": 898
-      },
-      {
-        "n": 2,
-        "src": "/productos/drinkware/ow-drk-24-ushuaia-matte-2.webp",
-        "chica": "/productos/drinkware/ow-drk-24-ushuaia-matte-2-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 3,
-        "src": "/productos/drinkware/ow-drk-24-ushuaia-matte-3.webp",
-        "chica": "/productos/drinkware/ow-drk-24-ushuaia-matte-3-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 4,
-        "src": "/productos/drinkware/ow-drk-24-ushuaia-matte-4.webp",
-        "chica": "/productos/drinkware/ow-drk-24-ushuaia-matte-4-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      }
-    ],
-    "compartir": "/productos/drinkware/ow-drk-24-ushuaia-matte-compartir.jpg",
-    "orden": 24
-  },
-  {
-    "codigo": "OW-DRK-25",
-    "slug": "moquehue",
-    "nombre": "Moquehue",
-    "catalogo": "drinkware",
-    "seccion": "Botellas y vasos térmicos",
-    "tipo": "Botella térmica 750 cc con funda",
-    "descripcion": "Botella térmica con funda de neopreno imantada, bolsillos, porta celular y correa.",
-    "medidas": "750 cc · 28 x 12 cm con funda",
+    "tipo": "Botella térmica 750 ml",
+    "descripcion": "La botella Ushuaia en 750 ml.",
+    "medidas": "750 ml",
     "colores": [
       "Negro"
     ],
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-25-moquehue-1.webp",
-        "chica": "/productos/drinkware/ow-drk-25-moquehue-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-24-ushuaia-xl-1.webp",
+        "chica": "/productos/drinkware/ow-drk-24-ushuaia-xl-1-chica.webp",
         "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 2,
-        "src": "/productos/drinkware/ow-drk-25-moquehue-2.webp",
-        "chica": "/productos/drinkware/ow-drk-25-moquehue-2-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 3,
-        "src": "/productos/drinkware/ow-drk-25-moquehue-3.webp",
-        "chica": "/productos/drinkware/ow-drk-25-moquehue-3-chica.webp",
-        "ancho": 1200,
-        "alto": 1200
-      },
-      {
-        "n": 4,
-        "src": "/productos/drinkware/ow-drk-25-moquehue-4.webp",
-        "chica": "/productos/drinkware/ow-drk-25-moquehue-4-chica.webp",
-        "ancho": 1020,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-25-moquehue-compartir.jpg",
-    "orden": 25
+    "compartir": "/productos/drinkware/ow-drk-24-ushuaia-xl-compartir.jpg",
+    "orden": 24
   },
   {
-    "codigo": "OW-DRK-26",
+    "codigo": "OW-DRK-25",
     "slug": "bolson",
     "nombre": "Bolsón",
     "catalogo": "drinkware",
@@ -973,45 +941,45 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-26-bolson-1.webp",
-        "chica": "/productos/drinkware/ow-drk-26-bolson-1-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
-      },
-      {
-        "n": 2,
-        "src": "/productos/drinkware/ow-drk-26-bolson-2.webp",
-        "chica": "/productos/drinkware/ow-drk-26-bolson-2-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "src": "/productos/drinkware/ow-drk-25-bolson-1.webp",
+        "chica": "/productos/drinkware/ow-drk-25-bolson-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-26-bolson-3.webp",
-        "chica": "/productos/drinkware/ow-drk-26-bolson-3-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "src": "/productos/drinkware/ow-drk-25-bolson-3.webp",
+        "chica": "/productos/drinkware/ow-drk-25-bolson-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-26-bolson-4.webp",
-        "chica": "/productos/drinkware/ow-drk-26-bolson-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-25-bolson-4.webp",
+        "chica": "/productos/drinkware/ow-drk-25-bolson-4-chica.webp",
         "ancho": 1080,
         "alto": 1080
       },
       {
         "n": 5,
-        "src": "/productos/drinkware/ow-drk-26-bolson-5.webp",
-        "chica": "/productos/drinkware/ow-drk-26-bolson-5-chica.webp",
+        "src": "/productos/drinkware/ow-drk-25-bolson-5.webp",
+        "chica": "/productos/drinkware/ow-drk-25-bolson-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 6,
+        "src": "/productos/drinkware/ow-drk-25-bolson-6.webp",
+        "chica": "/productos/drinkware/ow-drk-25-bolson-6-chica.webp",
         "ancho": 1080,
         "alto": 1080
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-26-bolson-compartir.jpg",
-    "orden": 26
+    "compartir": "/productos/drinkware/ow-drk-25-bolson-compartir.jpg",
+    "orden": 25
   },
   {
-    "codigo": "OW-DRK-27",
+    "codigo": "OW-DRK-26",
     "slug": "trevelin",
     "nombre": "Trevelin",
     "catalogo": "drinkware",
@@ -1027,17 +995,138 @@
     "fotos": [
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-27-trevelin-3.webp",
-        "chica": "/productos/drinkware/ow-drk-27-trevelin-3-chica.webp",
-        "ancho": 960,
-        "alto": 960
+        "src": "/productos/drinkware/ow-drk-26-trevelin-3.webp",
+        "chica": "/productos/drinkware/ow-drk-26-trevelin-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-27-trevelin-compartir.jpg",
+    "compartir": "/productos/drinkware/ow-drk-26-trevelin-compartir.jpg",
+    "orden": 26
+  },
+  {
+    "codigo": "OW-DRK-27",
+    "slug": "esquel",
+    "nombre": "Esquel",
+    "catalogo": "drinkware",
+    "seccion": "Botellas y vasos térmicos",
+    "tipo": "Botella térmica 650 ml con tapa flip",
+    "descripcion": "Botella térmica de acero inoxidable con tapa flip, sorbete incorporado y asa plegable.",
+    "medidas": "650 ml",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-27-esquel-1.webp",
+        "chica": "/productos/drinkware/ow-drk-27-esquel-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/drinkware/ow-drk-27-esquel-2.webp",
+        "chica": "/productos/drinkware/ow-drk-27-esquel-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/drinkware/ow-drk-27-esquel-3.webp",
+        "chica": "/productos/drinkware/ow-drk-27-esquel-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/drinkware/ow-drk-27-esquel-4.webp",
+        "chica": "/productos/drinkware/ow-drk-27-esquel-4-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/drinkware/ow-drk-27-esquel-5.webp",
+        "chica": "/productos/drinkware/ow-drk-27-esquel-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-27-esquel-compartir.jpg",
     "orden": 27
   },
   {
     "codigo": "OW-DRK-28",
+    "slug": "rawson",
+    "nombre": "Rawson",
+    "catalogo": "drinkware",
+    "seccion": "Botellas y vasos térmicos",
+    "tipo": "Botella deportiva 750 ml",
+    "descripcion": "Botella deportiva de acero inoxidable de doble pared, con boca ancha, tapa con manija y filtro infusor.",
+    "medidas": "750 ml",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-28-rawson-1.webp",
+        "chica": "/productos/drinkware/ow-drk-28-rawson-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-28-rawson-compartir.jpg",
+    "orden": 28
+  },
+  {
+    "codigo": "OW-DRK-29",
+    "slug": "moquehue",
+    "nombre": "Moquehue",
+    "catalogo": "drinkware",
+    "seccion": "Botellas y vasos térmicos",
+    "tipo": "Botella térmica 750 cc con funda",
+    "descripcion": "Botella térmica con funda de neopreno imantada, bolsillos, porta celular y correa.",
+    "medidas": "750 cc · 28 x 12 cm con funda",
+    "colores": [
+      "Negro"
+    ],
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-29-moquehue-1.webp",
+        "chica": "/productos/drinkware/ow-drk-29-moquehue-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 2,
+        "src": "/productos/drinkware/ow-drk-29-moquehue-2.webp",
+        "chica": "/productos/drinkware/ow-drk-29-moquehue-2-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/drinkware/ow-drk-29-moquehue-3.webp",
+        "chica": "/productos/drinkware/ow-drk-29-moquehue-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 4,
+        "src": "/productos/drinkware/ow-drk-29-moquehue-4.webp",
+        "chica": "/productos/drinkware/ow-drk-29-moquehue-4-chica.webp",
+        "ancho": 1020,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-29-moquehue-compartir.jpg",
+    "orden": 29
+  },
+  {
+    "codigo": "OW-DRK-30",
     "slug": "angostura",
     "nombre": "Angostura",
     "catalogo": "drinkware",
@@ -1054,38 +1143,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-28-angostura-1.webp",
-        "chica": "/productos/drinkware/ow-drk-28-angostura-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-30-angostura-1.webp",
+        "chica": "/productos/drinkware/ow-drk-30-angostura-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-28-angostura-2.webp",
-        "chica": "/productos/drinkware/ow-drk-28-angostura-2-chica.webp",
+        "src": "/productos/drinkware/ow-drk-30-angostura-2.webp",
+        "chica": "/productos/drinkware/ow-drk-30-angostura-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-28-angostura-3.webp",
-        "chica": "/productos/drinkware/ow-drk-28-angostura-3-chica.webp",
+        "src": "/productos/drinkware/ow-drk-30-angostura-3.webp",
+        "chica": "/productos/drinkware/ow-drk-30-angostura-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-28-angostura-4.webp",
-        "chica": "/productos/drinkware/ow-drk-28-angostura-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-30-angostura-4.webp",
+        "chica": "/productos/drinkware/ow-drk-30-angostura-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-28-angostura-compartir.jpg",
-    "orden": 28
+    "compartir": "/productos/drinkware/ow-drk-30-angostura-compartir.jpg",
+    "orden": 30
   },
   {
-    "codigo": "OW-DRK-29",
+    "codigo": "OW-DRK-31",
     "slug": "madryn",
     "nombre": "Madryn",
     "catalogo": "drinkware",
@@ -1097,11 +1186,20 @@
       "Blanco",
       "Gris"
     ],
-    "fotos": [],
-    "orden": 29
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-31-madryn-1.webp",
+        "chica": "/productos/drinkware/ow-drk-31-madryn-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-31-madryn-compartir.jpg",
+    "orden": 31
   },
   {
-    "codigo": "OW-DRK-30",
+    "codigo": "OW-DRK-32",
     "slug": "recoleta",
     "nombre": "Recoleta",
     "catalogo": "drinkware",
@@ -1116,40 +1214,40 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-30-recoleta-1.webp",
-        "chica": "/productos/drinkware/ow-drk-30-recoleta-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-32-recoleta-1.webp",
+        "chica": "/productos/drinkware/ow-drk-32-recoleta-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-30-recoleta-2.webp",
-        "chica": "/productos/drinkware/ow-drk-30-recoleta-2-chica.webp",
+        "src": "/productos/drinkware/ow-drk-32-recoleta-2.webp",
+        "chica": "/productos/drinkware/ow-drk-32-recoleta-2-chica.webp",
         "ancho": 800,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-30-recoleta-3.webp",
-        "chica": "/productos/drinkware/ow-drk-30-recoleta-3-chica.webp",
+        "src": "/productos/drinkware/ow-drk-32-recoleta-3.webp",
+        "chica": "/productos/drinkware/ow-drk-32-recoleta-3-chica.webp",
         "ancho": 800,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-30-recoleta-4.webp",
-        "chica": "/productos/drinkware/ow-drk-30-recoleta-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-32-recoleta-4.webp",
+        "chica": "/productos/drinkware/ow-drk-32-recoleta-4-chica.webp",
         "ancho": 800,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-30-recoleta-compartir.jpg",
-    "orden": 30
+    "compartir": "/productos/drinkware/ow-drk-32-recoleta-compartir.jpg",
+    "orden": 32
   },
   {
-    "codigo": "OW-DRK-31",
-    "slug": "recoleta-con-manija",
-    "nombre": "Recoleta con Manija",
+    "codigo": "OW-DRK-33",
+    "slug": "colegiales",
+    "nombre": "Colegiales",
     "catalogo": "drinkware",
     "seccion": "Jarros de café",
     "tipo": "Jarro térmico 600 ml con manija",
@@ -1162,38 +1260,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-31-recoleta-con-manija-1.webp",
-        "chica": "/productos/drinkware/ow-drk-31-recoleta-con-manija-1-chica.webp",
-        "ancho": 1000,
+        "src": "/productos/drinkware/ow-drk-33-colegiales-1.webp",
+        "chica": "/productos/drinkware/ow-drk-33-colegiales-1-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-31-recoleta-con-manija-2.webp",
-        "chica": "/productos/drinkware/ow-drk-31-recoleta-con-manija-2-chica.webp",
-        "ancho": 800,
+        "src": "/productos/drinkware/ow-drk-33-colegiales-2.webp",
+        "chica": "/productos/drinkware/ow-drk-33-colegiales-2-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-31-recoleta-con-manija-3.webp",
-        "chica": "/productos/drinkware/ow-drk-31-recoleta-con-manija-3-chica.webp",
-        "ancho": 800,
+        "src": "/productos/drinkware/ow-drk-33-colegiales-3.webp",
+        "chica": "/productos/drinkware/ow-drk-33-colegiales-3-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-31-recoleta-con-manija-4.webp",
-        "chica": "/productos/drinkware/ow-drk-31-recoleta-con-manija-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-33-colegiales-4.webp",
+        "chica": "/productos/drinkware/ow-drk-33-colegiales-4-chica.webp",
         "ancho": 1000,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-31-recoleta-con-manija-compartir.jpg",
-    "orden": 31
+    "compartir": "/productos/drinkware/ow-drk-33-colegiales-compartir.jpg",
+    "orden": 33
   },
   {
-    "codigo": "OW-DRK-32",
+    "codigo": "OW-DRK-34",
     "slug": "almagro",
     "nombre": "Almagro",
     "catalogo": "drinkware",
@@ -1207,24 +1305,17 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-32-almagro-1.webp",
-        "chica": "/productos/drinkware/ow-drk-32-almagro-1-chica.webp",
-        "ancho": 900,
-        "alto": 1200
-      },
-      {
-        "n": 2,
-        "src": "/productos/drinkware/ow-drk-32-almagro-2.webp",
-        "chica": "/productos/drinkware/ow-drk-32-almagro-2-chica.webp",
-        "ancho": 800,
+        "src": "/productos/drinkware/ow-drk-34-almagro-1.webp",
+        "chica": "/productos/drinkware/ow-drk-34-almagro-1-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-32-almagro-compartir.jpg",
-    "orden": 32
+    "compartir": "/productos/drinkware/ow-drk-34-almagro-compartir.jpg",
+    "orden": 34
   },
   {
-    "codigo": "OW-DRK-33",
+    "codigo": "OW-DRK-35",
     "slug": "san-telmo",
     "nombre": "San Telmo",
     "catalogo": "drinkware",
@@ -1239,38 +1330,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-33-san-telmo-1.webp",
-        "chica": "/productos/drinkware/ow-drk-33-san-telmo-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-35-san-telmo-1.webp",
+        "chica": "/productos/drinkware/ow-drk-35-san-telmo-1-chica.webp",
         "ancho": 1200,
-        "alto": 900
+        "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-33-san-telmo-2.webp",
-        "chica": "/productos/drinkware/ow-drk-33-san-telmo-2-chica.webp",
-        "ancho": 900,
+        "src": "/productos/drinkware/ow-drk-35-san-telmo-2.webp",
+        "chica": "/productos/drinkware/ow-drk-35-san-telmo-2-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-33-san-telmo-3.webp",
-        "chica": "/productos/drinkware/ow-drk-33-san-telmo-3-chica.webp",
-        "ancho": 960,
+        "src": "/productos/drinkware/ow-drk-35-san-telmo-3.webp",
+        "chica": "/productos/drinkware/ow-drk-35-san-telmo-3-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-33-san-telmo-4.webp",
-        "chica": "/productos/drinkware/ow-drk-33-san-telmo-4-chica.webp",
-        "ancho": 900,
+        "src": "/productos/drinkware/ow-drk-35-san-telmo-4.webp",
+        "chica": "/productos/drinkware/ow-drk-35-san-telmo-4-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-33-san-telmo-compartir.jpg",
-    "orden": 33
+    "compartir": "/productos/drinkware/ow-drk-35-san-telmo-compartir.jpg",
+    "orden": 35
   },
   {
-    "codigo": "OW-DRK-34",
+    "codigo": "OW-DRK-36",
     "slug": "chacarita",
     "nombre": "Chacarita",
     "catalogo": "drinkware",
@@ -1285,38 +1376,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-34-chacarita-1.webp",
-        "chica": "/productos/drinkware/ow-drk-34-chacarita-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-36-chacarita-1.webp",
+        "chica": "/productos/drinkware/ow-drk-36-chacarita-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-34-chacarita-2.webp",
-        "chica": "/productos/drinkware/ow-drk-34-chacarita-2-chica.webp",
+        "src": "/productos/drinkware/ow-drk-36-chacarita-2.webp",
+        "chica": "/productos/drinkware/ow-drk-36-chacarita-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-34-chacarita-3.webp",
-        "chica": "/productos/drinkware/ow-drk-34-chacarita-3-chica.webp",
+        "src": "/productos/drinkware/ow-drk-36-chacarita-3.webp",
+        "chica": "/productos/drinkware/ow-drk-36-chacarita-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-34-chacarita-4.webp",
-        "chica": "/productos/drinkware/ow-drk-34-chacarita-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-36-chacarita-4.webp",
+        "chica": "/productos/drinkware/ow-drk-36-chacarita-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-34-chacarita-compartir.jpg",
-    "orden": 34
+    "compartir": "/productos/drinkware/ow-drk-36-chacarita-compartir.jpg",
+    "orden": 36
   },
   {
-    "codigo": "OW-DRK-35",
+    "codigo": "OW-DRK-37",
     "slug": "belgrano",
     "nombre": "Belgrano",
     "catalogo": "drinkware",
@@ -1330,38 +1421,38 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-35-belgrano-1.webp",
-        "chica": "/productos/drinkware/ow-drk-35-belgrano-1-chica.webp",
+        "src": "/productos/drinkware/ow-drk-37-belgrano-1.webp",
+        "chica": "/productos/drinkware/ow-drk-37-belgrano-1-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-35-belgrano-2.webp",
-        "chica": "/productos/drinkware/ow-drk-35-belgrano-2-chica.webp",
+        "src": "/productos/drinkware/ow-drk-37-belgrano-2.webp",
+        "chica": "/productos/drinkware/ow-drk-37-belgrano-2-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-35-belgrano-3.webp",
-        "chica": "/productos/drinkware/ow-drk-35-belgrano-3-chica.webp",
+        "src": "/productos/drinkware/ow-drk-37-belgrano-3.webp",
+        "chica": "/productos/drinkware/ow-drk-37-belgrano-3-chica.webp",
         "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-35-belgrano-4.webp",
-        "chica": "/productos/drinkware/ow-drk-35-belgrano-4-chica.webp",
+        "src": "/productos/drinkware/ow-drk-37-belgrano-4.webp",
+        "chica": "/productos/drinkware/ow-drk-37-belgrano-4-chica.webp",
         "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-35-belgrano-compartir.jpg",
-    "orden": 35
+    "compartir": "/productos/drinkware/ow-drk-37-belgrano-compartir.jpg",
+    "orden": 37
   },
   {
-    "codigo": "OW-DRK-36",
+    "codigo": "OW-DRK-38",
     "slug": "callao",
     "nombre": "Callao",
     "catalogo": "drinkware",
@@ -1379,45 +1470,45 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-36-callao-1.webp",
-        "chica": "/productos/drinkware/ow-drk-36-callao-1-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "src": "/productos/drinkware/ow-drk-38-callao-1.webp",
+        "chica": "/productos/drinkware/ow-drk-38-callao-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-36-callao-2.webp",
-        "chica": "/productos/drinkware/ow-drk-36-callao-2-chica.webp",
-        "ancho": 977,
+        "src": "/productos/drinkware/ow-drk-38-callao-2.webp",
+        "chica": "/productos/drinkware/ow-drk-38-callao-2-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
-        "src": "/productos/drinkware/ow-drk-36-callao-3.webp",
-        "chica": "/productos/drinkware/ow-drk-36-callao-3-chica.webp",
+        "src": "/productos/drinkware/ow-drk-38-callao-3.webp",
+        "chica": "/productos/drinkware/ow-drk-38-callao-3-chica.webp",
         "ancho": 977,
         "alto": 1200
       },
       {
         "n": 4,
-        "src": "/productos/drinkware/ow-drk-36-callao-4.webp",
-        "chica": "/productos/drinkware/ow-drk-36-callao-4-chica.webp",
-        "ancho": 977,
+        "src": "/productos/drinkware/ow-drk-38-callao-4.webp",
+        "chica": "/productos/drinkware/ow-drk-38-callao-4-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
-        "src": "/productos/drinkware/ow-drk-36-callao-5.webp",
-        "chica": "/productos/drinkware/ow-drk-36-callao-5-chica.webp",
-        "ancho": 977,
+        "src": "/productos/drinkware/ow-drk-38-callao-5.webp",
+        "chica": "/productos/drinkware/ow-drk-38-callao-5-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-36-callao-compartir.jpg",
-    "orden": 36
+    "compartir": "/productos/drinkware/ow-drk-38-callao-compartir.jpg",
+    "orden": 38
   },
   {
-    "codigo": "OW-DRK-37",
+    "codigo": "OW-DRK-39",
     "slug": "callao-glitter",
     "nombre": "Callao Glitter",
     "catalogo": "drinkware",
@@ -1431,11 +1522,20 @@
       "Azul",
       "Azul marino"
     ],
-    "fotos": [],
-    "orden": 37
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-39-callao-glitter-1.webp",
+        "chica": "/productos/drinkware/ow-drk-39-callao-glitter-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-39-callao-glitter-compartir.jpg",
+    "orden": 39
   },
   {
-    "codigo": "OW-DRK-38",
+    "codigo": "OW-DRK-40",
     "slug": "florida",
     "nombre": "Florida",
     "catalogo": "drinkware",
@@ -1449,24 +1549,24 @@
     "fotos": [
       {
         "n": 1,
-        "src": "/productos/drinkware/ow-drk-38-florida-1.webp",
-        "chica": "/productos/drinkware/ow-drk-38-florida-1-chica.webp",
-        "ancho": 977,
+        "src": "/productos/drinkware/ow-drk-40-florida-1.webp",
+        "chica": "/productos/drinkware/ow-drk-40-florida-1-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
-        "src": "/productos/drinkware/ow-drk-38-florida-2.webp",
-        "chica": "/productos/drinkware/ow-drk-38-florida-2-chica.webp",
-        "ancho": 977,
+        "src": "/productos/drinkware/ow-drk-40-florida-2.webp",
+        "chica": "/productos/drinkware/ow-drk-40-florida-2-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       }
     ],
-    "compartir": "/productos/drinkware/ow-drk-38-florida-compartir.jpg",
-    "orden": 38
+    "compartir": "/productos/drinkware/ow-drk-40-florida-compartir.jpg",
+    "orden": 40
   },
   {
-    "codigo": "OW-DRK-39",
+    "codigo": "OW-DRK-41",
     "slug": "defensa",
     "nombre": "Defensa",
     "catalogo": "drinkware",
@@ -1485,11 +1585,20 @@
       "Violeta",
       "Azul marino"
     ],
-    "fotos": [],
-    "orden": 39
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-41-defensa-1.webp",
+        "chica": "/productos/drinkware/ow-drk-41-defensa-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-41-defensa-compartir.jpg",
+    "orden": 41
   },
   {
-    "codigo": "OW-DRK-40",
+    "codigo": "OW-DRK-42",
     "slug": "lavalle",
     "nombre": "Lavalle",
     "catalogo": "drinkware",
@@ -1504,11 +1613,34 @@
       "Celeste",
       "Champagne"
     ],
-    "fotos": [],
-    "orden": 40
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-42-lavalle-1.webp",
+        "chica": "/productos/drinkware/ow-drk-42-lavalle-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/drinkware/ow-drk-42-lavalle-3.webp",
+        "chica": "/productos/drinkware/ow-drk-42-lavalle-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/drinkware/ow-drk-42-lavalle-5.webp",
+        "chica": "/productos/drinkware/ow-drk-42-lavalle-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-42-lavalle-compartir.jpg",
+    "orden": 42
   },
   {
-    "codigo": "OW-DRK-41",
+    "codigo": "OW-DRK-43",
     "slug": "lavalle-degrade",
     "nombre": "Lavalle Degradé",
     "catalogo": "drinkware",
@@ -1522,8 +1654,31 @@
       "Plateado/Dorado",
       "Turquesa/Plateado"
     ],
-    "fotos": [],
-    "orden": 41
+    "fotos": [
+      {
+        "n": 1,
+        "src": "/productos/drinkware/ow-drk-43-lavalle-degrade-1.webp",
+        "chica": "/productos/drinkware/ow-drk-43-lavalle-degrade-1-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 3,
+        "src": "/productos/drinkware/ow-drk-43-lavalle-degrade-3.webp",
+        "chica": "/productos/drinkware/ow-drk-43-lavalle-degrade-3-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      },
+      {
+        "n": 5,
+        "src": "/productos/drinkware/ow-drk-43-lavalle-degrade-5.webp",
+        "chica": "/productos/drinkware/ow-drk-43-lavalle-degrade-5-chica.webp",
+        "ancho": 1200,
+        "alto": 1200
+      }
+    ],
+    "compartir": "/productos/drinkware/ow-drk-43-lavalle-degrade-compartir.jpg",
+    "orden": 43
   },
   {
     "codigo": "OW-ESC-01",
@@ -1549,8 +1704,8 @@
         "n": 15,
         "src": "/productos/escritura/ow-esc-01-gardel-silver-15.webp",
         "chica": "/productos/escritura/ow-esc-01-gardel-silver-15-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 27,
@@ -1645,22 +1800,22 @@
         "n": 7,
         "src": "/productos/escritura/ow-esc-02-gardel-color-7.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 15,
         "src": "/productos/escritura/ow-esc-02-gardel-color-15.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-15-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 14,
         "src": "/productos/escritura/ow-esc-02-gardel-color-14.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-14-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
@@ -1673,43 +1828,43 @@
         "n": 9,
         "src": "/productos/escritura/ow-esc-02-gardel-color-9.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-9-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 16,
         "src": "/productos/escritura/ow-esc-02-gardel-color-16.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-16-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 17,
         "src": "/productos/escritura/ow-esc-02-gardel-color-17.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-17-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/escritura/ow-esc-02-gardel-color-11.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-11-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 13,
         "src": "/productos/escritura/ow-esc-02-gardel-color-13.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-13-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/escritura/ow-esc-02-gardel-color-12.webp",
         "chica": "/productos/escritura/ow-esc-02-gardel-color-12-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-02-gardel-color-compartir.jpg",
@@ -1741,78 +1896,78 @@
         "n": 30,
         "src": "/productos/escritura/ow-esc-03-gardel-white-30.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-30-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 17,
         "src": "/productos/escritura/ow-esc-03-gardel-white-17.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-17-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/escritura/ow-esc-03-gardel-white-11.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-11-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 15,
         "src": "/productos/escritura/ow-esc-03-gardel-white-15.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-15-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 19,
         "src": "/productos/escritura/ow-esc-03-gardel-white-19.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-19-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 16,
         "src": "/productos/escritura/ow-esc-03-gardel-white-16.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-16-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/escritura/ow-esc-03-gardel-white-10.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-10-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/escritura/ow-esc-03-gardel-white-12.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-12-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 14,
         "src": "/productos/escritura/ow-esc-03-gardel-white-14.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-14-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 13,
         "src": "/productos/escritura/ow-esc-03-gardel-white-13.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-13-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 18,
         "src": "/productos/escritura/ow-esc-03-gardel-white-18.webp",
         "chica": "/productos/escritura/ow-esc-03-gardel-white-18-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-03-gardel-white-compartir.jpg",
@@ -1839,15 +1994,15 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-04-gardel-touch-1.webp",
         "chica": "/productos/escritura/ow-esc-04-gardel-touch-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-04-gardel-touch-2.webp",
         "chica": "/productos/escritura/ow-esc-04-gardel-touch-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -1955,70 +2110,70 @@
         "n": 17,
         "src": "/productos/escritura/ow-esc-05-pappo-17.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-17-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-05-pappo-2.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-05-pappo-3.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-05-pappo-5.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-5-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-05-pappo-6.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-6-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/escritura/ow-esc-05-pappo-7.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-7-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/escritura/ow-esc-05-pappo-8.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-8-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 1,
         "src": "/productos/escritura/ow-esc-05-pappo-1.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/escritura/ow-esc-05-pappo-9.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-9-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/escritura/ow-esc-05-pappo-10.webp",
         "chica": "/productos/escritura/ow-esc-05-pappo-10-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -2049,35 +2204,35 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-06-cerati-1.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-06-cerati-2.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-06-cerati-3.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-06-cerati-4.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-4-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-06-cerati-5.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-5-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -2112,15 +2267,15 @@
         "n": 10,
         "src": "/productos/escritura/ow-esc-06-cerati-10.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-10-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/escritura/ow-esc-06-cerati-11.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-11-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
@@ -2133,15 +2288,15 @@
         "n": 14,
         "src": "/productos/escritura/ow-esc-06-cerati-14.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-14-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 15,
         "src": "/productos/escritura/ow-esc-06-cerati-15.webp",
         "chica": "/productos/escritura/ow-esc-06-cerati-15-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-06-cerati-compartir.jpg",
@@ -2171,8 +2326,8 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-1.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-1-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -2185,57 +2340,57 @@
         "n": 3,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-3.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-4.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-4-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-5.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-6.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-7.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-7-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-8.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-8-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-9.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-9-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/escritura/ow-esc-07-cerati-mix-10.webp",
         "chica": "/productos/escritura/ow-esc-07-cerati-mix-10-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-07-cerati-mix-compartir.jpg",
@@ -2325,14 +2480,14 @@
         "n": 10,
         "src": "/productos/escritura/ow-esc-08-prodan-10.webp",
         "chica": "/productos/escritura/ow-esc-08-prodan-10-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/escritura/ow-esc-08-prodan-11.webp",
         "chica": "/productos/escritura/ow-esc-08-prodan-11-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -2483,21 +2638,21 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-10-sandro-1.webp",
         "chica": "/productos/escritura/ow-esc-10-sandro-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-10-sandro-2.webp",
         "chica": "/productos/escritura/ow-esc-10-sandro-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-10-sandro-3.webp",
         "chica": "/productos/escritura/ow-esc-10-sandro-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -2527,57 +2682,57 @@
         "n": 6,
         "src": "/productos/escritura/ow-esc-11-yupanqui-6.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 13,
         "src": "/productos/escritura/ow-esc-11-yupanqui-13.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-13-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/escritura/ow-esc-11-yupanqui-12.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-12-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/escritura/ow-esc-11-yupanqui-11.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-11-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/escritura/ow-esc-11-yupanqui-10.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-10-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/escritura/ow-esc-11-yupanqui-9.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-9-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/escritura/ow-esc-11-yupanqui-8.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-8-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/escritura/ow-esc-11-yupanqui-7.webp",
         "chica": "/productos/escritura/ow-esc-11-yupanqui-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-11-yupanqui-compartir.jpg",
@@ -2602,29 +2757,29 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-12-yupanqui-touch-1.webp",
         "chica": "/productos/escritura/ow-esc-12-yupanqui-touch-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-12-yupanqui-touch-2.webp",
         "chica": "/productos/escritura/ow-esc-12-yupanqui-touch-2-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-12-yupanqui-touch-3.webp",
         "chica": "/productos/escritura/ow-esc-12-yupanqui-touch-3-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-12-yupanqui-touch-4.webp",
         "chica": "/productos/escritura/ow-esc-12-yupanqui-touch-4-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-12-yupanqui-touch-compartir.jpg",
@@ -2648,21 +2803,21 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-13-sosa-1.webp",
         "chica": "/productos/escritura/ow-esc-13-sosa-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-13-sosa-2.webp",
         "chica": "/productos/escritura/ow-esc-13-sosa-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-13-sosa-3.webp",
         "chica": "/productos/escritura/ow-esc-13-sosa-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -2732,71 +2887,71 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-15-cafrune-1.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-15-cafrune-2.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-15-cafrune-3.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-15-cafrune-4.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-15-cafrune-5.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-15-cafrune-6.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/escritura/ow-esc-15-cafrune-7.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/escritura/ow-esc-15-cafrune-8.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-8-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/escritura/ow-esc-15-cafrune-9.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-9-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/escritura/ow-esc-15-cafrune-10.webp",
         "chica": "/productos/escritura/ow-esc-15-cafrune-10-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-15-cafrune-compartir.jpg",
@@ -2819,36 +2974,36 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-16-leguizamon-1.webp",
         "chica": "/productos/escritura/ow-esc-16-leguizamon-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-16-leguizamon-2.webp",
         "chica": "/productos/escritura/ow-esc-16-leguizamon-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-16-leguizamon-3.webp",
         "chica": "/productos/escritura/ow-esc-16-leguizamon-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-16-leguizamon-4.webp",
         "chica": "/productos/escritura/ow-esc-16-leguizamon-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-16-leguizamon-5.webp",
         "chica": "/productos/escritura/ow-esc-16-leguizamon-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-16-leguizamon-compartir.jpg",
@@ -2874,43 +3029,43 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-17-ramirez-1.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-17-ramirez-2.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-17-ramirez-4.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-17-ramirez-5.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-17-ramirez-6.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/escritura/ow-esc-17-ramirez-7.webp",
         "chica": "/productos/escritura/ow-esc-17-ramirez-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-17-ramirez-compartir.jpg",
@@ -2934,29 +3089,29 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-18-guarany-1.webp",
         "chica": "/productos/escritura/ow-esc-18-guarany-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-18-guarany-2.webp",
         "chica": "/productos/escritura/ow-esc-18-guarany-2-chica.webp",
-        "ancho": 887,
-        "alto": 887
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-18-guarany-3.webp",
         "chica": "/productos/escritura/ow-esc-18-guarany-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-18-guarany-4.webp",
         "chica": "/productos/escritura/ow-esc-18-guarany-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-18-guarany-compartir.jpg",
@@ -3124,15 +3279,15 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-21-goyeneche-1.webp",
         "chica": "/productos/escritura/ow-esc-21-goyeneche-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-21-goyeneche-2.webp",
         "chica": "/productos/escritura/ow-esc-21-goyeneche-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -3145,22 +3300,22 @@
         "n": 4,
         "src": "/productos/escritura/ow-esc-21-goyeneche-4.webp",
         "chica": "/productos/escritura/ow-esc-21-goyeneche-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-21-goyeneche-5.webp",
         "chica": "/productos/escritura/ow-esc-21-goyeneche-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-21-goyeneche-6.webp",
         "chica": "/productos/escritura/ow-esc-21-goyeneche-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-21-goyeneche-compartir.jpg",
@@ -3248,43 +3403,43 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-23-troilo-1.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-1-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-23-troilo-2.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-23-troilo-3.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-23-troilo-4.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-4-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-23-troilo-5.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-23-troilo-6.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
@@ -3297,8 +3452,8 @@
         "n": 8,
         "src": "/productos/escritura/ow-esc-23-troilo-8.webp",
         "chica": "/productos/escritura/ow-esc-23-troilo-8-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-23-troilo-compartir.jpg",
@@ -3321,8 +3476,8 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-24-troilo-color-1.webp",
         "chica": "/productos/escritura/ow-esc-24-troilo-color-1-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-24-troilo-color-compartir.jpg",
@@ -3345,15 +3500,15 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-25-troilo-frost-1.webp",
         "chica": "/productos/escritura/ow-esc-25-troilo-frost-1-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-25-troilo-frost-2.webp",
         "chica": "/productos/escritura/ow-esc-25-troilo-frost-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-25-troilo-frost-compartir.jpg",
@@ -3376,22 +3531,22 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-26-troilo-cristal-1.webp",
         "chica": "/productos/escritura/ow-esc-26-troilo-cristal-1-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-26-troilo-cristal-2.webp",
         "chica": "/productos/escritura/ow-esc-26-troilo-cristal-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-26-troilo-cristal-3.webp",
         "chica": "/productos/escritura/ow-esc-26-troilo-cristal-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-26-troilo-cristal-compartir.jpg",
@@ -3414,15 +3569,15 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-27-spinetta-natural-1.webp",
         "chica": "/productos/escritura/ow-esc-27-spinetta-natural-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-27-spinetta-natural-2.webp",
         "chica": "/productos/escritura/ow-esc-27-spinetta-natural-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-27-spinetta-natural-compartir.jpg",
@@ -3445,8 +3600,8 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-28-spinetta-clasico-1.webp",
         "chica": "/productos/escritura/ow-esc-28-spinetta-clasico-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-28-spinetta-clasico-compartir.jpg",
@@ -3469,8 +3624,8 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-29-spinetta-negro-1.webp",
         "chica": "/productos/escritura/ow-esc-29-spinetta-negro-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-29-spinetta-negro-compartir.jpg",
@@ -3493,21 +3648,21 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-30-spinetta-eco-1.webp",
         "chica": "/productos/escritura/ow-esc-30-spinetta-eco-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-30-spinetta-eco-2.webp",
         "chica": "/productos/escritura/ow-esc-30-spinetta-eco-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-30-spinetta-eco-3.webp",
         "chica": "/productos/escritura/ow-esc-30-spinetta-eco-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -3533,43 +3688,43 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-31-ginastera-1.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-31-ginastera-2.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/escritura/ow-esc-31-ginastera-3.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/escritura/ow-esc-31-ginastera-4.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/escritura/ow-esc-31-ginastera-5.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/escritura/ow-esc-31-ginastera-6.webp",
         "chica": "/productos/escritura/ow-esc-31-ginastera-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-31-ginastera-compartir.jpg",
@@ -3592,14 +3747,14 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-32-barbieri-1.webp",
         "chica": "/productos/escritura/ow-esc-32-barbieri-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-32-barbieri-2.webp",
         "chica": "/productos/escritura/ow-esc-32-barbieri-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -3721,15 +3876,15 @@
         "n": 1,
         "src": "/productos/escritura/ow-esc-35-set-piazzolla-1.webp",
         "chica": "/productos/escritura/ow-esc-35-set-piazzolla-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/escritura/ow-esc-35-set-piazzolla-2.webp",
         "chica": "/productos/escritura/ow-esc-35-set-piazzolla-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -3742,8 +3897,8 @@
         "n": 4,
         "src": "/productos/escritura/ow-esc-35-set-piazzolla-4.webp",
         "chica": "/productos/escritura/ow-esc-35-set-piazzolla-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
@@ -3756,8 +3911,8 @@
         "n": 6,
         "src": "/productos/escritura/ow-esc-35-set-piazzolla-6.webp",
         "chica": "/productos/escritura/ow-esc-35-set-piazzolla-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-35-set-piazzolla-compartir.jpg",
@@ -3829,15 +3984,15 @@
         "n": 8,
         "src": "/productos/escritura/ow-esc-36-di-sarli-8.webp",
         "chica": "/productos/escritura/ow-esc-36-di-sarli-8-chica.webp",
-        "ancho": 789,
-        "alto": 475
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/escritura/ow-esc-36-di-sarli-9.webp",
         "chica": "/productos/escritura/ow-esc-36-di-sarli-9-chica.webp",
-        "ancho": 794,
-        "alto": 610
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/escritura/ow-esc-36-di-sarli-compartir.jpg",
@@ -3873,8 +4028,8 @@
         "n": 9,
         "src": "/productos/cuadernos/ow-cua-01-borges-9.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-9-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 24,
@@ -3887,15 +4042,15 @@
         "n": 27,
         "src": "/productos/cuadernos/ow-cua-01-borges-27.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-27-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 21,
         "src": "/productos/cuadernos/ow-cua-01-borges-21.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-21-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 33,
@@ -3908,8 +4063,8 @@
         "n": 28,
         "src": "/productos/cuadernos/ow-cua-01-borges-28.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-28-chica.webp",
-        "ancho": 630,
-        "alto": 630
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 25,
@@ -3922,15 +4077,15 @@
         "n": 20,
         "src": "/productos/cuadernos/ow-cua-01-borges-20.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-20-chica.webp",
-        "ancho": 600,
-        "alto": 600
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 22,
         "src": "/productos/cuadernos/ow-cua-01-borges-22.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-22-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 32,
@@ -3971,8 +4126,8 @@
         "n": 11,
         "src": "/productos/cuadernos/ow-cua-01-borges-11.webp",
         "chica": "/productos/cuadernos/ow-cua-01-borges-11-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-01-borges-compartir.jpg",
@@ -4052,8 +4207,8 @@
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-03-gran-borges-3.webp",
         "chica": "/productos/cuadernos/ow-cua-03-gran-borges-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-03-gran-borges-compartir.jpg",
@@ -4084,22 +4239,22 @@
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-04-borges-espresso-2.webp",
         "chica": "/productos/cuadernos/ow-cua-04-borges-espresso-2-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-04-borges-espresso-3.webp",
         "chica": "/productos/cuadernos/ow-cua-04-borges-espresso-3-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-04-borges-espresso-4.webp",
         "chica": "/productos/cuadernos/ow-cua-04-borges-espresso-4-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-04-borges-espresso-compartir.jpg",
@@ -4123,29 +4278,29 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-05-borges-pocket-set-1.webp",
         "chica": "/productos/cuadernos/ow-cua-05-borges-pocket-set-1-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-05-borges-pocket-set-2.webp",
         "chica": "/productos/cuadernos/ow-cua-05-borges-pocket-set-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-05-borges-pocket-set-3.webp",
         "chica": "/productos/cuadernos/ow-cua-05-borges-pocket-set-3-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-05-borges-pocket-set-4.webp",
         "chica": "/productos/cuadernos/ow-cua-05-borges-pocket-set-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-05-borges-pocket-set-compartir.jpg",
@@ -4169,22 +4324,22 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-06-borges-fenix-1.webp",
         "chica": "/productos/cuadernos/ow-cua-06-borges-fenix-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-06-borges-fenix-2.webp",
         "chica": "/productos/cuadernos/ow-cua-06-borges-fenix-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-06-borges-fenix-3.webp",
         "chica": "/productos/cuadernos/ow-cua-06-borges-fenix-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-06-borges-fenix-compartir.jpg",
@@ -4209,57 +4364,57 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-1.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-2.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-3.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-4.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-5.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-6.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-7.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/cuadernos/ow-cua-07-cortazar-8.webp",
         "chica": "/productos/cuadernos/ow-cua-07-cortazar-8-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-07-cortazar-compartir.jpg",
@@ -4283,8 +4438,8 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-08-marmol-1.webp",
         "chica": "/productos/cuadernos/ow-cua-08-marmol-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-08-marmol-compartir.jpg",
@@ -4315,15 +4470,15 @@
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-09-bioy-2.webp",
         "chica": "/productos/cuadernos/ow-cua-09-bioy-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-09-bioy-3.webp",
         "chica": "/productos/cuadernos/ow-cua-09-bioy-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -4391,7 +4546,7 @@
         "src": "/productos/cuadernos/ow-cua-10-mujica-6.webp",
         "chica": "/productos/cuadernos/ow-cua-10-mujica-6-chica.webp",
         "ancho": 1200,
-        "alto": 1199
+        "alto": 1200
       },
       {
         "n": 7,
@@ -4422,22 +4577,22 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-11-arlt-1.webp",
         "chica": "/productos/cuadernos/ow-cua-11-arlt-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-11-arlt-3.webp",
         "chica": "/productos/cuadernos/ow-cua-11-arlt-3-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-11-arlt-4.webp",
         "chica": "/productos/cuadernos/ow-cua-11-arlt-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-11-arlt-compartir.jpg",
@@ -4641,36 +4796,36 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-15-ocampo-1.webp",
         "chica": "/productos/cuadernos/ow-cua-15-ocampo-1-chica.webp",
-        "ancho": 1050,
-        "alto": 1050
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-15-ocampo-2.webp",
         "chica": "/productos/cuadernos/ow-cua-15-ocampo-2-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-15-ocampo-3.webp",
         "chica": "/productos/cuadernos/ow-cua-15-ocampo-3-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-15-ocampo-4.webp",
         "chica": "/productos/cuadernos/ow-cua-15-ocampo-4-chica.webp",
-        "ancho": 851,
-        "alto": 851
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/cuadernos/ow-cua-15-ocampo-5.webp",
         "chica": "/productos/cuadernos/ow-cua-15-ocampo-5-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
@@ -4701,8 +4856,8 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-16-pizarnik-1.webp",
         "chica": "/productos/cuadernos/ow-cua-16-pizarnik-1-chica.webp",
-        "ancho": 925,
-        "alto": 925
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -4715,8 +4870,8 @@
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-16-pizarnik-4.webp",
         "chica": "/productos/cuadernos/ow-cua-16-pizarnik-4-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-16-pizarnik-compartir.jpg",
@@ -4741,22 +4896,22 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-17-puig-1.webp",
         "chica": "/productos/cuadernos/ow-cua-17-puig-1-chica.webp",
-        "ancho": 950,
-        "alto": 950
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-17-puig-2.webp",
         "chica": "/productos/cuadernos/ow-cua-17-puig-2-chica.webp",
-        "ancho": 700,
-        "alto": 700
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-17-puig-3.webp",
         "chica": "/productos/cuadernos/ow-cua-17-puig-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -4776,8 +4931,8 @@
         "n": 7,
         "src": "/productos/cuadernos/ow-cua-17-puig-7.webp",
         "chica": "/productos/cuadernos/ow-cua-17-puig-7-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
@@ -4832,8 +4987,8 @@
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-18-quino-2.webp",
         "chica": "/productos/cuadernos/ow-cua-18-quino-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
@@ -4871,15 +5026,15 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-19-sarmiento-1.webp",
         "chica": "/productos/cuadernos/ow-cua-19-sarmiento-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-19-sarmiento-2.webp",
         "chica": "/productos/cuadernos/ow-cua-19-sarmiento-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -4892,8 +5047,8 @@
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-19-sarmiento-4.webp",
         "chica": "/productos/cuadernos/ow-cua-19-sarmiento-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-19-sarmiento-compartir.jpg",
@@ -4927,36 +5082,36 @@
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-20-walsh-3.webp",
         "chica": "/productos/cuadernos/ow-cua-20-walsh-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/cuadernos/ow-cua-20-walsh-8.webp",
         "chica": "/productos/cuadernos/ow-cua-20-walsh-8-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/cuadernos/ow-cua-20-walsh-12.webp",
         "chica": "/productos/cuadernos/ow-cua-20-walsh-12-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 15,
         "src": "/productos/cuadernos/ow-cua-20-walsh-15.webp",
         "chica": "/productos/cuadernos/ow-cua-20-walsh-15-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-20-walsh-2.webp",
         "chica": "/productos/cuadernos/ow-cua-20-walsh-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-20-walsh-compartir.jpg",
@@ -4985,8 +5140,8 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-1.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-1-chica.webp",
-        "ancho": 1130,
-        "alto": 1130
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -4999,50 +5154,50 @@
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-3.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-4.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-4-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-5.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-5-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-6.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-6-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-7.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-7-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-8.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-8-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/cuadernos/ow-cua-21-storni-flex-9.webp",
         "chica": "/productos/cuadernos/ow-cua-21-storni-flex-9-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-21-storni-flex-compartir.jpg",
@@ -5071,29 +5226,29 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-1.webp",
         "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-2.webp",
         "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-3.webp",
         "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-4.webp",
         "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
@@ -5113,8 +5268,8 @@
         "n": 7,
         "src": "/productos/cuadernos/ow-cua-22-fontanarrosa-7.webp",
         "chica": "/productos/cuadernos/ow-cua-22-fontanarrosa-7-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-22-fontanarrosa-compartir.jpg",
@@ -5139,29 +5294,29 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-23-hernandez-1.webp",
         "chica": "/productos/cuadernos/ow-cua-23-hernandez-1-chica.webp",
-        "ancho": 700,
-        "alto": 700
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-23-hernandez-2.webp",
         "chica": "/productos/cuadernos/ow-cua-23-hernandez-2-chica.webp",
-        "ancho": 700,
-        "alto": 700
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/cuadernos/ow-cua-23-hernandez-11.webp",
         "chica": "/productos/cuadernos/ow-cua-23-hernandez-11-chica.webp",
-        "ancho": 940,
-        "alto": 940
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/cuadernos/ow-cua-23-hernandez-10.webp",
         "chica": "/productos/cuadernos/ow-cua-23-hernandez-10-chica.webp",
-        "ancho": 850,
-        "alto": 850
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
@@ -5192,43 +5347,43 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-1.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-2.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-3.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-4.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-5.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/cuadernos/ow-cua-24-guiraldes-6.webp",
         "chica": "/productos/cuadernos/ow-cua-24-guiraldes-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-24-guiraldes-compartir.jpg",
@@ -5252,22 +5407,22 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-25-saer-1.webp",
         "chica": "/productos/cuadernos/ow-cua-25-saer-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-25-saer-2.webp",
         "chica": "/productos/cuadernos/ow-cua-25-saer-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/cuadernos/ow-cua-25-saer-3.webp",
         "chica": "/productos/cuadernos/ow-cua-25-saer-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-25-saer-compartir.jpg",
@@ -5291,15 +5446,15 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-26-piglia-1.webp",
         "chica": "/productos/cuadernos/ow-cua-26-piglia-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-26-piglia-2.webp",
         "chica": "/productos/cuadernos/ow-cua-26-piglia-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/cuadernos/ow-cua-26-piglia-compartir.jpg",
@@ -5323,15 +5478,15 @@
         "n": 1,
         "src": "/productos/cuadernos/ow-cua-27-gelman-1.webp",
         "chica": "/productos/cuadernos/ow-cua-27-gelman-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/cuadernos/ow-cua-27-gelman-2.webp",
         "chica": "/productos/cuadernos/ow-cua-27-gelman-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -5344,15 +5499,15 @@
         "n": 4,
         "src": "/productos/cuadernos/ow-cua-27-gelman-4.webp",
         "chica": "/productos/cuadernos/ow-cua-27-gelman-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/cuadernos/ow-cua-27-gelman-5.webp",
         "chica": "/productos/cuadernos/ow-cua-27-gelman-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
@@ -5508,22 +5663,22 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-01-barolo-black-1.webp",
         "chica": "/productos/oficina/ow-ofi-01-barolo-black-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-01-barolo-black-2.webp",
         "chica": "/productos/oficina/ow-ofi-01-barolo-black-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-01-barolo-black-3.webp",
         "chica": "/productos/oficina/ow-ofi-01-barolo-black-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-01-barolo-black-compartir.jpg",
@@ -5546,22 +5701,22 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-02-barolo-eco-1.webp",
         "chica": "/productos/oficina/ow-ofi-02-barolo-eco-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-02-barolo-eco-2.webp",
         "chica": "/productos/oficina/ow-ofi-02-barolo-eco-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-02-barolo-eco-3.webp",
         "chica": "/productos/oficina/ow-ofi-02-barolo-eco-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
@@ -5626,8 +5781,8 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-03-molino-1.webp",
         "chica": "/productos/oficina/ow-ofi-03-molino-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -5647,8 +5802,8 @@
         "n": 5,
         "src": "/productos/oficina/ow-ofi-03-molino-5.webp",
         "chica": "/productos/oficina/ow-ofi-03-molino-5-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-03-molino-compartir.jpg",
@@ -5709,14 +5864,14 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-05-duhau-1.webp",
         "chica": "/productos/oficina/ow-ofi-05-duhau-1-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-05-duhau-2.webp",
         "chica": "/productos/oficina/ow-ofi-05-duhau-2-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -5724,20 +5879,20 @@
         "src": "/productos/oficina/ow-ofi-05-duhau-3.webp",
         "chica": "/productos/oficina/ow-ofi-05-duhau-3-chica.webp",
         "ancho": 1200,
-        "alto": 900
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/oficina/ow-ofi-05-duhau-4.webp",
         "chica": "/productos/oficina/ow-ofi-05-duhau-4-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/oficina/ow-ofi-05-duhau-5.webp",
         "chica": "/productos/oficina/ow-ofi-05-duhau-5-chica.webp",
-        "ancho": 900,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -5785,22 +5940,22 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-07-mihanovich-1.webp",
         "chica": "/productos/oficina/ow-ofi-07-mihanovich-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-07-mihanovich-2.webp",
         "chica": "/productos/oficina/ow-ofi-07-mihanovich-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-07-mihanovich-3.webp",
         "chica": "/productos/oficina/ow-ofi-07-mihanovich-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-07-mihanovich-compartir.jpg",
@@ -5825,29 +5980,29 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-08-bencich-1.webp",
         "chica": "/productos/oficina/ow-ofi-08-bencich-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-08-bencich-2.webp",
         "chica": "/productos/oficina/ow-ofi-08-bencich-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-08-bencich-3.webp",
         "chica": "/productos/oficina/ow-ofi-08-bencich-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/oficina/ow-ofi-08-bencich-4.webp",
         "chica": "/productos/oficina/ow-ofi-08-bencich-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-08-bencich-compartir.jpg",
@@ -6034,7 +6189,7 @@
         "src": "/productos/oficina/ow-ofi-11-catalinas-5.webp",
         "chica": "/productos/oficina/ow-ofi-11-catalinas-5-chica.webp",
         "ancho": 1200,
-        "alto": 1140
+        "alto": 1200
       },
       {
         "n": 6,
@@ -6066,22 +6221,22 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-12-minetti-1.webp",
         "chica": "/productos/oficina/ow-ofi-12-minetti-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-12-minetti-2.webp",
         "chica": "/productos/oficina/ow-ofi-12-minetti-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/oficina/ow-ofi-12-minetti-4.webp",
         "chica": "/productos/oficina/ow-ofi-12-minetti-4-chica.webp",
-        "ancho": 600,
-        "alto": 400
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-12-minetti-compartir.jpg",
@@ -6104,15 +6259,15 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-13-guemes-black-1.webp",
         "chica": "/productos/oficina/ow-ofi-13-guemes-black-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-13-guemes-black-2.webp",
         "chica": "/productos/oficina/ow-ofi-13-guemes-black-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-13-guemes-black-compartir.jpg",
@@ -6135,29 +6290,29 @@
         "n": 1,
         "src": "/productos/oficina/ow-ofi-14-guemes-kraft-1.webp",
         "chica": "/productos/oficina/ow-ofi-14-guemes-kraft-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-14-guemes-kraft-2.webp",
         "chica": "/productos/oficina/ow-ofi-14-guemes-kraft-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-14-guemes-kraft-3.webp",
         "chica": "/productos/oficina/ow-ofi-14-guemes-kraft-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/oficina/ow-ofi-14-guemes-kraft-4.webp",
         "chica": "/productos/oficina/ow-ofi-14-guemes-kraft-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-14-guemes-kraft-compartir.jpg",
@@ -6190,8 +6345,8 @@
         "n": 2,
         "src": "/productos/oficina/ow-ofi-15-correo-2.webp",
         "chica": "/productos/oficina/ow-ofi-15-correo-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -6204,8 +6359,8 @@
         "n": 4,
         "src": "/productos/oficina/ow-ofi-15-correo-4.webp",
         "chica": "/productos/oficina/ow-ofi-15-correo-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
@@ -6218,8 +6373,8 @@
         "n": 6,
         "src": "/productos/oficina/ow-ofi-15-correo-6.webp",
         "chica": "/productos/oficina/ow-ofi-15-correo-6-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
@@ -6232,8 +6387,8 @@
         "n": 8,
         "src": "/productos/oficina/ow-ofi-15-correo-8.webp",
         "chica": "/productos/oficina/ow-ofi-15-correo-8-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-15-correo-compartir.jpg",
@@ -6279,8 +6434,8 @@
         "n": 9,
         "src": "/productos/oficina/ow-ofi-16-bolsa-9.webp",
         "chica": "/productos/oficina/ow-ofi-16-bolsa-9-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -6316,8 +6471,8 @@
         "n": 2,
         "src": "/productos/oficina/ow-ofi-17-pacifico-2.webp",
         "chica": "/productos/oficina/ow-ofi-17-pacifico-2-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-17-pacifico-compartir.jpg",
@@ -6346,8 +6501,8 @@
         "n": 2,
         "src": "/productos/oficina/ow-ofi-18-pacifico-ergo-2.webp",
         "chica": "/productos/oficina/ow-ofi-18-pacifico-ergo-2-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-18-pacifico-ergo-compartir.jpg",
@@ -6370,7 +6525,7 @@
         "n": 2,
         "src": "/productos/oficina/ow-ofi-19-planetario-2.webp",
         "chica": "/productos/oficina/ow-ofi-19-planetario-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -6501,15 +6656,15 @@
         "n": 5,
         "src": "/productos/oficina/ow-ofi-22-kavanagh-mini-5.webp",
         "chica": "/productos/oficina/ow-ofi-22-kavanagh-mini-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-22-kavanagh-mini-2.webp",
         "chica": "/productos/oficina/ow-ofi-22-kavanagh-mini-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-22-kavanagh-mini-compartir.jpg",
@@ -6535,35 +6690,35 @@
         "src": "/productos/oficina/ow-ofi-23-kavanagh-8.webp",
         "chica": "/productos/oficina/ow-ofi-23-kavanagh-8-chica.webp",
         "ancho": 1200,
-        "alto": 522
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/oficina/ow-ofi-23-kavanagh-6.webp",
         "chica": "/productos/oficina/ow-ofi-23-kavanagh-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/oficina/ow-ofi-23-kavanagh-7.webp",
         "chica": "/productos/oficina/ow-ofi-23-kavanagh-7-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-23-kavanagh-2.webp",
         "chica": "/productos/oficina/ow-ofi-23-kavanagh-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-23-kavanagh-3.webp",
         "chica": "/productos/oficina/ow-ofi-23-kavanagh-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-23-kavanagh-compartir.jpg",
@@ -6589,35 +6744,35 @@
         "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-8.webp",
         "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-8-chica.webp",
         "ancho": 1200,
-        "alto": 562
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-6.webp",
         "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-7.webp",
         "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-7-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-2.webp",
         "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-24-gran-kavanagh-3.webp",
         "chica": "/productos/oficina/ow-ofi-24-gran-kavanagh-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-24-gran-kavanagh-compartir.jpg",
@@ -6643,35 +6798,35 @@
         "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-7.webp",
         "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-7-chica.webp",
         "ancho": 1200,
-        "alto": 561
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-5.webp",
         "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-6.webp",
         "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-2.webp",
         "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-3.webp",
         "chica": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-25-kavanagh-portalapiz-compartir.jpg",
@@ -6701,99 +6856,99 @@
         "n": 17,
         "src": "/productos/oficina/ow-ofi-26-colon-17.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-17-chica.webp",
-        "ancho": 877,
-        "alto": 675
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 15,
         "src": "/productos/oficina/ow-ofi-26-colon-15.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-15-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 16,
         "src": "/productos/oficina/ow-ofi-26-colon-16.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-16-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/oficina/ow-ofi-26-colon-2.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/oficina/ow-ofi-26-colon-3.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-3-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/oficina/ow-ofi-26-colon-4.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-4-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/oficina/ow-ofi-26-colon-5.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/oficina/ow-ofi-26-colon-6.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/oficina/ow-ofi-26-colon-7.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-7-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/oficina/ow-ofi-26-colon-8.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-8-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/oficina/ow-ofi-26-colon-9.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-9-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/oficina/ow-ofi-26-colon-10.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-10-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/oficina/ow-ofi-26-colon-11.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-11-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/oficina/ow-ofi-26-colon-12.webp",
         "chica": "/productos/oficina/ow-ofi-26-colon-12-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-26-colon-compartir.jpg",
@@ -6822,14 +6977,14 @@
         "src": "/productos/oficina/ow-ofi-27-cervantes-12.webp",
         "chica": "/productos/oficina/ow-ofi-27-cervantes-12-chica.webp",
         "ancho": 1200,
-        "alto": 504
+        "alto": 1200
       },
       {
         "n": 10,
         "src": "/productos/oficina/ow-ofi-27-cervantes-10.webp",
         "chica": "/productos/oficina/ow-ofi-27-cervantes-10-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 11,
@@ -6842,15 +6997,15 @@
         "n": 5,
         "src": "/productos/oficina/ow-ofi-27-cervantes-5.webp",
         "chica": "/productos/oficina/ow-ofi-27-cervantes-5-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/oficina/ow-ofi-27-cervantes-9.webp",
         "chica": "/productos/oficina/ow-ofi-27-cervantes-9-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/oficina/ow-ofi-27-cervantes-compartir.jpg",
@@ -6875,14 +7030,14 @@
         "src": "/productos/oficina/ow-ofi-28-san-miguel-8.webp",
         "chica": "/productos/oficina/ow-ofi-28-san-miguel-8-chica.webp",
         "ancho": 1200,
-        "alto": 667
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/oficina/ow-ofi-28-san-miguel-6.webp",
         "chica": "/productos/oficina/ow-ofi-28-san-miguel-6-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
@@ -6895,8 +7050,8 @@
         "n": 2,
         "src": "/productos/oficina/ow-ofi-28-san-miguel-2.webp",
         "chica": "/productos/oficina/ow-ofi-28-san-miguel-2-chica.webp",
-        "ancho": 800,
-        "alto": 823
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -7066,8 +7221,8 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-04-torre-1.webp",
         "chica": "/productos/marroquineria/ow-mar-04-torre-1-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -7080,8 +7235,8 @@
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-04-torre-4.webp",
         "chica": "/productos/marroquineria/ow-mar-04-torre-4-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-04-torre-compartir.jpg",
@@ -7113,22 +7268,22 @@
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-05-domuyo-2.webp",
         "chica": "/productos/marroquineria/ow-mar-05-domuyo-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-05-domuyo-3.webp",
         "chica": "/productos/marroquineria/ow-mar-05-domuyo-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-05-domuyo-4.webp",
         "chica": "/productos/marroquineria/ow-mar-05-domuyo-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-05-domuyo-compartir.jpg",
@@ -7157,29 +7312,29 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-06-chalten-1.webp",
         "chica": "/productos/marroquineria/ow-mar-06-chalten-1-chica.webp",
-        "ancho": 600,
-        "alto": 600
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-06-chalten-2.webp",
         "chica": "/productos/marroquineria/ow-mar-06-chalten-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-06-chalten-3.webp",
         "chica": "/productos/marroquineria/ow-mar-06-chalten-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-06-chalten-4.webp",
         "chica": "/productos/marroquineria/ow-mar-06-chalten-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-06-chalten-compartir.jpg",
@@ -7202,22 +7357,22 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-07-payun-1.webp",
         "chica": "/productos/marroquineria/ow-mar-07-payun-1-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-07-payun-2.webp",
         "chica": "/productos/marroquineria/ow-mar-07-payun-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-07-payun-3.webp",
         "chica": "/productos/marroquineria/ow-mar-07-payun-3-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -7248,8 +7403,8 @@
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-08-castillo-4.webp",
         "chica": "/productos/marroquineria/ow-mar-08-castillo-4-chica.webp",
-        "ancho": 600,
-        "alto": 600
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-08-castillo-compartir.jpg",
@@ -7267,13 +7422,6 @@
     ],
     "fotos": [
       {
-        "n": 1,
-        "src": "/productos/marroquineria/ow-mar-09-huemul-1.webp",
-        "chica": "/productos/marroquineria/ow-mar-09-huemul-1-chica.webp",
-        "ancho": 1182,
-        "alto": 1063
-      },
-      {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-09-huemul-2.webp",
         "chica": "/productos/marroquineria/ow-mar-09-huemul-2-chica.webp",
@@ -7284,8 +7432,8 @@
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-09-huemul-4.webp",
         "chica": "/productos/marroquineria/ow-mar-09-huemul-4-chica.webp",
-        "ancho": 874,
-        "alto": 1094
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-09-huemul-compartir.jpg",
@@ -7308,21 +7456,21 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-10-bayo-1.webp",
         "chica": "/productos/marroquineria/ow-mar-10-bayo-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-10-bayo-2.webp",
         "chica": "/productos/marroquineria/ow-mar-10-bayo-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-10-bayo-3.webp",
         "chica": "/productos/marroquineria/ow-mar-10-bayo-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -7348,29 +7496,29 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-11-mirador-1.webp",
         "chica": "/productos/marroquineria/ow-mar-11-mirador-1-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-11-mirador-2.webp",
         "chica": "/productos/marroquineria/ow-mar-11-mirador-2-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-11-mirador-3.webp",
         "chica": "/productos/marroquineria/ow-mar-11-mirador-3-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-11-mirador-4.webp",
         "chica": "/productos/marroquineria/ow-mar-11-mirador-4-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-11-mirador-compartir.jpg",
@@ -7392,8 +7540,8 @@
         "n": 8,
         "src": "/productos/marroquineria/ow-mar-12-belvedere-8.webp",
         "chica": "/productos/marroquineria/ow-mar-12-belvedere-8-chica.webp",
-        "ancho": 720,
-        "alto": 720
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-12-belvedere-compartir.jpg",
@@ -7507,15 +7655,15 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-15-campanario-1.webp",
         "chica": "/productos/marroquineria/ow-mar-15-campanario-1-chica.webp",
-        "ancho": 1081,
-        "alto": 1081
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-15-campanario-3.webp",
         "chica": "/productos/marroquineria/ow-mar-15-campanario-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-15-campanario-compartir.jpg",
@@ -7663,13 +7811,6 @@
     ],
     "fotos": [
       {
-        "n": 2,
-        "src": "/productos/marroquineria/ow-mar-19-llao-llao-2.webp",
-        "chica": "/productos/marroquineria/ow-mar-19-llao-llao-2-chica.webp",
-        "ancho": 1024,
-        "alto": 1024
-      },
-      {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-19-llao-llao-3.webp",
         "chica": "/productos/marroquineria/ow-mar-19-llao-llao-3-chica.webp",
@@ -7697,22 +7838,22 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-20-martial-1.webp",
         "chica": "/productos/marroquineria/ow-mar-20-martial-1-chica.webp",
-        "ancho": 1126,
-        "alto": 939
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-20-martial-3.webp",
         "chica": "/productos/marroquineria/ow-mar-20-martial-3-chica.webp",
-        "ancho": 553,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-20-martial-4.webp",
         "chica": "/productos/marroquineria/ow-mar-20-martial-4-chica.webp",
-        "ancho": 1135,
-        "alto": 932
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-20-martial-compartir.jpg",
@@ -7735,8 +7876,8 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-21-capilla-1.webp",
         "chica": "/productos/marroquineria/ow-mar-21-capilla-1-chica.webp",
-        "ancho": 750,
-        "alto": 750
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -7749,8 +7890,8 @@
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-21-capilla-3.webp",
         "chica": "/productos/marroquineria/ow-mar-21-capilla-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-21-capilla-compartir.jpg",
@@ -7772,15 +7913,15 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-22-lopez-1.webp",
         "chica": "/productos/marroquineria/ow-mar-22-lopez-1-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-22-lopez-4.webp",
         "chica": "/productos/marroquineria/ow-mar-22-lopez-4-chica.webp",
-        "ancho": 800,
-        "alto": 800
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-22-lopez-compartir.jpg",
@@ -7923,8 +8064,8 @@
         "n": 11,
         "src": "/productos/marroquineria/ow-mar-26-olivia-11.webp",
         "chica": "/productos/marroquineria/ow-mar-26-olivia-11-chica.webp",
-        "ancho": 1170,
-        "alto": 965
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -7975,14 +8116,14 @@
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-27-chenque-2.webp",
         "chica": "/productos/marroquineria/ow-mar-27-chenque-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
-        "n": 3,
-        "src": "/productos/marroquineria/ow-mar-27-chenque-3.webp",
-        "chica": "/productos/marroquineria/ow-mar-27-chenque-3-chica.webp",
-        "ancho": 977,
+        "n": 4,
+        "src": "/productos/marroquineria/ow-mar-27-chenque-4.webp",
+        "chica": "/productos/marroquineria/ow-mar-27-chenque-4-chica.webp",
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -8006,35 +8147,35 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-28-dedal-1.webp",
         "chica": "/productos/marroquineria/ow-mar-28-dedal-1-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-28-dedal-3.webp",
         "chica": "/productos/marroquineria/ow-mar-28-dedal-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-28-dedal-4.webp",
         "chica": "/productos/marroquineria/ow-mar-28-dedal-4-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/marroquineria/ow-mar-28-dedal-5.webp",
         "chica": "/productos/marroquineria/ow-mar-28-dedal-5-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/marroquineria/ow-mar-28-dedal-6.webp",
         "chica": "/productos/marroquineria/ow-mar-28-dedal-6-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -8059,22 +8200,22 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-29-perito-1.webp",
         "chica": "/productos/marroquineria/ow-mar-29-perito-1-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-29-perito-3.webp",
         "chica": "/productos/marroquineria/ow-mar-29-perito-3-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-29-perito-4.webp",
         "chica": "/productos/marroquineria/ow-mar-29-perito-4-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-29-perito-compartir.jpg",
@@ -8098,7 +8239,7 @@
         "src": "/productos/marroquineria/ow-mar-30-fitz-roy-1.webp",
         "chica": "/productos/marroquineria/ow-mar-30-fitz-roy-1-chica.webp",
         "ancho": 1200,
-        "alto": 800
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-30-fitz-roy-compartir.jpg",
@@ -8122,29 +8263,29 @@
         "n": 1,
         "src": "/productos/marroquineria/ow-mar-31-otto-1.webp",
         "chica": "/productos/marroquineria/ow-mar-31-otto-1-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/marroquineria/ow-mar-31-otto-2.webp",
         "chica": "/productos/marroquineria/ow-mar-31-otto-2-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/marroquineria/ow-mar-31-otto-3.webp",
         "chica": "/productos/marroquineria/ow-mar-31-otto-3-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/marroquineria/ow-mar-31-otto-4.webp",
         "chica": "/productos/marroquineria/ow-mar-31-otto-4-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/marroquineria/ow-mar-31-otto-compartir.jpg",
@@ -8173,43 +8314,43 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-01-hornero-1.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-1-chica.webp",
-        "ancho": 1129,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/paraguas/ow-par-01-hornero-2.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/paraguas/ow-par-01-hornero-3.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/paraguas/ow-par-01-hornero-4.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-4-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/paraguas/ow-par-01-hornero-5.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-5-chica.webp",
-        "ancho": 600,
-        "alto": 737
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/paraguas/ow-par-01-hornero-6.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-6-chica.webp",
-        "ancho": 600,
-        "alto": 737
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
@@ -8222,15 +8363,15 @@
         "n": 8,
         "src": "/productos/paraguas/ow-par-01-hornero-8.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-8-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/paraguas/ow-par-01-hornero-9.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-9-chica.webp",
-        "ancho": 752,
-        "alto": 710
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 10,
@@ -8264,8 +8405,8 @@
         "n": 14,
         "src": "/productos/paraguas/ow-par-01-hornero-14.webp",
         "chica": "/productos/paraguas/ow-par-01-hornero-14-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/paraguas/ow-par-01-hornero-compartir.jpg",
@@ -8291,8 +8432,8 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-02-cardenal-1.webp",
         "chica": "/productos/paraguas/ow-par-02-cardenal-1-chica.webp",
-        "ancho": 1140,
-        "alto": 1127
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -8367,7 +8508,7 @@
         "src": "/productos/paraguas/ow-par-03-calandria-1.webp",
         "chica": "/productos/paraguas/ow-par-03-calandria-1-chica.webp",
         "ancho": 1200,
-        "alto": 1063
+        "alto": 1200
       },
       {
         "n": 2,
@@ -8520,64 +8661,64 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-05-zorzal-1.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-1-chica.webp",
-        "ancho": 1004,
-        "alto": 673
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/paraguas/ow-par-05-zorzal-2.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-2-chica.webp",
-        "ancho": 1004,
-        "alto": 1004
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/paraguas/ow-par-05-zorzal-3.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-3-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/paraguas/ow-par-05-zorzal-4.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-4-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/paraguas/ow-par-05-zorzal-5.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-5-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/paraguas/ow-par-05-zorzal-6.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-6-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/paraguas/ow-par-05-zorzal-7.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-7-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/paraguas/ow-par-05-zorzal-8.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-8-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/paraguas/ow-par-05-zorzal-9.webp",
         "chica": "/productos/paraguas/ow-par-05-zorzal-9-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/paraguas/ow-par-05-zorzal-compartir.jpg",
@@ -8599,17 +8740,24 @@
     ],
     "fotos": [
       {
+        "n": 6,
+        "src": "/productos/paraguas/ow-par-06-chingolo-6.webp",
+        "chica": "/productos/paraguas/ow-par-06-chingolo-6-chica.webp",
+        "ancho": 977,
+        "alto": 1200
+      },
+      {
         "n": 1,
         "src": "/productos/paraguas/ow-par-06-chingolo-1.webp",
         "chica": "/productos/paraguas/ow-par-06-chingolo-1-chica.webp",
         "ancho": 1200,
-        "alto": 1147
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/paraguas/ow-par-06-chingolo-2.webp",
         "chica": "/productos/paraguas/ow-par-06-chingolo-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -8630,28 +8778,21 @@
         "n": 5,
         "src": "/productos/paraguas/ow-par-06-chingolo-5.webp",
         "chica": "/productos/paraguas/ow-par-06-chingolo-5-chica.webp",
-        "ancho": 977,
-        "alto": 1200
-      },
-      {
-        "n": 6,
-        "src": "/productos/paraguas/ow-par-06-chingolo-6.webp",
-        "chica": "/productos/paraguas/ow-par-06-chingolo-6-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/paraguas/ow-par-06-chingolo-7.webp",
         "chica": "/productos/paraguas/ow-par-06-chingolo-7-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/paraguas/ow-par-06-chingolo-8.webp",
         "chica": "/productos/paraguas/ow-par-06-chingolo-8-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       }
     ],
@@ -8675,8 +8816,8 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-07-colibri-1.webp",
         "chica": "/productos/paraguas/ow-par-07-colibri-1-chica.webp",
-        "ancho": 1128,
-        "alto": 1153
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/paraguas/ow-par-07-colibri-compartir.jpg",
@@ -8697,15 +8838,15 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-08-tero-1.webp",
         "chica": "/productos/paraguas/ow-par-08-tero-1-chica.webp",
-        "ancho": 997,
-        "alto": 991
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/paraguas/ow-par-08-tero-2.webp",
         "chica": "/productos/paraguas/ow-par-08-tero-2-chica.webp",
-        "ancho": 1080,
-        "alto": 1080
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
@@ -8740,7 +8881,7 @@
         "src": "/productos/paraguas/ow-par-09-jilguero-1.webp",
         "chica": "/productos/paraguas/ow-par-09-jilguero-1-chica.webp",
         "ancho": 1200,
-        "alto": 1145
+        "alto": 1200
       },
       {
         "n": 2,
@@ -8806,22 +8947,22 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-10-condor-1.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-1-chica.webp",
-        "ancho": 777,
-        "alto": 658
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
         "src": "/productos/paraguas/ow-par-10-condor-2.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-2-chica.webp",
-        "ancho": 1100,
-        "alto": 1100
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/paraguas/ow-par-10-condor-3.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-3-chica.webp",
-        "ancho": 600,
-        "alto": 390
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 4,
@@ -8834,29 +8975,29 @@
         "n": 5,
         "src": "/productos/paraguas/ow-par-10-condor-5.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-5-chica.webp",
-        "ancho": 600,
-        "alto": 478
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/paraguas/ow-par-10-condor-6.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-6-chica.webp",
-        "ancho": 600,
-        "alto": 478
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/paraguas/ow-par-10-condor-7.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-7-chica.webp",
-        "ancho": 802,
-        "alto": 686
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/paraguas/ow-par-10-condor-8.webp",
         "chica": "/productos/paraguas/ow-par-10-condor-8-chica.webp",
-        "ancho": 802,
-        "alto": 686
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/paraguas/ow-par-10-condor-compartir.jpg",
@@ -8881,7 +9022,7 @@
         "src": "/productos/paraguas/ow-par-11-halcon-1.webp",
         "chica": "/productos/paraguas/ow-par-11-halcon-1-chica.webp",
         "ancho": 1200,
-        "alto": 980
+        "alto": 1200
       },
       {
         "n": 2,
@@ -8951,8 +9092,8 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-12-albatros-1.webp",
         "chica": "/productos/paraguas/ow-par-12-albatros-1-chica.webp",
-        "ancho": 1059,
-        "alto": 978
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,
@@ -8979,7 +9120,7 @@
         "n": 5,
         "src": "/productos/paraguas/ow-par-12-albatros-5.webp",
         "chica": "/productos/paraguas/ow-par-12-albatros-5-chica.webp",
-        "ancho": 1135,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -9026,56 +9167,56 @@
         "n": 2,
         "src": "/productos/paraguas/ow-par-13-petrel-2.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-2-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 3,
         "src": "/productos/paraguas/ow-par-13-petrel-3.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-3-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 4,
         "src": "/productos/paraguas/ow-par-13-petrel-4.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-4-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 5,
         "src": "/productos/paraguas/ow-par-13-petrel-5.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-5-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 6,
         "src": "/productos/paraguas/ow-par-13-petrel-6.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-6-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 7,
         "src": "/productos/paraguas/ow-par-13-petrel-7.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-7-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 8,
         "src": "/productos/paraguas/ow-par-13-petrel-8.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-8-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
         "n": 9,
         "src": "/productos/paraguas/ow-par-13-petrel-9.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-9-chica.webp",
-        "ancho": 977,
+        "ancho": 1200,
         "alto": 1200
       },
       {
@@ -9083,35 +9224,35 @@
         "src": "/productos/paraguas/ow-par-13-petrel-10.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-10-chica.webp",
         "ancho": 1200,
-        "alto": 1002
+        "alto": 1200
       },
       {
         "n": 11,
         "src": "/productos/paraguas/ow-par-13-petrel-11.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-11-chica.webp",
         "ancho": 1200,
-        "alto": 1026
+        "alto": 1200
       },
       {
         "n": 12,
         "src": "/productos/paraguas/ow-par-13-petrel-12.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-12-chica.webp",
-        "ancho": 900,
-        "alto": 900
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 13,
         "src": "/productos/paraguas/ow-par-13-petrel-13.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-13-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 14,
         "src": "/productos/paraguas/ow-par-13-petrel-14.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-14-chica.webp",
         "ancho": 1200,
-        "alto": 1093
+        "alto": 1200
       },
       {
         "n": 15,
@@ -9124,8 +9265,8 @@
         "n": 16,
         "src": "/productos/paraguas/ow-par-13-petrel-16.webp",
         "chica": "/productos/paraguas/ow-par-13-petrel-16-chica.webp",
-        "ancho": 1000,
-        "alto": 1000
+        "ancho": 1200,
+        "alto": 1200
       }
     ],
     "compartir": "/productos/paraguas/ow-par-13-petrel-compartir.jpg",
@@ -9151,7 +9292,7 @@
         "src": "/productos/paraguas/ow-par-14-gaviota-1.webp",
         "chica": "/productos/paraguas/ow-par-14-gaviota-1-chica.webp",
         "ancho": 1200,
-        "alto": 1193
+        "alto": 1200
       },
       {
         "n": 2,
@@ -9235,8 +9376,8 @@
         "n": 1,
         "src": "/productos/paraguas/ow-par-15-chaja-1.webp",
         "chica": "/productos/paraguas/ow-par-15-chaja-1-chica.webp",
-        "ancho": 1177,
-        "alto": 1050
+        "ancho": 1200,
+        "alto": 1200
       },
       {
         "n": 2,

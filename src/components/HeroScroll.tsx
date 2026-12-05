@@ -49,12 +49,13 @@ const CENTRADO = vh(8, 92);
 const FRASE = vh(126, 143); // de 143 a 183 la frase queda fija
 
 /**
- * Ritmo de las palabras, en milisegundos: la primera ("evento") queda 900 ms
+ * Ritmo de las palabras, en milisegundos: la primera ("evento") queda 500 ms
  * para que se lea la frase entera; después cada una dura menos que la
  * anterior, de 700 a 110 ms, hasta caer en "detalle" (Nachi, 16/11/2026: la
- * primera palabra pedía 1400 ms, la quiso más rápida).
+ * primera palabra pedía 1400 ms, la quiso más rápida; 03/12/2026: de 900 a
+ * 500 ms).
  */
-const PRIMERA = 900;
+const PRIMERA = 500;
 const LENTA = 700;
 const RAPIDA = 110;
 const espera = (i: number, ultima: number) =>
@@ -199,7 +200,12 @@ function Escena({
   );
 }
 
-function Frase({ indice, final }: { indice: number; final: boolean }) {
+/**
+ * ronda: cada vez que las palabras vuelven a arrancar, la palabra se arma de
+ * nuevo (sin animar la salida de la anterior), así "evento" ya está ahí
+ * cuando la frase aparece.
+ */
+function Frase({ indice, final, ronda = 0 }: { indice: number; final: boolean; ronda?: number }) {
   const reduce = useMenosMovimiento();
   const { inicio, palabras } = FRASE_ROTATIVA;
   // Cuanto más rápido pasan, más corta es la animación de cada letra (si no,
@@ -234,6 +240,7 @@ function Frase({ indice, final }: { indice: number; final: boolean }) {
               />
             ))}
           <RotatingText
+            key={ronda}
             index={indice}
             words={palabras}
             duration={duracion}
@@ -255,8 +262,13 @@ export default function HeroScroll({ productos }: { productos: ProductoHero[] })
   const cajaRef = useRef<SVGSVGElement>(null);
   const grupoRef = useRef<SVGGElement>(null);
   const [geo, setGeo] = useState<Geo | null>(null);
-  const [indice, setIndice] = useState(0);
   const ultima = FRASE_ROTATIVA.palabras.length - 1;
+  // La frase arranca en "detalle" y pasa a "evento" recién cuando empieza a
+  // aparecer (Nachi, 03/12/2026: en un celular que ahorraba batería las
+  // animaciones no corrían y la frase quedaba en la primera palabra). Si las
+  // palabras no llegan a pasar, se lee igual la frase final.
+  const [indice, setIndice] = useState(ultima);
+  const [ronda, setRonda] = useState(0);
 
   // Dónde está el punto amarillo en la pantalla, la escala del isotipo en
   // reposo y cuánto tiene que crecer el punto para cubrir hasta las esquinas.
@@ -334,10 +346,15 @@ export default function HeroScroll({ productos }: { productos: ProductoHero[] })
   // margen, para que no se corte por un scroll chiquito justo en el borde).
   const [andando, setAndando] = useState(false);
   useMotionValueEvent(p, "change", (v) => {
-    if (!andando && v >= FRASE[0]) setAndando(true);
+    if (!andando && v >= FRASE[0]) {
+      setAndando(true);
+      setIndice(0);
+      setRonda((r) => r + 1);
+    }
     if (andando && v < FRASE[0] - 0.05) {
       setAndando(false);
-      setIndice(0);
+      setIndice(ultima);
+      setRonda((r) => r + 1);
     }
   });
   useEffect(() => {
@@ -390,7 +407,7 @@ export default function HeroScroll({ productos }: { productos: ProductoHero[] })
           style={{ opacity: fraseOpacidad, y: fraseY }}
           className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center px-5"
         >
-          <Frase indice={indice} final={indice === ultima} />
+          <Frase indice={indice} final={andando && indice === ultima} ronda={ronda} />
         </motion.div>
       </div>
     </section>

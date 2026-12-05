@@ -52,7 +52,8 @@ export const PREGUNTAS: Pregunta[] = [
   {
     // Confirmado por Nachi el 01/12/2026: sin tarjetas.
     pregunta: "¿Cómo se paga?",
-    respuesta: "Transferencia, Mercado Pago, efectivo, moneda extranjera y criptomonedas.",
+    // Igual que en Contacto (Nachi, 03/12/2026).
+    respuesta: "Transferencia, efectivo y dólares.",
   },
   {
     // On Work adapta el logo si hace falta y muestra una prueba antes de

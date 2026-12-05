@@ -122,18 +122,47 @@ function OffsetDigital({ uid }: { uid: string }) {
   );
 }
 
-/** Sublimación: el calor sube y el color se integra en la taza, de abajo arriba. */
+/**
+ * Sublimación y DTF: el transfer (el logo sobre su film) se apoya en la
+ * remera, baja la plancha, presiona con calor y sube, y el film se despega:
+ * el logo queda en la tela (Nachi, 04/12/2026: antes era una gorra de perfil).
+ */
 function Sublimacion() {
   return (
     <>
-      <g className="u-calor" strokeWidth={3.5} opacity={0.75}>
-        {[96, 112, 128].map((x) => (
-          <path key={x} d={`M${x} 46 q-6 -6 0 -12 q6 -6 0 -12`} />
-        ))}
+      {/* La remera de frente. */}
+      <path d="M100 36 Q120 50 140 36 L162 42 L184 66 L168 80 L158 72 V146 H82 V72 L72 80 L56 66 L78 42 Z" />
+      <g className="u-transfer">
+        <g stroke="none">
+          <circle cx={120} cy={92} r={14} fill={AMARILLO} />
+          <path d="M120 84.5 l6.5 11 h-13 z" fill={TINTA} />
+        </g>
+        {/* El film: el plástico transparente que sostiene el logo hasta que se despega. */}
+        <rect
+          className="u-film"
+          x={96}
+          y={68}
+          width={48}
+          height={48}
+          rx={5}
+          fill="currentColor"
+          fillOpacity={0.12}
+          strokeWidth={2}
+          strokeDasharray="5 4"
+          opacity={0}
+        />
       </g>
-      <rect className="u-color" x={78} y={66} width={68} height={70} rx={5} fill={AMARILLO} stroke="none" />
-      <rect x={70} y={58} width={84} height={86} rx={10} />
-      <path d="M154 80 h8 a16 16 0 0 1 0 32 h-8" />
+      {/* La plancha: el plato, el brazo y el mango; el calor sale arriba mientras presiona. */}
+      <g className="u-plancha" opacity={0}>
+        <g className="u-calor" strokeWidth={3} opacity={0}>
+          {[104, 120, 136].map((x) => (
+            <path key={x} d={`M${x} 22 q-4 -4 0 -8 q4 -4 0 -8`} />
+          ))}
+        </g>
+        <rect x={100} y={28} width={40} height={10} rx={5} fill="currentColor" stroke="none" />
+        <path d="M120 38 V64" strokeWidth={6} />
+        <rect x={92} y={64} width={56} height={56} rx={8} fill={TINTA} />
+      </g>
     </>
   );
 }

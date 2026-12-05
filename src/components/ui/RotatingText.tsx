@@ -7,11 +7,13 @@
  *
  * El texto que se anima es decorativo (aria-hidden): quien lo use tiene que
  * dejar la frase completa en texto para lectores de pantalla.
- * Con menos movimiento queda fija en la primera palabra.
+ * Con menos movimiento queda fija, como texto común (sin las letras
+ * animadas): en la palabra que se pida o, si rota sola, en la primera.
  */
 
 import { useEffect, useState } from 'react';
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
+import { useMenosMovimiento } from '@/lib/useMenosMovimiento';
 import { cn } from '@/lib/utils';
 
 type Props = {
@@ -28,7 +30,7 @@ type Props = {
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 export default function RotatingText({ words, interval = 2200, index: controlado, duration = 0.5, className }: Props) {
-  const reduce = useReducedMotion();
+  const reduce = useMenosMovimiento();
   const [propio, setPropio] = useState(0);
 
   useEffect(() => {
@@ -41,9 +43,17 @@ export default function RotatingText({ words, interval = 2200, index: controlado
   const word = words[index];
   const k = duration / 0.5;
 
+  if (reduce) {
+    return (
+      <span aria-hidden="true" className={cn('relative inline-flex whitespace-nowrap', className)}>
+        {word}
+      </span>
+    );
+  }
+
   return (
     <motion.span
-      layout={!reduce}
+      layout
       transition={{ layout: { duration: 0.45 * k, ease: EASE } }}
       aria-hidden="true"
       className={cn('relative inline-flex overflow-hidden', className)}

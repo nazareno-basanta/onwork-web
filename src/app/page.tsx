@@ -25,7 +25,7 @@ export default function Home() {
           (16/11/2026): la prueba de confianza queda pegada a los casos
           reales, no como primera parada después del hero. */}
       <Hero />
-      <ComoPedir cortoEnCelular />
+      <ComoPedir />
       <CatalogosInicio />
       <QueHacemos />
       <Busquedas />

@@ -8,6 +8,8 @@
  *   fotos: [3, 1, 5]     cuáles van y en qué orden (la primera es la principal);
  *                        reemplaza la elección automática
  *   descartar: [2, 4]    fotos que no van, aunque el script las haya aceptado
+ *   girar: { 1: 1.5 }    enderezar una foto: grados (+ es en el sentido del
+ *                        reloj, - al revés)
  *   ocultar: true        el producto no aparece en la web (sigue en el PDF)
  *   fotoDeColor: { Negro: 20 }   qué foto muestra la galería al elegir cada
  *                        color en la página del producto
@@ -18,6 +20,10 @@
  * Si elegís una foto que el script dejó afuera (opaca en la hoja de contactos),
  * corré npm run productos para que la copie.
  *
+ * Si una foto buena tiene el fondo gris, npm run fondo-blanco -- "<foto>" deja
+ * al lado una copia "_fondo-blanco" (ver scripts/fondo-blanco.mjs). La copia
+ * corre los números de las fotos de esa carpeta: revisalos acá.
+ *
  * Un producto sin ninguna foto válida no aparece en la web: queda solo en el
  * PDF (decisión de Nachi, 4/11/2026). Un texto del Excel que nombra a un
  * proveedor o a otra marca no pasa a la web: si querés reemplazarlo, escribilo
@@ -27,6 +33,8 @@ export type AjusteProducto = {
   foto?: number;
   fotos?: number[];
   descartar?: number[];
+  /** Enderezar fotos: número de foto → grados (+ en el sentido del reloj). */
+  girar?: Record<number, number>;
   ocultar?: boolean;
   /** Al elegir un color en la página del producto, la galería va a esta foto. */
   fotoDeColor?: Record<string, number>;
@@ -42,17 +50,23 @@ export type AjusteProducto = {
   nota?: string;
 };
 
-const MARCA_DE_AGUA =
-  "Marca de agua o gráfica del proveedor: no va hasta que elijas las fotos limpias (con «fotos» en este archivo).";
-
 export const AJUSTES: Record<string, AjusteProducto> = {
-  // Marca de agua o gráfica del proveedor (aviso de Nachi). "Gaiman"
+  // Marca de agua o gráfica del proveedor (aviso de Nachi): solo van fotos
+  // limpias. Si un producto no tiene ninguna, fotos: [] y una nota. "Gaiman"
   // (Drinkware) y "Olleros" (Marroquinería) ya no están en los Excel: si
   // cambiaron de nombre, sumalos acá con su código nuevo.
-  "OW-DRK-21": { fotos: [], nota: MARCA_DE_AGUA }, // Calafate
-  "OW-DRK-29": { fotos: [], nota: MARCA_DE_AGUA }, // Madryn
-  "OW-DRK-37": { fotos: [], nota: MARCA_DE_AGUA }, // Callao Glitter
-  "OW-DRK-39": { fotos: [], nota: MARCA_DE_AGUA }, // Defensa
+  // Calafate: la 1 es la 2 recortada, con los dos vasos solos (sin los círculos
+  // ni el cartel "Pico Rebatible" del proveedor; Nachi, 04/12/2026). La 3 y la
+  // 4 son con modelo y la 5, un primer plano con fondo gris.
+  "OW-DRK-21": { fotos: [1] },
+  // Madryn, Callao Glitter y Defensa: la 1 ("_catalogo") es la foto que editó
+  // Nachi para el PDF, sin el logo del proveedor (04/12/2026). La de Madryn y
+  // la de Defensa salen recortadas de las páginas 11 y 15 del PDF de Drinkware;
+  // la de Callao Glitter, del generador de presupuestos (más grande que la del
+  // PDF). Las demás tienen el logo del proveedor.
+  "OW-DRK-31": { fotos: [1] }, // Madryn
+  "OW-DRK-39": { fotos: [1] }, // Callao Glitter
+  "OW-DRK-41": { fotos: [1] }, // Defensa
   // Colibrí: solo la foto de "Fotos catálogo", que está limpia. La del proveedor
   // tiene fondo gris y la de WhatsApp es la misma toma (Nachi, 25/11/2026).
   "OW-PAR-07": { fotos: [1] },
@@ -90,16 +104,22 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // infografías, logos de otras marcas, "Hecho en China" y rótulos en inglés.
   "OW-DRK-16": { descartar: [2] }, // Montecarlo: infografía de bombillas
   // Ushuaia: proveedor, "sublimar" y certificación. Solo Blanco y Negro tienen foto propia: Gris va a
-  // la de cuatro botellas (12) y Azul, Rojo, Verde y Plateado a la de cinco (3), donde se ven.
+  // la de cuatro botellas (16) y Azul, Rojo, Verde y Plateado a la de cinco (3), donde se ven.
+  // (03/12/2026: con la Matte unificada, sus cuatro fotos entraron como 10 a 13 y
+  // las que estaban de la 10 en adelante pasaron a ser de la 14 en adelante.)
+  // La 11 (roja) y la 12 (blanca) estaban apenas inclinadas (03/12/2026).
   "OW-DRK-23": {
-    descartar: [4, 5, 6, 7, 8, 10],
-    fotoDeColor: { Blanco: 13, Negro: 14, Gris: 12, Azul: 3, Rojo: 3, Verde: 3, Plateado: 3 },
+    descartar: [4, 5, 6, 7, 8, 14],
+    girar: { 11: -0.75, 12: -0.4 },
+    fotoDeColor: { Blanco: 17, Negro: 18, Gris: 16, Azul: 3, Rojo: 3, Verde: 3, Plateado: 3 },
   },
   "OW-ESC-06": {
     descartar: [13],
     fotoDeColor: { Rojo: 6, Verde: 7, Rosa: 8, Amarillo: 9, Azul: 10, Blanco: 11, Negro: 12, Violeta: 14 },
   }, // Cerati: aviso del proveedor
-  "OW-MAR-09": { descartar: [3] }, // Huemul: logo de otra empresa
+  // Huemul: la 3 tiene el logo de otra empresa, y la 1, miniaturas con textos
+  // en chino y un celular (Nachi, 03/12/2026: la principal pasa a ser la 2).
+  "OW-MAR-09": { descartar: [1, 3] },
   "OW-MAR-12": { descartar: [4, 5, 6] }, // Belvedere: FRONT / SIDE / BACK y colores en inglés
   // Más fotos con texto (5/11/2026: "ninguna foto con texto"): carteles, medidas, ejemplos "TU LOGO aquí".
   "OW-ESC-17": { descartar: [3], fotoDeColor: { Negro: 2, Gris: 4, Blanco: 5, "Azul marino": 6 } }, // Ramírez: "Recycled"
@@ -109,7 +129,12 @@ export const AJUSTES: Record<string, AjusteProducto> = {
     textos: { colores: ["Amarillo", "Azul", "Naranja", "Negro", "Rojo", "Verde", "Violeta"] },
     fotoDeColor: { Amarillo: 1, Azul: 2, Naranja: 5, Negro: 6, Rojo: 7, Verde: 8 }, // Violeta: sin foto
   },
-  "OW-MAR-27": { descartar: [1, 5, 6] }, // Chenque: "100%"
+  // Chenque: la 2 y la 4 son la B y la C con el fondo gris pasado a blanco
+  // (npm run fondo-blanco, 03/12/2026); la 1 y la 8 dicen "100%".
+  "OW-MAR-27": { fotos: [2, 4] },
+  // Llao Llao: la 2 es un primer intento de fondo blanco que quedó gris; la 3
+  // es la misma toma con fondo blanco de verdad (Nachi, 03/12/2026).
+  "OW-MAR-19": { descartar: [2] },
   "OW-MAR-29": { descartar: [2] }, // Perito: pasaporte con texto
   // Fitz Roy: la 1 queda (el "PASSPORT" está grabado en el producto y es la foto del PDF).
   "OW-MAR-30": { descartar: [3] },
@@ -122,7 +147,7 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-OFI-20": { descartar: [5], fotoDeColor: { Blanco: 3, Negro: 4 } }, // Wulff
   "OW-OFI-21": { descartar: [5], fotoDeColor: { Blanco: 2, Gris: 3, Negro: 4 } }, // Raggio
   // Trevelin: la versión editada por Nachi para el catálogo (sacada del PDF; la original tenía medidas).
-  "OW-DRK-27": { fotos: [3] },
+  "OW-DRK-26": { fotos: [3] },
   "OW-OFI-12": { descartar: [3], fotoDeColor: { Blanco: 1, Azul: 4 } }, // Minetti: "China" (Rojo: sin foto)
   "OW-OFI-19": { descartar: [1, 3] }, // Planetario: código de modelo y "Hecho en China"
   // Mouse pads del 30/11: vista de arriba y perspectiva, sin la foto del catálogo
@@ -221,6 +246,10 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   // Los textos sin "premium" ni afirmaciones ambientales de Apóstoles, Cafrune y
   // Aconcagua ya vienen así de las planillas (01/12/2026): no hace falta pisarlos acá.
   "OW-DRK-01": { fotoDeColor: { Negro: 1, Blanco: 2 } }, // Apóstoles
+  "OW-DRK-04": { girar: { 1: 1 } }, // Alem: estaba inclinado (Nachi, 03/12/2026)
+  // Almagro: la 2 y la 3 son la misma toma (una con la sombra cortada y otra
+  // con fondo gris); la 1 es la 2 recortada sobre blanco (npm run fondo-blanco, 03/12/2026).
+  "OW-DRK-34": { fotos: [1] },
   // Cafrune: "Clip: violeta, azul…" partido por las comas en el Excel: solo el color.
   "OW-ESC-15": {
     textos: { colores: ["Violeta", "Azul", "Celeste", "Blanco", "Rosa", "Rojo", "Naranja", "Amarillo", "Verde"] },
@@ -248,14 +277,22 @@ export const AJUSTES: Record<string, AjusteProducto> = {
   "OW-DRK-18": { fotoDeColor: { Negro: 2, Blanco: 3 } }, // Oberá con Manija
   "OW-DRK-19": { fotoDeColor: { Blanco: 3, Negro: 4 } }, // Virasoro
   "OW-DRK-22": { fotoDeColor: { Blanco: 3, Negro: 5 } }, // Trelew
-  "OW-DRK-24": { fotoDeColor: { Negro: 1, Rojo: 2, Blanco: 3, Azul: 4 } }, // Ushuaia Matte
-  "OW-DRK-26": { fotoDeColor: { Blanco: 2, Negro: 3, Gris: 4 } }, // Bolsón (la 4 es gris claro)
-  "OW-DRK-28": { fotoDeColor: { Azul: 1, Rojo: 2, Blanco: 3, Negro: 4 } }, // Angostura
-  "OW-DRK-30": { fotoDeColor: { Negro: 2, Blanco: 4 } }, // Recoleta
-  "OW-DRK-31": { fotoDeColor: { Negro: 2, Blanco: 4 } }, // Recoleta con Manija
-  "OW-DRK-33": { fotoDeColor: { Blanco: 2, Negro: 3 } }, // San Telmo
-  "OW-DRK-34": { fotoDeColor: { Blanco: 1, Negro: 2 } }, // Chacarita
-  "OW-DRK-36": { fotoDeColor: { Negro: 2, Azul: 3, Fucsia: 4, Rojo: 5 } }, // Callao
+  // Desde el 24, con los códigos nuevos del Excel (03/12/2026). La Ushuaia Matte
+  // se unificó con la Ushuaia y Recoleta con Manija pasó a llamarse Colegiales.
+  // Bolsón: la 1 es la 2 con el fondo gris pasado a blanco (npm run fondo-blanco,
+  // 03/12/2026), así que la original no va. La 5 es gris claro.
+  "OW-DRK-25": { descartar: [2], fotoDeColor: { Blanco: 3, Negro: 4, Gris: 5 } },
+  "OW-DRK-30": { fotoDeColor: { Azul: 1, Rojo: 2, Blanco: 3, Negro: 4 } }, // Angostura
+  "OW-DRK-32": { fotoDeColor: { Negro: 2, Blanco: 4 } }, // Recoleta
+  "OW-DRK-33": { fotoDeColor: { Negro: 2, Blanco: 4 } }, // Colegiales
+  "OW-DRK-35": { fotoDeColor: { Blanco: 2, Negro: 3 } }, // San Telmo
+  "OW-DRK-36": { fotoDeColor: { Blanco: 1, Negro: 2 } }, // Chacarita
+  "OW-DRK-38": { fotoDeColor: { Negro: 2, Azul: 3, Fucsia: 4, Rojo: 5 } }, // Callao
+  // Lavalle y Lavalle Degradé: la 1, la 3 y la 5 son las originales con el fondo
+  // gris pasado a blanco (npm run fondo-blanco, 04/12/2026; la 3 y la 5 del
+  // Degradé, con --color). Las grises quedan fuera solas. Las del Degradé
+  // muestran varias tazas juntas: sin foto por color.
+  "OW-DRK-42": { fotoDeColor: { Plateado: 3, Fucsia: 5 } }, // Lavalle
 
   // Escritura: ídem (propuesta de Claude, 18/11/2026, para revisar). Sin foto propia: Troilo Violeta.
   "OW-ESC-04": { fotoDeColor: { Azul: 4, Rojo: 6, Verde: 8, Blanco: 10, Negro: 12 } }, // Gardel Touch
@@ -314,7 +351,8 @@ export const AJUSTES: Record<string, AjusteProducto> = {
       Negro: 9,
     },
   },
-  "OW-PAR-06": { fotoDeColor: { Gris: 1, Negro: 6, Azul: 7 } }, // Chingolo
+  // Chingolo: la 6 de principal (Nachi, 03/12/2026).
+  "OW-PAR-06": { foto: 6, fotoDeColor: { Gris: 1, Negro: 6, Azul: 7 } },
   // Cóndor: Blanco, Negro, Rojo y blanco y Verde y blanco van a la foto de todos (3).
   "OW-PAR-10": {
     fotoDeColor: {

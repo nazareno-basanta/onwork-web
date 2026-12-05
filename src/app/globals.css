@@ -247,7 +247,10 @@ html.lenis body {
 .picto .b-centro,
 .picto .o-cilindro,
 .picto .d-pegado,
-.picto .d-film {
+.picto .d-film,
+.picto .u-film,
+.picto .u-transfer,
+.picto .u-plancha {
   transform-box: fill-box;
   transform-origin: center;
 }
@@ -357,26 +360,73 @@ html.lenis body {
   }
 }
 
-/* Sublimación: sube el calor y el color llena la taza de abajo arriba. */
+/* Sublimación y DTF: el transfer se apoya en la remera, baja la plancha,
+   presiona con calor y sube, y se despega el film; el logo queda en la tela. */
+[data-anim] .picto .u-transfer {
+  animation: u-transfer 3.4s var(--ease-ow);
+}
+[data-anim] .picto .u-film {
+  animation: u-film 3.4s ease-in-out;
+}
+[data-anim] .picto .u-plancha {
+  animation: u-plancha 3.4s var(--ease-ow);
+}
 [data-anim] .picto .u-calor {
-  animation: u-calor 1.8s var(--ease-ow);
+  animation: u-calor 3.4s linear;
 }
-[data-anim] .picto .u-color {
-  animation: u-color 1.8s var(--ease-ow);
-}
-@keyframes u-calor {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
+@keyframes u-transfer {
+  0% {
+    transform: translateY(-60px);
+  }
+  20%,
+  100% {
+    transform: none;
   }
 }
-@keyframes u-color {
+@keyframes u-film {
   0%,
-  25% {
-    clip-path: inset(100% 0 0 0);
+  80% {
+    opacity: 0.85;
+    transform: none;
   }
   100% {
-    clip-path: inset(0);
+    opacity: 0;
+    transform: translate(30px, -36px) rotate(16deg);
+  }
+}
+@keyframes u-plancha {
+  0%,
+  24% {
+    opacity: 0;
+    transform: translateY(-56px);
+  }
+  36%,
+  58% {
+    opacity: 1;
+    transform: none;
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-56px);
+  }
+  76%,
+  100% {
+    opacity: 0;
+    transform: translateY(-56px);
+  }
+}
+@keyframes u-calor {
+  0%,
+  38% {
+    opacity: 0;
+  }
+  42%,
+  54% {
+    opacity: 0.75;
+  }
+  58%,
+  100% {
+    opacity: 0;
   }
 }
 

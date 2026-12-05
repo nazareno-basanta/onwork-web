@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils";
  * - claro: en el presupuesto vacío, con su titular. El 1 va en amarillo: es
  *   el paso en el que está la persona (todavía no sumó nada).
  * - oscuro: sobre tinta (el titular lo pone la sección). Hoy no se usa: el
- *   Inicio en el celular pasó al acordeón (Acordeon.tsx, 12/11/2026); antes iba
- *   ahí. Todos los números en amarillo, como en la línea completa.
+ *   Inicio en el celular muestra la línea completa, vertical (04/12/2026);
+ *   antes iba ahí. Todos los números en amarillo, como en la línea completa.
  */
 export default function ComoPedirCorto({
   tono = "claro",

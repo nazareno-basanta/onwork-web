@@ -21,7 +21,8 @@ export const CONTACTO = {
   // Confirmados por Nachi el 01/12/2026 (sin tarjetas).
   horario: "Lunes a viernes, de 9 a 19 h.",
   pagosTitulo: "Formas de pago",
-  pagos: "Transferencia, Mercado Pago, efectivo, moneda extranjera y criptomonedas.",
+  // Sin Mercado Pago ni criptomonedas, y "dólares" en vez de "moneda extranjera" (Nachi, 03/12/2026).
+  pagos: "Transferencia, efectivo y dólares.",
   instagramTitulo: "Instagram",
   mailTitulo: "Mail",
   /** Formulario de mail (el camino alternativo). Ver src/lib/contacto.ts y /api/contacto. */

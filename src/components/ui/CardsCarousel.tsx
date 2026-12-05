@@ -14,6 +14,13 @@
  * que siguen se pierden en el borde de la pantalla y no en el del contenido,
  * y tiene aire arriba y abajo para que no se corte la sombra (Nachi,
  * 12/11/2026: se cortaban la sombra y la tarjeta).
+ *
+ * El scroll suave de la página (Lenis) suelta solo los gestos de costado
+ * (data-lenis-prevent-horizontal, como la galería de producto): los de arriba
+ * abajo siguen bajando la página aunque el mouse pase por encima del carrusel.
+ * Antes soltaba todos (data-lenis-prevent-wheel) y, al bajar con el trackpad,
+ * la página se trababa justo cuando el carrusel quedaba debajo del cursor
+ * (Nachi, 03/12/2026).
  */
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -57,7 +64,7 @@ export default function CardsCarousel({ children, label }: { children: ReactNode
         role="region"
         aria-label={label}
         tabIndex={0}
-        data-lenis-prevent-wheel
+        data-lenis-prevent-horizontal
         data-pocas={pocas || undefined}
         className="carrusel-sangrado -mt-4 -mb-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pt-4 pb-14 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >

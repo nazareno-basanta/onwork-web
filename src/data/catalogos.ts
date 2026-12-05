@@ -69,16 +69,16 @@ const LISTA: Catalogo[] = [
     seo: {
       titulo: "Mates, termos y botellas personalizados",
       descripcion:
-        "Catálogo Drinkware 2026: mates, termos, botellas, jarros y tazas con tu marca. 41 modelos. Cotizá por WhatsApp.",
+        "Catálogo Drinkware 2026: mates, termos, botellas, jarros y tazas con tu marca. 43 modelos. Cotizá por WhatsApp.",
     },
     titulo: "Drinkware",
     tarjeta: "Mates, termos, botellas, jarros y tazas.",
     h1: "Mates, termos y botellas personalizados.",
     bajada:
-      "Mates, termos, botellas, jarros y tazas para que tu marca acompañe cada ronda, cada viaje y cada café. 41 modelos en seis líneas, con variantes de color.",
+      "Mates, termos, botellas, jarros y tazas para que tu marca acompañe cada ronda, cada viaje y cada café. 43 modelos en seis líneas, con variantes de color.",
     anio: 2026,
     paginas: 16,
-    modelos: 41,
+    modelos: 43,
     secciones: [
       {
         nombre: "Mates",

@@ -31,11 +31,16 @@ export default function Cierre({ titulo = CIERRE.titulo, texto = CIERRE.texto, m
       {mensaje && <MensajeDePagina mensaje={mensaje} />}
       {/* En el celular la diana pasaba por detrás del texto y del botón (crítica
           del 01/12/2026): ahí va en la esquina de abajo, medio afuera, en el aire
-          que queda debajo del botón. Desde tablet, al costado como antes. */}
-      <Diana className="absolute top-1/2 -right-[18%] -z-10 w-[min(70vw,34rem)] -translate-y-1/2 text-ow-yellow max-md:top-auto max-md:-right-[38%] max-md:bottom-0 max-md:w-[64vw] max-md:translate-y-[62%] md:-right-[8%]" />
+          que queda debajo del botón; en la tablet, igual (al costado tapaba el
+          titular). En la compu (Nachi, 03/12/2026: medía casi lo mismo que la
+          sección, quedaba pegada arriba y abajo, y el borde apenas la cortaba)
+          es más alta que la sección y el borde derecho se lleva casi la mitad:
+          un recorte decidido, siempre lejos del texto (por eso el titular se
+          angosta en las pantallas chicas de compu y pasa a dos líneas). */}
+      <Diana className="absolute -z-10 text-ow-yellow max-lg:-right-[38%] max-lg:bottom-0 max-lg:w-[64vw] max-lg:translate-y-[62%] lg:top-1/2 lg:right-0 lg:aspect-square lg:h-[135%] lg:w-auto lg:translate-x-[42%] lg:-translate-y-1/2" />
       <div className="container-ow">
         <Reveal>
-          <Titular id={idTitulo} className="max-w-3xl text-[clamp(2.4rem,6.5vw,5.25rem)]">
+          <Titular id={idTitulo} className="max-w-3xl text-[clamp(2.4rem,6.5vw,5.25rem)] lg:max-w-[min(48rem,calc(100vw-36rem))]">
             {titulo}
           </Titular>
           <p className="mt-6 max-w-lg text-lg text-white/75">{textoWeb(texto)}</p>

@@ -52,14 +52,10 @@ export default function NosotrosPage() {
         </div>
       </section>
 
-      {/* Fondos (Nachi, 01/12/2026): crema, pedidos en crema suave, crema,
-          Técnicas en tinta, crema y el cierre en tinta. Los pedidos reales van
-          apenas después de la apertura: es la prueba de lo que dice la página
-          (crítica del 01/12/2026). */}
-      <PedidosInicio className="bg-ow-paper-soft py-20 md:py-28" tituloClassName={tituloSeccion} />
-
-      <Clientes />
-
+      {/* Fondos: crema (apertura y valores), Técnicas en tinta, crema, pedidos en
+          crema suave, marcas y el cierre en tinta. Los pedidos reales y las
+          marcas van al final, justo antes de "Contanos tu proyecto" (Nachi,
+          04/12/2026; antes iban después de la apertura). */}
       <section aria-labelledby="valores" className="py-20 md:py-28">
         <div className="container-ow">
           <Titular id="valores" className={tituloSeccion}>
@@ -111,6 +107,10 @@ export default function NosotrosPage() {
           </ul>
         </div>
       </section>
+
+      <PedidosInicio className="bg-ow-paper-soft py-20 md:py-28" tituloClassName={tituloSeccion} />
+
+      <Clientes />
 
       <Cierre />
     </>

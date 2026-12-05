@@ -95,6 +95,10 @@ const nextConfig: NextConfig = {
       })),
       // Colón Tarjetero pasó a llamarse San Miguel (catálogo de Oficina del 30/11/2026).
       { source: "/catalogos/oficina/colon-tarjetero", destination: "/catalogos/oficina/san-miguel", permanent: true },
+      // Drinkware del 03/12/2026: la Ushuaia Matte se unificó con la Ushuaia y
+      // Recoleta con Manija pasó a llamarse Colegiales.
+      { source: "/catalogos/drinkware/ushuaia-matte", destination: "/catalogos/drinkware/ushuaia", permanent: true },
+      { source: "/catalogos/drinkware/recoleta-con-manija", destination: "/catalogos/drinkware/colegiales", permanent: true },
       ...a("/", "/merchandising", "/banners-vinilos", "/folletos-imanes"),
       ...a(
         "/catalogos/oficina",

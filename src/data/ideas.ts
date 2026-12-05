@@ -158,7 +158,8 @@ export const IDEAS: Idea[] = [
         "Qué merchandising llevar a un stand para que tu marca se vea, se use y se recuerde: productos que se usan después de la feria, con un solo diseño en cada pieza.",
     },
     // Una mochila, una botella y una lapicera del catálogo, como las del kit de Emprotur: cambialos si querés.
-    productos: ["OW-MAR-03", "OW-DRK-24", "OW-ESC-02"],
+    // (03/12/2026: la botella era la Ushuaia Matte, que ahora es parte de la Ushuaia.)
+    productos: ["OW-MAR-03", "OW-DRK-23", "OW-ESC-02"],
     catalogos: ["marroquineria", "drinkware", "escritura", "cintas"],
     pedido: "emprotur-fit",
     preguntas: [

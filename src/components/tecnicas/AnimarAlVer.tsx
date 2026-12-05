@@ -7,7 +7,9 @@
  * movimiento no marca nada y se ven quietas y completas.
  *
  * En el celular las tarjetas van en carrusel (crítica del 01/12/2026):
- * - abajo, un contador "1 / 9" para saber cuántas hay y en cuál estás;
+ * - abajo, un contador "1 / 9" para saber cuántas hay y en cuál estás, y
+ *   flechas para pasar de a una (Nachi, 04/12/2026), a la izquierda como en
+ *   el carrusel de pedidos (a la derecha las tapa el botón de WhatsApp);
  * - si se desliza rápido y una tarjeta queda atrás sin verse, pasa directo a
  *   su dibujo final (antes quedaba congelada en el primer cuadro);
  * - la lista recibe el foco del teclado solo cuando se desliza: en la grilla
@@ -15,6 +17,7 @@
  */
 
 import { Children, useEffect, useRef, useState, type ReactNode } from "react";
+import Icon from "@/components/Icon";
 import { useMenosMovimiento } from "@/lib/useMenosMovimiento";
 import { cn } from "@/lib/utils";
 
@@ -88,16 +91,34 @@ export default function AnimarAlVer({
     };
   }, []);
 
+  // Las flechas: una tarjeta para cada lado (el snap la deja alineada).
+  const pasar = (sentido: 1 | -1) => {
+    const lista = ref.current;
+    const [primera, segunda] = (lista?.children ?? []) as HTMLCollectionOf<HTMLElement>;
+    if (!lista || !primera || !segunda) return;
+    lista.scrollBy({ left: sentido * (segunda.offsetLeft - primera.offsetLeft), behavior: reduce ? "auto" : "smooth" });
+  };
+  const flecha =
+    "grid size-12 place-items-center rounded-full border-2 border-ow-paper transition-colors duration-300 ease-ow hover:bg-ow-paper hover:text-ow-black disabled:pointer-events-none disabled:opacity-30 motion-reduce:transition-none";
+
   return (
     <>
       <ul ref={ref} aria-label={etiqueta} tabIndex={desliza ? 0 : undefined} className={cn("tecnicas-lista", className)}>
         {children}
       </ul>
       {desliza && (
-        // El lector de pantalla ya sabe cuántas son por la lista: el contador es para la vista.
-        <p aria-hidden="true" className="mt-5 font-display text-sm font-bold tracking-wide text-ow-paper/60 tabular-nums">
-          {actual} / {total}
-        </p>
+        <div className="mt-6 flex items-center gap-3">
+          <button type="button" onClick={() => pasar(-1)} disabled={actual <= 1} aria-label="Técnica anterior" className={flecha}>
+            <Icon name="flecha-izquierda" size={20} />
+          </button>
+          <button type="button" onClick={() => pasar(1)} disabled={actual >= total} aria-label="Técnica siguiente" className={flecha}>
+            <Icon name="flecha-derecha" size={20} />
+          </button>
+          {/* El lector de pantalla ya sabe cuántas son por la lista: el contador es para la vista. */}
+          <p aria-hidden="true" className="ml-2 font-display text-sm font-bold tracking-wide text-ow-paper/60 tabular-nums">
+            {actual} / {total}
+          </p>
+        </div>
       )}
     </>
   );

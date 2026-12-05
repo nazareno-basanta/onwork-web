@@ -21,7 +21,9 @@ const menosMovimiento = () => window.matchMedia("(prefers-reduced-motion: reduce
  *   versión del celular), la línea va arriba, fija debajo del header mientras
  *   se recorren los pasos, con los números (cada uno lleva a su paso) y, desde
  *   la compu, los títulos; en la tablet no entran.
- * - En el celular, es vertical, a la izquierda, con un punto por paso.
+ * - En el celular, es vertical, a la izquierda: el número de cada paso va en
+ *   un círculo sobre la línea, al lado del título (Nachi, 04/12/2026: así va
+ *   también en el Inicio, en vez de la pantalla fija que avanzaba sola).
  * El scroll es el normal: no se frena ni se "clava" la sección.
  * Con menos movimiento, la línea está completa desde el principio.
  */
@@ -147,8 +149,8 @@ export default function LineaDeTiempo({
 
       <div className="container-ow">
         <ol ref={lista} className="relative mt-4 md:mt-0">
-          {/* La línea vertical del celular, del primer punto al final. */}
-          <span ref={pista} aria-hidden="true" className="absolute top-7 bottom-0 left-[7px] w-0.5 rounded-full bg-white/15 md:hidden">
+          {/* La línea vertical del celular, del primer número al final. */}
+          <span ref={pista} aria-hidden="true" className="absolute top-4 bottom-0 left-[15px] w-0.5 rounded-full bg-white/15 md:hidden">
             <span ref={rellenoVertical} className="absolute inset-0 origin-top scale-y-0 rounded-full bg-ow-yellow" />
           </span>
 
@@ -159,21 +161,23 @@ export default function LineaDeTiempo({
                 key={paso.titulo}
                 id={`paso-${i + 1}`}
                 tabIndex={-1}
-                className="relative grid gap-8 pb-20 pl-10 last:pb-0 md:grid-cols-[minmax(0,1fr)_minmax(0,19rem)] md:items-center md:gap-10 md:py-12 md:pl-0 md:last:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:gap-16 lg:py-16 lg:last:pb-16 xl:gap-20"
+                className="relative grid gap-8 pb-16 pl-12 last:pb-0 md:grid-cols-[minmax(0,1fr)_minmax(0,19rem)] md:items-center md:gap-10 md:py-12 md:pl-0 md:last:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:gap-16 lg:py-16 lg:last:pb-16 xl:gap-20"
               >
-                {/* El punto del paso en la línea del celular. */}
+                {/* El número del paso, sobre la línea del celular. */}
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "absolute top-[1.375rem] left-0 size-4 rounded-full border-2 transition-colors duration-300 ease-ow motion-reduce:transition-none md:hidden",
-                    hecho ? "border-ow-yellow bg-ow-yellow" : "border-white/40 bg-ow-black",
+                    "absolute top-0 left-0 grid size-8 place-items-center rounded-full border-2 font-display text-sm font-extrabold tabular-nums transition-colors duration-300 ease-ow motion-reduce:transition-none md:hidden",
+                    hecho ? "border-ow-yellow bg-ow-yellow text-ow-black" : "border-white/30 bg-ow-black text-white/70",
                   )}
-                />
+                >
+                  {i + 1}
+                </span>
                 <div>
-                  <p aria-hidden="true" className="font-display text-6xl leading-none font-extrabold text-ow-yellow tabular-nums md:text-7xl">
+                  <p aria-hidden="true" className="hidden font-display text-7xl leading-none font-extrabold text-ow-yellow tabular-nums md:block">
                     {i + 1}
                   </p>
-                  <Titular as={nivelTitulo} className="mt-5 text-[clamp(1.6rem,3vw,2.4rem)] !leading-tight">
+                  <Titular as={nivelTitulo} className="text-[clamp(1.6rem,3vw,2.4rem)] !leading-tight md:mt-5">
                     {paso.titulo}
                   </Titular>
                   <p className="mt-3 max-w-md text-lg text-pretty text-white/85 lg:max-w-xl">{textoWeb(paso.texto)}</p>

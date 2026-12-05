@@ -13,6 +13,9 @@ const menosMovimiento = () => window.matchMedia("(prefers-reduced-motion: reduce
  * trackpad o las flechas del teclado) y las miniaturas de abajo llevan a cada
  * una. En escritorio también hay flechas a los costados. Sin zoom: la foto
  * entra entera en el marco blanco.
+ * Da la vuelta (Nachi, 03/12/2026): desde la última, "siguiente" lleva a la
+ * primera, y desde la primera, "anterior" a la última; con el dedo, deslizar
+ * más allá de la última (o antes de la primera) hace lo mismo.
  * (data-lenis-prevent-horizontal: el scroll suave de la página no se mete con
  * el deslizamiento de costado.)
  */
@@ -81,6 +84,11 @@ export default function GaleriaProducto({ fotos, nombre }: { fotos: FotoProducto
     setActual(final);
   };
 
+  // La siguiente y la anterior dan la vuelta en los extremos.
+  const ultima = fotos.length - 1;
+  const siguiente = (i: number) => (i >= ultima ? 0 : i + 1);
+  const anterior = (i: number) => (i <= 0 ? ultima : i - 1);
+
   // Al elegir un color en la página del producto, la galería va a su foto (SumarConColor avisa).
   const irA = useRef<(i: number) => void>(() => {});
   useEffect(() => {
@@ -92,20 +100,45 @@ export default function GaleriaProducto({ fotos, nombre }: { fotos: FotoProducto
     return () => window.removeEventListener("ow:ver-foto", alElegir);
   }, []);
 
-  // En los extremos la flecha queda tenue pero no se desactiva del todo: así
-  // el foco del teclado no se pierde al llegar a la última foto.
-  const flecha =
-    "absolute top-1/2 z-10 hidden size-11 -translate-y-1/2 place-items-center rounded-full border-2 border-ow-black bg-ow-paper text-ow-black transition-[background-color,color,opacity] duration-300 ease-ow hover:bg-ow-black hover:text-white aria-disabled:cursor-default aria-disabled:opacity-30 aria-disabled:hover:bg-ow-paper aria-disabled:hover:text-ow-black pointer-fine:grid";
+  // Con el dedo: si ya está en la última y se sigue deslizando hacia la
+  // izquierda, vuelve a la primera (y al revés desde la primera).
+  useEffect(() => {
+    const el = pista.current;
+    if (!el || !varias) return;
+    let inicioX = 0;
+    let borde: "inicio" | "fin" | null = null;
+    const max = () => el.scrollWidth - el.clientWidth;
+    const alTocar = (e: TouchEvent) => {
+      inicioX = e.touches[0].clientX;
+      borde = el.scrollLeft >= max() - 2 ? "fin" : el.scrollLeft <= 2 ? "inicio" : null;
+    };
+    const alSoltar = (e: TouchEvent) => {
+      if (!borde) return;
+      const dx = e.changedTouches[0].clientX - inicioX;
+      if (borde === "fin" && dx < -40 && el.scrollLeft >= max() - 2) irA.current(0);
+      if (borde === "inicio" && dx > 40 && el.scrollLeft <= 2) irA.current(fotos.length - 1);
+      borde = null;
+    };
+    el.addEventListener("touchstart", alTocar, { passive: true });
+    el.addEventListener("touchend", alSoltar, { passive: true });
+    return () => {
+      el.removeEventListener("touchstart", alTocar);
+      el.removeEventListener("touchend", alSoltar);
+    };
+  }, [fotos.length, varias]);
 
-  // Miniaturas: una sola parada de Tab; las flechas del teclado pasan de una a otra.
+  const flecha =
+    "absolute top-1/2 z-10 hidden size-11 -translate-y-1/2 place-items-center rounded-full border-2 border-ow-black bg-ow-paper text-ow-black transition-colors duration-300 ease-ow hover:bg-ow-black hover:text-white pointer-fine:grid";
+
+  // Miniaturas: una sola parada de Tab; las flechas del teclado pasan de una a
+  // otra (y dan la vuelta, como las flechas de la foto).
   const alTeclado = (e: React.KeyboardEvent<HTMLUListElement>) => {
     const destino =
-      e.key === "ArrowRight" ? actual + 1 : e.key === "ArrowLeft" ? actual - 1 : e.key === "Home" ? 0 : e.key === "End" ? fotos.length - 1 : null;
+      e.key === "ArrowRight" ? siguiente(actual) : e.key === "ArrowLeft" ? anterior(actual) : e.key === "Home" ? 0 : e.key === "End" ? ultima : null;
     if (destino === null) return;
     e.preventDefault();
-    const i = Math.min(fotos.length - 1, Math.max(0, destino));
-    ir(i);
-    tira.current?.querySelectorAll("button")[i]?.focus();
+    ir(destino);
+    tira.current?.querySelectorAll("button")[destino]?.focus();
   };
 
   return (
@@ -140,8 +173,7 @@ export default function GaleriaProducto({ fotos, nombre }: { fotos: FotoProducto
             <button
               type="button"
               aria-label="Foto anterior"
-              onClick={() => ir(actual - 1)}
-              aria-disabled={actual === 0 || undefined}
+              onClick={() => ir(anterior(actual))}
               className={cn(flecha, "left-4")}
             >
               <Icon name="flecha-izquierda" size={20} />
@@ -149,8 +181,7 @@ export default function GaleriaProducto({ fotos, nombre }: { fotos: FotoProducto
             <button
               type="button"
               aria-label="Foto siguiente"
-              onClick={() => ir(actual + 1)}
-              aria-disabled={actual === fotos.length - 1 || undefined}
+              onClick={() => ir(siguiente(actual))}
               className={cn(flecha, "right-4")}
             >
               <Icon name="flecha-derecha" size={20} />

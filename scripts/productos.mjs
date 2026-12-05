@@ -13,6 +13,11 @@
 // de agua las marca Nachi en los ajustes). Las demás quedan fuera, salvo que
 // se elijan a mano en los ajustes. Hoja de contactos: ../Web OW/fotos-productos.html
 //
+// En las de fondo blanco, el producto sale siempre del mismo tamaño: el fondo
+// pasa a blanco puro y el producto queda centrado en un cuadrado, ocupando el
+// 88 % de su lado más largo (ver LLENO). Las ambientadas y las que tienen el
+// producto cortado por el borde quedan con su encuadre original.
+//
 // Cintas e identificación y Llaveros no están: sus productos van solo en el
 // PDF (decisión de Nachi, 4/11/2026).
 
@@ -102,6 +107,24 @@ const BLANCO = 235; // un píxel es "blanco" si sus tres canales superan este va
 // (así pasan los productos que tocan el borde, como un cuaderno abierto).
 const BORDE_BLANCO = 0.9;
 const ESQUINAS_BLANCAS = 3;
+const esFondoBlanco = (f) => f.bordeBlanco >= BORDE_BLANCO || f.esquinasBlancas >= ESQUINAS_BLANCAS;
+
+// Tamaño parejo (Nachi, 03/12/2026: "el Garupá parece ínfimo al lado del
+// Apóstoles"): en las fotos de fondo blanco, el lado más largo del producto
+// ocupa esta parte del cuadrado. Las tarjetas suman su propio margen.
+const LLENO = 0.88;
+// Para encontrar el producto: un píxel es producto si algún canal está por
+// debajo de esto (después de blanquear el fondo).
+const NO_BLANCO = 243;
+// Los píxeles del borde de la foto que no cuentan como producto: algunas traen
+// una línea fina pegada al borde (de un recorte del proveedor), que se borra.
+const FILETE = 3;
+// Blanqueo del fondo: de 250 para arriba pasa a blanco puro, y de 240 a 250
+// se estira, para que no quede un escalón. Así el fondo se funde con la
+// tarjeta aunque la foto venga con un blanco apenas gris.
+const BLANQUEO = Uint8Array.from({ length: 256 }, (_, v) => (v < 240 ? v : v >= 250 ? 255 : Math.round(240 + (v - 240) * 1.5)));
+// Si cambia cómo se procesan las fotos, subir este número: obliga a rehacerlas.
+const RECETA = 3;
 
 // ---------------------------------------------------------------- utilidades
 
@@ -262,7 +285,7 @@ function mismaFoto(a, b) {
 /** Por qué una foto no pasa el filtro automático (o null si pasa). */
 function motivo(foto, anteriores) {
   if (Math.max(foto.ancho, foto.alto) < LADO_MINIMO) return `chica (${foto.ancho} × ${foto.alto} px)`;
-  if (foto.bordeBlanco < BORDE_BLANCO && foto.esquinasBlancas < ESQUINAS_BLANCAS) return "fondo no blanco";
+  if (!esFondoBlanco(foto)) return "fondo no blanco";
   const igual = anteriores.find((a) => a.motivo === null && mismaFoto(a.huella, foto.huella));
   if (igual) return `repetida (igual a la ${igual.n})`;
   return null;
@@ -304,17 +327,90 @@ async function imagenParaCompartir(foto, destino) {
     .toFile(destino);
 }
 
-async function convertir(origen, destino, lado = LADO_MAXIMO) {
-  if (existsSync(destino) && (await stat(destino)).mtimeMs >= (await stat(origen)).mtimeMs) {
+/**
+ * La foto lista para achicar: derecha (girar, en grados; + es horario) y, si es
+ * de fondo blanco (normalizar), con el fondo blanqueado y el producto centrado
+ * en un cuadrado. Si el producto toca el borde de la foto (está cortado o es un
+ * detalle), solo se blanquea el fondo.
+ */
+async function prepararFoto(ruta, { normalizar, girar }) {
+  let foto = sharp(ruta).rotate().flatten({ background: "#ffffff" }).removeAlpha();
+  if (girar) foto = sharp(await foto.png().toBuffer()).rotate(girar, { background: "#ffffff" });
+  const { data, info } = await foto.raw().toBuffer({ resolveWithObject: true });
+  const { width: W, height: H, channels } = info;
+  const tal = { data, raw: { width: W, height: H, channels }, cuadrada: false };
+  if (!normalizar) return tal;
+
+  for (let i = 0; i < data.length; i++) data[i] = BLANQUEO[data[i]];
+
+  // La caja del producto: filas y columnas con al menos 2 píxeles de producto
+  // (un punto suelto de ruido no la agranda), sin contar el filete del borde.
+  const filas = new Uint32Array(H);
+  const columnas = new Uint32Array(W);
+  for (let y = FILETE; y < H - FILETE; y++) {
+    for (let x = FILETE; x < W - FILETE; x++) {
+      const i = (y * W + x) * channels;
+      if (data[i] < NO_BLANCO || data[i + 1] < NO_BLANCO || data[i + 2] < NO_BLANCO) {
+        filas[y]++;
+        columnas[x]++;
+      }
+    }
+  }
+  const primero = (v) => v.findIndex((n) => n >= 2);
+  const ultimo = (v) => v.findLastIndex((n) => n >= 2);
+  const [x0, x1, y0, y1] = [primero(columnas), ultimo(columnas), primero(filas), ultimo(filas)];
+  const cerca = FILETE + 2;
+  if (x0 < 0 || x0 <= cerca || y0 <= cerca || x1 >= W - 1 - cerca || y1 >= H - 1 - cerca) return tal;
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      if (x >= FILETE && x < W - FILETE && y >= FILETE && y < H - FILETE) continue;
+      data.fill(255, (y * W + x) * channels, (y * W + x + 1) * channels);
+    }
+  }
+
+  const ancho = x1 - x0 + 1;
+  const alto = y1 - y0 + 1;
+  const lado = Math.ceil(Math.max(ancho, alto) / LLENO);
+  const izquierda = Math.round(x0 + ancho / 2 - lado / 2);
+  const arriba = Math.round(y0 + alto / 2 - lado / 2);
+  // Lo que el cuadrado sale de la foto se completa con blanco.
+  const extra = {
+    left: Math.max(0, -izquierda),
+    top: Math.max(0, -arriba),
+    right: Math.max(0, izquierda + lado - W),
+    bottom: Math.max(0, arriba + lado - H),
+  };
+  let base = { data, raw: tal.raw };
+  if (extra.left || extra.top || extra.right || extra.bottom) {
+    const ext = await sharp(data, { raw: tal.raw }).extend({ ...extra, background: "#ffffff" }).raw().toBuffer({ resolveWithObject: true });
+    base = { data: ext.data, raw: { width: ext.info.width, height: ext.info.height, channels } };
+  }
+  const recorte = await sharp(base.data, { raw: base.raw })
+    .extract({ left: izquierda + extra.left, top: arriba + extra.top, width: lado, height: lado })
+    .raw()
+    .toBuffer();
+  return { data: recorte, raw: { width: lado, height: lado, channels }, cuadrada: true };
+}
+
+/**
+ * Escribe la foto en webp, de `lado` px como máximo. Se rehace solo si la
+ * original cambió o si cambió cómo se procesa (receta: RECETA, giro, etc.);
+ * `preparar` da la foto lista (una vez por foto, para la grande y la chica).
+ */
+async function convertir(origen, destino, lado, receta, preparar) {
+  const firma = JSON.stringify(receta);
+  const clave = relative(FOTOS, destino);
+  if (cache.salidas[clave] === firma && existsSync(destino) && (await stat(destino)).mtimeMs >= (await stat(origen)).mtimeMs) {
     const m = await sharp(destino).metadata();
     return { ancho: m.width, alto: m.height };
   }
-  const info = await sharp(origen)
-    .rotate()
-    .flatten({ background: "#ffffff" })
-    .resize(lado, lado, { fit: "inside", withoutEnlargement: true })
+  const foto = await preparar();
+  const info = await sharp(foto.data, { raw: foto.raw })
+    // Las cuadradas se llevan siempre al mismo tamaño, aunque haya que agrandarlas.
+    .resize(lado, lado, { fit: "inside", withoutEnlargement: !foto.cuadrada })
     .webp({ quality: 80, effort: 5 })
     .toFile(destino);
+  cache.salidas[clave] = firma;
   return { ancho: info.width, alto: info.height };
 }
 
@@ -457,6 +553,8 @@ ${bloques.join("\n")}
 lista = await leerListaProhibida();
 const { AJUSTES: ajustes } = await import(pathToFileURL(AJUSTES).href);
 const cache = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, "utf8")) : {};
+// Con qué receta se hizo cada foto de public/productos (ver convertir).
+cache.salidas ??= {};
 const salida = [];
 const porCatalogo = [];
 const archivosEscritos = new Set();
@@ -501,7 +599,8 @@ for (const cat of CATALOGOS) {
 
     // Qué fotos van: la elección a mano manda; si no, las que pasan el filtro.
     let elegidas = ajuste.fotos ?? analizadas.filter((f) => f.motivo === null).map((f) => f.n);
-    if (ajuste.foto && !elegidas.includes(ajuste.foto)) elegidas = [ajuste.foto, ...elegidas];
+    // La principal va primera (la usan la tarjeta, la galería y la imagen para compartir).
+    if (ajuste.foto) elegidas = [ajuste.foto, ...elegidas.filter((n) => n !== ajuste.foto)];
     if (ajuste.descartar) elegidas = elegidas.filter((n) => !ajuste.descartar.includes(n));
     elegidas = elegidas.filter((n) => analizadas.some((f) => f.n === n));
 
@@ -509,10 +608,13 @@ for (const cat of CATALOGOS) {
       const f = analizadas.find((x) => x.n === n);
       const archivo = `${datos.codigo.toLowerCase()}-${slug}-${n}.webp`;
       archivosEscritos.add(join(cat.slug, archivo));
-      const medida = await convertir(f.ruta, join(dirSalida, archivo));
+      const receta = { v: RECETA, normalizar: esFondoBlanco(f), ...(ajuste.girar?.[n] && { girar: ajuste.girar[n] }) };
+      let lista;
+      const preparar = () => (lista ??= prepararFoto(f.ruta, receta));
+      const medida = await convertir(f.ruta, join(dirSalida, archivo), LADO_MAXIMO, receta, preparar);
       const chica = archivo.replace(/\.webp$/, "-chica.webp");
       archivosEscritos.add(join(cat.slug, chica));
-      await convertir(f.ruta, join(dirSalida, chica), LADO_CHICO);
+      await convertir(f.ruta, join(dirSalida, chica), LADO_CHICO, receta, preparar);
       return { n, src: `/productos/${cat.slug}/${archivo}`, chica: `/productos/${cat.slug}/${chica}`, ...medida };
     });
     fotosCopiadas += fotos.length;
