@@ -9,6 +9,7 @@ import TarjetaPedido from "@/components/TarjetaPedido";
 import Titular from "@/components/Titular";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import TarjetaProducto from "@/components/catalogo/TarjetaProducto";
+import PortadaIdea from "@/components/ideas/PortadaIdea";
 import SumarKit from "@/components/ideas/SumarKit";
 import Cierre from "@/components/sections/Cierre";
 import Preguntas from "@/components/sections/Preguntas";
@@ -21,7 +22,7 @@ import { PRODUCTOS, aTarjeta } from "@/data/productos";
 import { articulo } from "@/lib/datosEstructurados";
 import { mensajeWeb } from "@/lib/mensajes";
 import { urlAutor, urlCatalogo, urlIdea, urlProducto } from "@/lib/rutas";
-import { cn, fechaLarga, mostrarMarcadores, sinMarcadores, textoWeb } from "@/lib/utils";
+import { fechaLarga, mostrarMarcadores, sinMarcadores, textoWeb } from "@/lib/utils";
 
 /*
  * Una plantilla para todas las notas de Ideas (orden de los bloques: ver el
@@ -129,15 +130,25 @@ export default async function IdeaPage({ params }: PageProps<"/ideas/[slug]">) {
                 )}
               </p>
             </div>
+
+            {/* Portada: la diana de la marca al lado de las fotos reales del
+                kit (propuesta del 14/12/2026, aprobada por Nachi). Sin
+                pedido ni productos, no hay foto que mostrar. */}
+            {!pedido && (
+              <div className="mt-10 max-w-[42rem]">
+                <PortadaIdea productos={productos} />
+              </div>
+            )}
           </div>
         </header>
 
         {/* En la compu, al costado y fijo mientras se lee: el pedido real de la
-            nota o, si no tiene, los productos de su kit, siempre con WhatsApp.
-            Antes la mitad derecha quedaba vacía durante toda la nota (críticas
-            del 12/11/2026). */}
+            nota, los productos de su kit o (sin ninguno de los dos, como las
+            notas sin catálogo propio) un llamado directo a WhatsApp; siempre
+            hay algo ahí. Antes la mitad derecha quedaba vacía durante toda la
+            nota (críticas del 12/11/2026). */}
         <div className="pb-20 md:pb-28">
-          <div className={cn("container-ow", (pedido || productos.length > 0) && "lg:grid lg:grid-cols-[minmax(0,42rem)_minmax(0,20rem)] lg:justify-between lg:gap-16")}>
+          <div className="container-ow lg:grid lg:grid-cols-[minmax(0,42rem)_minmax(0,20rem)] lg:justify-between lg:gap-16">
             <div className="max-w-[42rem]">
               <Texto />
             </div>
@@ -183,6 +194,18 @@ export default async function IdeaPage({ params }: PageProps<"/ideas/[slug]">) {
                     <SumarKit codigos={productos.map((p) => p.codigo)} nota={idea.slug} />
                   </div>
                   <WhatsAppLink tone="yellow" message={mensaje} className="mt-3">
+                    {IDEAS_PAGINA.botonWhatsApp}
+                  </WhatsAppLink>
+                </div>
+              </aside>
+            )}
+            {!pedido && productos.length === 0 && (
+              <aside aria-labelledby="whatsapp-al-costado" className="hidden lg:block">
+                <div className="sticky top-28">
+                  <h2 id="whatsapp-al-costado" className="font-display text-xl leading-tight font-extrabold">
+                    {IDEAS_PAGINA.sinKit.titulo}
+                  </h2>
+                  <WhatsAppLink tone="yellow" message={mensaje} className="mt-6">
                     {IDEAS_PAGINA.botonWhatsApp}
                   </WhatsAppLink>
                 </div>
@@ -236,6 +259,21 @@ export default async function IdeaPage({ params }: PageProps<"/ideas/[slug]">) {
             <div className="mt-10 max-w-2xl">
               <TarjetaPedido pedido={pedido} horizontal />
             </div>
+          </div>
+        </section>
+      )}
+
+      {/* En el celular y la tablet, sin pedido ni productos: el mismo llamado
+          a WhatsApp que en la compu, acá abajo del todo. */}
+      {!pedido && productos.length === 0 && (
+        <section aria-labelledby="whatsapp" className="border-t border-ow-black/10 py-20 md:py-28 lg:hidden">
+          <div className="container-ow">
+            <Titular id="whatsapp" className="text-[clamp(1.9rem,4vw,3.25rem)]">
+              {IDEAS_PAGINA.sinKit.titulo}
+            </Titular>
+            <WhatsAppLink tone="yellow" message={mensaje} className="mt-10">
+              {IDEAS_PAGINA.botonWhatsApp}
+            </WhatsAppLink>
           </div>
         </section>
       )}

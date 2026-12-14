@@ -346,6 +346,12 @@ export const IDEAS_PAGINA = {
   pedido: "Así se ve en un pedido real.",
   /** Botón de WhatsApp junto al pedido, en la compu. Mismo texto que en el resto del sitio. */
   botonWhatsApp: "Escribinos por WhatsApp",
+  /**
+   * Cuando la nota no tiene productos ni pedido (sin catálogo propio
+   * todavía, como indumentaria): CTA directo a WhatsApp en vez de "Armá
+   * este kit.". Borrador de Claude (14/12/2026): revisar el texto.
+   */
+  sinKit: { titulo: "Contanos qué necesitás." },
   /** Titular del bloque de notas en la página de cada catálogo. */
   relacionadas: "Ideas para elegir.",
   verTodas: "Ver todas las ideas",
