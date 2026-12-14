@@ -30,7 +30,7 @@ export const SITE = {
   ubicacion: "Buenos Aires · Envíos a toda la Argentina",
   // Descripción del Inicio para Google (../Web OW/04-SEO-Y-REDIRECCIONES.md).
   descripcion:
-    "Merchandising, indumentaria, cartelería y tarjetería con tu marca. Desde 1990. Buenos Aires · Envíos a toda la Argentina.",
+    "Merchandising, indumentaria, cartelería y tarjetería con tu marca. +190 productos y búsqueda a medida. Desde 1990. Buenos Aires · Envíos a toda la Argentina.",
 } as const;
 
 /** Arma el link de WhatsApp con un mensaje ya escrito. */

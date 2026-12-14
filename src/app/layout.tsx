@@ -49,7 +49,10 @@ const DESCRIPCION = SITE.descripcion;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Merchandising personalizado en Buenos Aires | On Work",
+    // Solo el Inicio: On Work primero, para que la solapa del navegador lo
+    // muestre aunque corte el resto. Las demás páginas arman el suyo con
+    // template (tema primero, que es lo que conviene para Google ahí).
+    default: "On Work | Merchandising personalizado en Buenos Aires",
     template: "%s | On Work",
   },
   description: DESCRIPCION,
@@ -58,7 +61,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: SITE.locale,
     siteName: SITE.name,
-    title: "Merchandising personalizado en Buenos Aires | On Work",
+    title: "On Work | Merchandising personalizado en Buenos Aires",
     description: DESCRIPCION,
   },
   robots: { index: true, follow: true },
