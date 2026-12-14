@@ -2,14 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import PortadaCatalogo from "@/components/PortadaCatalogo";
 import type { Catalogo } from "@/data/catalogos";
-import type { FotoProducto } from "@/data/productos";
+import type { ProductoTarjeta } from "@/data/productos";
+import { tituloProducto } from "@/lib/seoProducto";
 import { urlCatalogo } from "@/lib/rutas";
 import { textoWeb } from "@/lib/utils";
 
 type Props = {
   catalogo: Catalogo;
-  /** Foto de un producto del catálogo; sin foto (Cintas, Llaveros) va la portada en tinta. */
-  foto?: FotoProducto;
+  /** Producto del catálogo para la foto de la tarjeta; sin productos (Cintas, Llaveros) va la portada en tinta. */
+  producto?: ProductoTarjeta;
   prioridad?: boolean;
   /** "h2" en el hub (las tarjetas son el contenido principal), "h3" dentro de una sección. */
   nivel?: "h2" | "h3";
@@ -20,15 +21,18 @@ type Props = {
  * página del catálogo (el PDF se descarga desde ahí). Foto de un producto en
  * marco blanco, nombre, una línea y cuántos modelos tiene el catálogo.
  */
-export default function TarjetaCatalogo({ catalogo, foto, prioridad = false, nivel: Nivel = "h3" }: Props) {
+export default function TarjetaCatalogo({ catalogo, producto, prioridad = false, nivel: Nivel = "h3" }: Props) {
   return (
     <Link href={urlCatalogo(catalogo.slug)} className="group flex h-full flex-col rounded-3xl">
       <div className="transition-[translate,box-shadow] duration-300 ease-ow group-hover:-translate-y-0.5">
-        {foto ? (
+        {producto ? (
           <div className="relative aspect-square overflow-hidden rounded-3xl bg-white shadow-apoyado transition-shadow duration-300 ease-ow group-hover:shadow-levantado">
             <Image
-              src={foto.chica}
-              alt=""
+              src={producto.foto.chica}
+              // El nombre de este producto puntual no aparece en ningún otro
+              // texto de la tarjeta (solo el nombre del catálogo), así que el
+              // alt suma información real y no repite lo que ya se lee.
+              alt={tituloProducto(producto)}
               fill
               unoptimized
               loading={prioridad ? "eager" : "lazy"}

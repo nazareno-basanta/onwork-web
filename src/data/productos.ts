@@ -105,14 +105,15 @@ export function productosDe(catalogo: string) {
 }
 
 /**
- * La foto de la tarjeta de un catálogo: la del producto que diga `producto`
- * en catalogos.ts, o la del primero. Sin productos en la web (Cintas,
- * Llaveros), no hay foto y la tarjeta muestra la portada.
+ * El producto de la tarjeta de un catálogo: el que diga `producto` en
+ * catalogos.ts, o el primero. Sin productos en la web (Cintas, Llaveros), no
+ * hay producto y la tarjeta muestra la portada.
  */
-export function fotoDeCatalogo(slug: string) {
+export function productoDeCatalogo(slug: string) {
   const elegido = CATALOGOS.find((c) => c.slug === slug)?.producto;
   const lista = productosDe(slug);
-  return (lista.find((p) => p.codigo === elegido) ?? lista[0])?.fotos[0];
+  const p = lista.find((p) => p.codigo === elegido) ?? lista[0];
+  return p && aTarjeta(p);
 }
 
 export function producto(catalogo: string, slug: string) {

@@ -7,7 +7,7 @@ import TarjetaCatalogo from "@/components/catalogo/TarjetaCatalogo";
 import Busquedas from "@/components/sections/Busquedas";
 import Cierre from "@/components/sections/Cierre";
 import { CATALOGOS, CATALOGOS_HUB } from "@/data/catalogos";
-import { fotoDeCatalogo, indiceBusqueda, indiceLugares } from "@/data/productos";
+import { indiceBusqueda, indiceLugares, productoDeCatalogo } from "@/data/productos";
 
 export const metadata: Metadata = {
   title: CATALOGOS_HUB.seo.titulo,
@@ -39,7 +39,7 @@ export default function CatalogosPage() {
             <ul className="mt-12 grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-8 sm:gap-y-16 lg:grid-cols-4">
               {CATALOGOS.map((c, i) => (
                 <li key={c.slug}>
-                  <TarjetaCatalogo catalogo={c} foto={fotoDeCatalogo(c.slug)} prioridad={i < 4} nivel="h2" />
+                  <TarjetaCatalogo catalogo={c} producto={productoDeCatalogo(c.slug)} prioridad={i < 4} nivel="h2" />
                 </li>
               ))}
             </ul>

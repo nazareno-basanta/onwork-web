@@ -3,7 +3,7 @@ import TarjetaCatalogo from "@/components/catalogo/TarjetaCatalogo";
 import Titular from "@/components/Titular";
 import { CATALOGOS } from "@/data/catalogos";
 import { CATALOGOS_INICIO } from "@/data/inicio";
-import { fotoDeCatalogo } from "@/data/productos";
+import { productoDeCatalogo } from "@/data/productos";
 import { btn } from "@/lib/ui";
 import { textoWeb } from "@/lib/utils";
 
@@ -25,7 +25,7 @@ export default function CatalogosInicio() {
         <ul className="mt-14 grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-8 sm:gap-y-14 lg:grid-cols-4">
           {CATALOGOS.map((c) => (
             <li key={c.slug}>
-              <TarjetaCatalogo catalogo={c} foto={fotoDeCatalogo(c.slug)} />
+              <TarjetaCatalogo catalogo={c} producto={productoDeCatalogo(c.slug)} />
             </li>
           ))}
         </ul>
