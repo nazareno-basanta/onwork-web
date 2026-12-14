@@ -210,6 +210,72 @@ export const IDEAS: Idea[] = [
     ],
     cierre: "Tu marca, en cada detalle.",
   },
+  {
+    // Sale del carrusel de Instagram "Kit EINDE" (14/12/2026): el dato del
+    // estudio ASI 2026 y la idea de "un solo idioma" en cada pieza del kit.
+    // Sin pedido: las fotos son de EINDE y no se usan en la web sin su OK
+    // (mismo criterio que con Casa Fernandes). Borrador para revisión.
+    slug: "kit-para-un-congreso",
+    tipo: "ideas",
+    autor: "nazareno-basanta",
+    borrador: true,
+    titulo: "¿Qué tiene que llevar un kit para un congreso?",
+    respuesta:
+      "Un kit para un congreso necesita lo que se usa desde la primera charla: un cuaderno para anotar, una lapicera y algo para llevarlo todo, como una bolsa o una mochila. En On Work armamos el kit con tu marca y la del evento, para que acompañe cada charla y se recuerde después.",
+    seo: {
+      titulo: "Qué llevar en un kit para un congreso o evento",
+      descripcion:
+        "Qué tiene que llevar un kit para un congreso o evento profesional: cuaderno, lapicera y una bolsa o mochila, todo con tu marca y la del evento.",
+    },
+    // Cuaderno, lapicera y una mochila económica para llevarlo todo: cambialos si querés.
+    productos: ["OW-CUA-25", "OW-ESC-01", "OW-MAR-11"],
+    catalogos: ["cuadernos", "escritura", "marroquineria", "cintas"],
+    preguntas: [
+      {
+        pregunta: "¿El kit puede llevar el logo del evento y el de mi marca?",
+        respuesta:
+          "Sí. Si el kit es para un evento compartido, como un congreso con auspiciantes, cada pieza puede llevar los dos logos. Mandanos ambos por WhatsApp y te mostramos cómo quedan antes de producir.",
+      },
+      {
+        pregunta: "¿El cuaderno y la lapicera se pueden usar después del congreso?",
+        respuesta:
+          "Sí, y conviene que así sea: lo que se usa después de las charlas sigue mostrando tu marca. Por eso funcionan mejor que algo que se descarta ese mismo día.",
+      },
+    ],
+    cierre: "Tu marca, en cada charla.",
+  },
+  {
+    // Sale del carrusel de Instagram "Indumentaria 9-12" (9/12/2026): el dato
+    // de Coventry University 2026 y el de VistaPrint 2025. Los clientes del
+    // posteo no se nombran (son pedidos reales, sin OK para la web). Sin
+    // productos ni catálogo: todavía no hay un catálogo de indumentaria.
+    // Borrador para revisión.
+    slug: "uniformes-con-tu-marca",
+    tipo: "ideas",
+    autor: "nazareno-basanta",
+    borrador: true,
+    titulo: "¿Por qué tu staff tiene que llevar tu marca?",
+    respuesta:
+      "Porque el cliente reconoce tu negocio por cómo se viste tu equipo, antes incluso de hablar con alguien. Una chomba, una gorra o un delantal con tu logo hacen que te encuentren rápido y transmiten profesionalismo. En On Work vestimos equipos completos, del mismo color y diseño que el resto de tu marca.",
+    seo: {
+      titulo: "Por qué tu staff tiene que llevar tu marca",
+      descripcion:
+        "Por qué conviene que tu staff lleve tu marca: te reconocen antes de hablar y asocian tu negocio con profesionalismo. Chombas, gorras y delantales con tu logo.",
+    },
+    preguntas: [
+      {
+        pregunta: "¿Qué piezas se usan para vestir un equipo?",
+        respuesta:
+          "Las más pedidas son chomba o remera, gorra y delantal, según el rubro: en gastronomía suele sumarse el delantal, y en oficinas alcanza con la chomba. Contanos tu rubro y te asesoramos sobre qué piezas conviene vestir.",
+      },
+      {
+        pregunta: "¿Se puede vestir a todo el equipo con el mismo diseño?",
+        respuesta:
+          "Sí, y es lo que más conviene: un mismo diseño y los mismos colores en cada prenda hacen que el cliente reconozca a cualquiera del equipo, sin importar la prenda que tenga puesta.",
+      },
+    ],
+    cierre: "Tu marca, en cada uniforme.",
+  },
 ];
 
 /** Las notas que están en la web publicada. */
