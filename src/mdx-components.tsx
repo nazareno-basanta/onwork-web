@@ -37,19 +37,27 @@ const texto = (children: ReactNode) => (typeof children === "string" ? textoWeb(
 const link =
   "rounded-sm font-bold underline decoration-ow-yellow decoration-2 underline-offset-4 hover:decoration-ow-black";
 
+/**
+ * Cada subtítulo es una pregunta: titular con su signo final en amarillo.
+ * Exportado aparte (no solo como components.h2) para que la página de cada
+ * nota pueda envolverlo y, entre dos subtítulos, intercalar una imagen
+ * (CorteIdea, propuesta del 14/12/2026 aprobada por Nachi) sin repetir este
+ * mismo renderizado.
+ */
+export function Subtitulo({ children }: { children: ReactNode }) {
+  if (typeof children !== "string") {
+    return <h2 className="mt-16 first:mt-0 font-display text-[clamp(1.7rem,3.4vw,2.6rem)] leading-none font-extrabold tracking-tight">{children}</h2>;
+  }
+  if (!textoWeb(children)) return null;
+  return (
+    <Titular as="h2" className="mt-16 text-[clamp(1.7rem,3.4vw,2.6rem)] first:mt-0">
+      {children}
+    </Titular>
+  );
+}
+
 const components: MDXComponents = {
-  // Cada subtítulo es una pregunta: titular con su signo final en amarillo.
-  h2: ({ children }) => {
-    if (typeof children !== "string") {
-      return <h2 className="mt-16 first:mt-0 font-display text-[clamp(1.7rem,3.4vw,2.6rem)] leading-none font-extrabold tracking-tight">{children}</h2>;
-    }
-    if (!textoWeb(children)) return null;
-    return (
-      <Titular as="h2" className="mt-16 text-[clamp(1.7rem,3.4vw,2.6rem)] first:mt-0">
-        {children}
-      </Titular>
-    );
-  },
+  h2: Subtitulo,
   h3: ({ children }) => <h3 className="mt-10 font-display text-xl leading-tight font-bold md:text-2xl">{texto(children)}</h3>,
   p: ({ children }) => {
     const contenido = texto(children);

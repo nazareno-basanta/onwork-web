@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Children, isValidElement, type ReactElement, type ReactNode } from "react";
 import Breadcrumb from "@/components/Breadcrumb";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
@@ -9,6 +10,7 @@ import TarjetaPedido from "@/components/TarjetaPedido";
 import Titular from "@/components/Titular";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import TarjetaProducto from "@/components/catalogo/TarjetaProducto";
+import CorteIdea from "@/components/ideas/CorteIdea";
 import PortadaIdea from "@/components/ideas/PortadaIdea";
 import SumarKit from "@/components/ideas/SumarKit";
 import Cierre from "@/components/sections/Cierre";
@@ -22,7 +24,9 @@ import { PRODUCTOS, aTarjeta } from "@/data/productos";
 import { articulo } from "@/lib/datosEstructurados";
 import { mensajeWeb } from "@/lib/mensajes";
 import { urlAutor, urlCatalogo, urlIdea, urlProducto } from "@/lib/rutas";
+import { tituloProducto } from "@/lib/seoProducto";
 import { fechaLarga, mostrarMarcadores, sinMarcadores, textoWeb } from "@/lib/utils";
+import { Subtitulo } from "@/mdx-components";
 
 /*
  * Una plantilla para todas las notas de Ideas (orden de los bloques: ver el
@@ -83,6 +87,27 @@ export default async function IdeaPage({ params }: PageProps<"/ideas/[slug]">) {
   const pedido = PEDIDOS_VISIBLES.find((p) => p.slug === idea.pedido);
   const mensaje = mensajeWeb(`la nota "${sinMarcadores(idea.seo.titulo)}"`);
   const respuesta = textoWeb(idea.respuesta);
+
+  // Corte entre el primer y el segundo subtítulo (CorteIdea, propuesta del
+  // 14/12/2026): con pedido, su segunda foto (la primera ya es la portada de
+  // su propia tarjeta); sin pedido, un producto del kit que la portada no
+  // haya usado todavía; sin ninguno de los dos (como uniformes), la diana.
+  const fotoPedido = pedido?.fotos[1] ?? pedido?.fotos[0];
+  const productoCorte = productos[2] ?? productos[0];
+  const fotoCorte = fotoPedido ?? (productoCorte && { src: productoCorte.fotos[0].chica, alt: tituloProducto(aTarjeta(productoCorte)) });
+  // El cuerpo ya armado, bloque por bloque (como lee una tabla la mdx-components.tsx):
+  // así se le intercala el corte justo antes del segundo subtítulo, sin
+  // tocar el texto en sí. Texto() se llama directo (no <Texto />) para leer
+  // los bloques que devuelve, en vez de dejar que React la renderice sola.
+  const bloques = Children.toArray((Texto({}) as ReactElement<{ children?: ReactNode }>).props.children);
+  const indicesDeSubtitulos = bloques.reduce<number[]>(
+    (indices, bloque, i) => (isValidElement(bloque) && bloque.type === Subtitulo ? [...indices, i] : indices),
+    [],
+  );
+  const indiceDelCorte = indicesDeSubtitulos[1];
+  const cuerpo = bloques.flatMap((bloque, i) =>
+    i === indiceDelCorte ? [<CorteIdea key="corte" foto={fotoCorte} />, bloque] : [bloque],
+  );
 
   return (
     <>
@@ -149,9 +174,7 @@ export default async function IdeaPage({ params }: PageProps<"/ideas/[slug]">) {
             nota (críticas del 12/11/2026). */}
         <div className="pb-20 md:pb-28">
           <div className="container-ow lg:grid lg:grid-cols-[minmax(0,42rem)_minmax(0,20rem)] lg:justify-between lg:gap-16">
-            <div className="max-w-[42rem]">
-              <Texto />
-            </div>
+            <div className="max-w-[42rem]">{cuerpo}</div>
             {pedido && (
               <aside aria-labelledby="pedido-al-costado" className="hidden lg:block">
                 <div className="sticky top-28">
