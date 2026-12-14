@@ -75,20 +75,20 @@ export const PEDIDOS: Pedido[] = [
     cierre: "Tu marca, en cada ronda.",
     fotos: [
       {
-        src: "/pedidos/casa-fernandes/set-matero-con-porta-mates.jpg",
+        src: "/pedidos/casa-fernandes/set-matero-con-porta-mates.webp",
         alt: "Set matero de Casa Fernandes: termo, mate con bombilla, matera y porta mates",
       },
       {
-        src: "/pedidos/casa-fernandes/set-matero-azul.jpg",
+        src: "/pedidos/casa-fernandes/set-matero-azul.webp",
         alt: "Set matero de Casa Fernandes con matera azul, termo, mate y bombilla",
       },
       {
-        src: "/pedidos/casa-fernandes/termo-mate-y-bombilla.jpg",
+        src: "/pedidos/casa-fernandes/termo-mate-y-bombilla.webp",
         ambiente: true,
         alt: "Termo, mate y bombilla grabados con el logo de Casa Fernandes, sobre las materas",
       },
       {
-        src: "/pedidos/casa-fernandes/mochilas.jpg",
+        src: "/pedidos/casa-fernandes/mochilas.webp",
         alt: "Cuatro mochilas grises con el logo de Casa Fernandes y el de otra empresa en cada una",
       },
     ],
@@ -110,11 +110,11 @@ export const PEDIDOS: Pedido[] = [
     // Portada: el kit completo, como en los otros pedidos (Nachi, 12/11/2026).
     fotos: [
       {
-        src: "/pedidos/emprotur-fit/kit-feria.jpg",
+        src: "/pedidos/emprotur-fit/kit-feria.webp",
         alt: "Kit de Las Grutas, Puerto del Este y San Antonio Oeste: gorra, mochila, almohada de viaje, botella, frisbee, bolsos, lapiceras, cintas para credencial y folletos",
       },
       {
-        src: "/pedidos/emprotur-fit/stand-fit-la-rural.jpg",
+        src: "/pedidos/emprotur-fit/stand-fit-la-rural.webp",
         ambiente: true,
         alt: "Stand de Río Negro en la Feria Internacional de Turismo, con el kit de Las Grutas, Puerto del Este y San Antonio Oeste",
       },
@@ -136,19 +136,19 @@ export const PEDIDOS: Pedido[] = [
     cierre: "Tu marca, en cada viaje.",
     fotos: [
       {
-        src: "/pedidos/cevt/kit-completo.jpg",
+        src: "/pedidos/cevt/kit-completo.webp",
         alt: "Kit de CEVT: bolsa de tela, botella y vaso térmicos, toalla de viaje, organizador y porta documentos",
       },
       {
-        src: "/pedidos/cevt/kit-con-mochila.jpg",
+        src: "/pedidos/cevt/kit-con-mochila.webp",
         alt: "Kit de CEVT con mochila gris, organizadores, toalla de viaje, botellas y vaso térmicos",
       },
       {
-        src: "/pedidos/cevt/bolsa-de-tela.jpg",
+        src: "/pedidos/cevt/bolsa-de-tela.webp",
         alt: "Bolsa de tela gris con el logo de CEVT en naranja",
       },
       {
-        src: "/pedidos/cevt/mochila-y-organizadores.jpg",
+        src: "/pedidos/cevt/mochila-y-organizadores.webp",
         alt: "Mochila gris con organizador y porta documentos, con el logo de CEVT",
       },
     ],
