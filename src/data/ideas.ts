@@ -218,7 +218,8 @@ export const IDEAS: Idea[] = [
     slug: "kit-para-un-congreso",
     tipo: "ideas",
     autor: "nazareno-basanta",
-    borrador: true,
+    publicado: "2026-12-14",
+    actualizado: "2026-12-14",
     titulo: "¿Qué tiene que llevar un kit para un congreso?",
     respuesta:
       "Un kit para un congreso necesita lo que se usa desde la primera charla: un cuaderno para anotar, una lapicera y algo para llevarlo todo, como una bolsa o una mochila. En On Work armamos el kit con tu marca y la del evento, para que acompañe cada charla y se recuerde después.",
@@ -253,7 +254,8 @@ export const IDEAS: Idea[] = [
     slug: "uniformes-con-tu-marca",
     tipo: "ideas",
     autor: "nazareno-basanta",
-    borrador: true,
+    publicado: "2026-12-14",
+    actualizado: "2026-12-14",
     titulo: "¿Por qué tu staff tiene que llevar tu marca?",
     respuesta:
       "Porque el cliente reconoce tu negocio por cómo se viste tu equipo, antes incluso de hablar con alguien. Una chomba, una gorra o un delantal con tu logo hacen que te encuentren rápido y transmiten profesionalismo. En On Work vestimos equipos completos, del mismo color y diseño que el resto de tu marca.",
